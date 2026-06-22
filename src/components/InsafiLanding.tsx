@@ -163,38 +163,38 @@ function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-          className="relative hidden md:block"
+          className="relative"
         >
-          <div className="grid grid-cols-2 gap-4">
-            <div className="col-span-2 rounded-2xl border border-border bg-card p-6">
+          <div className="grid grid-cols-2 gap-3 sm:gap-4">
+            <div className="col-span-2 rounded-2xl border border-border bg-card p-5 shadow-sm sm:p-6">
               <div className="text-[10px] font-bold uppercase tracking-[0.25em] text-muted-foreground">
                 Insafi Sports — Est. Workshop
               </div>
-              <div className="mt-3 font-display text-3xl font-bold leading-tight text-foreground">
+              <div className="mt-3 font-display text-2xl font-bold leading-tight text-foreground sm:text-3xl">
                 Desain. Jahit. <span className="text-primary">Kirim.</span>
               </div>
               <p className="mt-2 text-sm text-muted-foreground">
                 Workflow rapi dari mockup digital, approval, sampai jersey siap kandang & tandang.
               </p>
             </div>
-            <div className="rounded-2xl border border-border bg-[var(--charcoal)] p-5 text-[var(--charcoal-foreground)]">
+            <div className="rounded-2xl border border-border bg-[var(--charcoal)] p-4 text-[var(--charcoal-foreground)] sm:p-5">
               <div className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary">Lead time</div>
-              <div className="mt-2 font-display text-4xl font-bold">14<span className="text-primary">d</span></div>
+              <div className="mt-2 font-display text-3xl font-bold sm:text-4xl">14<span className="text-primary">d</span></div>
               <div className="mt-1 text-xs text-white/60">Rata-rata produksi</div>
             </div>
-            <div className="rounded-2xl border border-border bg-card p-5">
+            <div className="rounded-2xl border border-border bg-card p-4 shadow-sm sm:p-5">
               <div className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground">Revisi desain</div>
-              <div className="mt-2 font-display text-4xl font-bold text-foreground">∞</div>
+              <div className="mt-2 font-display text-3xl font-bold text-foreground sm:text-4xl">∞</div>
               <div className="mt-1 text-xs text-muted-foreground">Sampai oke</div>
             </div>
-            <div className="rounded-2xl border border-border bg-card p-5">
+            <div className="rounded-2xl border border-border bg-card p-4 shadow-sm sm:p-5">
               <div className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground">Bahan</div>
-              <div className="mt-2 font-display text-2xl font-bold text-foreground">6+ pilihan</div>
+              <div className="mt-2 font-display text-xl font-bold text-foreground sm:text-2xl">6+ pilihan</div>
               <div className="mt-1 text-xs text-muted-foreground">Dryfit · Serena · Milano</div>
             </div>
-            <div className="rounded-2xl border border-border bg-card p-5">
+            <div className="rounded-2xl border border-border bg-card p-4 shadow-sm sm:p-5">
               <div className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground">Garansi</div>
-              <div className="mt-2 font-display text-2xl font-bold text-foreground">Reprint</div>
+              <div className="mt-2 font-display text-xl font-bold text-foreground sm:text-2xl">Reprint</div>
               <div className="mt-1 text-xs text-muted-foreground">Untuk cacat produksi</div>
             </div>
           </div>
@@ -589,7 +589,7 @@ function Order() {
             style={{ right: "8%" }}
           />
 
-          <div className="grid gap-6 md:grid-cols-5">
+          <div className="grid gap-4 md:grid-cols-5 md:gap-6">
             {steps.map((s, i) => (
               <motion.div
                 key={s.n}
@@ -597,8 +597,11 @@ function Order() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-80px" }}
                 transition={{ duration: 0.6, delay: i * 0.15, ease: [0.22, 1, 0.36, 1] }}
-                className="relative"
+                className="relative rounded-2xl border border-border bg-card p-5 shadow-sm md:border-0 md:bg-transparent md:p-0 md:shadow-none"
               >
+                {i < steps.length - 1 && (
+                  <div className="absolute bottom-[-1.05rem] left-9 top-14 w-px bg-border md:hidden" />
+                )}
                 <motion.div
                   initial={{ scale: 0 }}
                   whileInView={{ scale: 1 }}
@@ -608,8 +611,10 @@ function Order() {
                 >
                   {s.n}
                 </motion.div>
-                <h3 className="mt-4 font-display text-base font-bold">{s.title}</h3>
-                <p className="mt-1 text-sm text-muted-foreground">{s.desc}</p>
+                <div className="mt-4 md:mt-4">
+                  <h3 className="font-display text-base font-bold">{s.title}</h3>
+                  <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{s.desc}</p>
+                </div>
               </motion.div>
             ))}
           </div>
