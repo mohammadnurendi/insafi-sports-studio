@@ -28,7 +28,7 @@ export const products: Product[] = [
       "Kerah kain rapi",
       "Nomor & nama punggung custom",
     ],
-    colors: ["#1e3a8a", "#0ea5e9", "#ffffff"],
+    colors: ["#061a78", "#c4aa45", "#f1d96b"],
     startingPrice: 92000,
   },
   {
@@ -47,7 +47,7 @@ export const products: Product[] = [
       "Tangan panjang opsional",
       "Print resolusi tinggi",
     ],
-    colors: ["#0f172a", "#a8dc00", "#94a3b8"],
+    colors: ["#0b7fd0", "#7dd3fc", "#ffffff"],
     startingPrice: 95000,
   },
   {
@@ -66,7 +66,7 @@ export const products: Product[] = [
       "Bahan adem untuk indoor",
       "Pasangan celana tersedia",
     ],
-    colors: ["#dc2626", "#000000", "#ffffff"],
+    colors: ["#f6c400", "#552583", "#ffffff"],
     startingPrice: 87000,
   },
   {
@@ -85,7 +85,7 @@ export const products: Product[] = [
       "Sablon presisi",
       "Pola raglan opsional",
     ],
-    colors: ["#b91c1c", "#1f2937", "#f59e0b"],
+    colors: ["#e11d2e", "#ffffff", "#c4c7cc"],
     startingPrice: 102000,
   },
 ];
