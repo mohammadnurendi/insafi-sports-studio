@@ -1,29 +1,21 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { InsafiLanding } from "@/components/InsafiLanding";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Your App" },
-      { name: "description", content: "Replace this with a one-sentence description of your app." },
-      { property: "og:title", content: "Your App" },
-      { property: "og:description", content: "Replace this with a one-sentence description of your app." },
+      { title: "Insafi Sports — Custom Jersey & Apparel Bandung" },
+      {
+        name: "description",
+        content:
+          "Vendor custom jersey, celana, dan apparel. Desain, jahit, packaging rapi. Pricelist transparan, min. order 12 pcs.",
+      },
+      { property: "og:title", content: "Insafi Sports — Custom Jersey & Apparel" },
+      {
+        property: "og:description",
+        content: "Custom jersey premium untuk tim, komunitas, sekolah, dan brand.",
+      },
     ],
   }),
-  component: Index,
+  component: InsafiLanding,
 });
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}
