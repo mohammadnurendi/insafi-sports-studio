@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, ArrowUpRight, MessageCircle, Instagram, Globe, Check, Sparkles, Layers, Zap, Wind } from "lucide-react";
+import { Menu, X, ArrowUpRight, MessageCircle, Instagram, Globe, Check } from "lucide-react";
 import {
   Dialog,
   DialogContent,
