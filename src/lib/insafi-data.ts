@@ -20,7 +20,7 @@ export const products: Product[] = [
     description:
       "Jersey sepak bola dengan pattern agresif dan komposisi warna kontras. Cocok untuk tim yang ingin tampil dominan saat matchday.",
     image:
-      "https://drive.google.com/thumbnail?id=1gmVuBDfBHHParXh5rYmGM4LvrpOVzJoG&sz=w1200",
+      "https://www.pesmaster.com/efootball-2022/graphics/kits/uni349454336.png",
     recommendedFabric: "Premium — Embosh Brazil",
     features: [
       "Sublim full body",
@@ -39,7 +39,7 @@ export const products: Product[] = [
     description:
       "Desain dengan komposisi grafis tajam dan finishing premium. Dirancang untuk tim esport, streaming, dan event komunitas gaming.",
     image:
-      "https://drive.google.com/thumbnail?id=1pT3XII3nr2p3jbPq01zFVmRh_cjWuEC1&sz=w1200",
+      "https://down-id.img.susercontent.com/file/id-11134207-7qul4-lj8vp3zetz3206",
     recommendedFabric: "Top Tier — Dropneedle",
     features: [
       "Bahan ringan & breathable",
@@ -58,7 +58,7 @@ export const products: Product[] = [
     description:
       "Jersey basket dengan siluet klasik dan tipografi tegas. Pas untuk turnamen sekolah, kampus, maupun komunitas weekend.",
     image:
-      "https://drive.google.com/thumbnail?id=18Hnlcqf7zmBwcmjUXgenDK5EOjP5abuG&sz=w1200",
+      "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/e2ea0f55-3cbb-44ce-af3a-412a6f54246a/LAL+MNK+DF+SWGMN+JSY+ICN+22.png",
     recommendedFabric: "Reguler — Milano",
     features: [
       "Potongan tanktop klasik",
@@ -77,7 +77,7 @@ export const products: Product[] = [
     description:
       "Desain kompetitif untuk tim futsal yang bermain dengan ritme tinggi. Pola geometri menambah karakter saat di lapangan indoor.",
     image:
-      "https://drive.google.com/thumbnail?id=1m_WbDgjhS45nDBhWh9CS9AyY4W03Nqr3&sz=w1200",
+      "https://down-id.img.susercontent.com/file/sg-11134201-7rdxs-m0omuzuwgtj896",
     recommendedFabric: "Microcool / Ultracool",
     features: [
       "Dry-fit cepat kering",

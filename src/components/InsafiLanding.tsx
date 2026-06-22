@@ -44,6 +44,14 @@ const fadeUp = {
   }),
 };
 
+const productImageBackgrounds: Partial<Record<Product["id"], string>> = {
+  "matchday-blue": "bg-muted",
+  "court-classic": "bg-muted",
+};
+
+const getProductImageBackground = (id: Product["id"]) =>
+  productImageBackgrounds[id] ?? "bg-white";
+
 function Header() {
   const [open, setOpen] = useState(false);
   return (
@@ -242,12 +250,12 @@ function ProductCard({ p, onOpen, i }: { p: Product; onOpen: () => void; i: numb
       whileHover={{ y: -6 }}
       className="group relative overflow-hidden rounded-2xl border border-border bg-card text-left shadow-sm transition-shadow hover:shadow-[var(--shadow-elegant)]"
     >
-      <div className="relative aspect-[4/5] overflow-hidden bg-muted">
+      <div className={`relative aspect-[4/5] overflow-hidden ${getProductImageBackground(p.id)}`}>
         <img
           src={p.image}
           alt={p.name}
           loading="lazy"
-          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+          className="h-full w-full object-contain p-2 transition-transform duration-700 group-hover:scale-105"
         />
         <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/60 to-transparent p-4">
           <span className="inline-block rounded-full bg-primary px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-primary-foreground">
@@ -273,11 +281,11 @@ function ProductCard({ p, onOpen, i }: { p: Product; onOpen: () => void; i: numb
 function ProductModal({ product, onClose }: { product: Product | null; onClose: () => void }) {
   return (
     <Dialog open={!!product} onOpenChange={(o) => !o && onClose()}>
-      <DialogContent className="max-w-3xl overflow-hidden p-0 sm:rounded-2xl">
+      <DialogContent className="max-h-[calc(100dvh-2rem)] max-w-3xl overflow-y-auto p-0 sm:rounded-2xl">
         {product && (
           <div className="grid md:grid-cols-[1.05fr_1fr]">
-            <div className="relative aspect-square md:aspect-auto md:min-h-[480px]">
-              <img src={product.image} alt={product.name} className="absolute inset-0 h-full w-full object-cover" />
+            <div className={`relative aspect-square ${getProductImageBackground(product.id)} md:aspect-auto md:min-h-[480px]`}>
+              <img src={product.image} alt={product.name} className="absolute inset-0 h-full w-full object-contain p-3" />
               <div className="absolute left-4 top-4">
                 <span className="rounded-full bg-primary px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-primary-foreground">
                   {product.category}
@@ -642,7 +650,7 @@ function CTA() {
               <MessageCircle className="h-4 w-4" /> Chat WhatsApp
             </a>
             <a
-              href="https://www.instagram.com/insafisports"
+              href="https://www.instagram.com/insafisports/"
               target="_blank"
               rel="noopener"
               className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/15 bg-white/5 px-5 py-4 text-sm font-bold text-white transition-colors hover:bg-white/10"
@@ -680,7 +688,7 @@ function Footer() {
             <a href={WA_URL} target="_blank" rel="noopener" className="inline-flex items-center gap-2 text-white/60 hover:text-primary">
               <MessageCircle className="h-3.5 w-3.5" /> 0896 5426 9940
             </a>
-            <a href="https://www.instagram.com/insafisports" target="_blank" rel="noopener" className="inline-flex items-center gap-2 text-white/60 hover:text-primary">
+            <a href="https://www.instagram.com/insafisports/" target="_blank" rel="noopener" className="inline-flex items-center gap-2 text-white/60 hover:text-primary">
               <Instagram className="h-3.5 w-3.5" /> @insafisports
             </a>
             <a href="https://insafisports.vercel.app" target="_blank" rel="noopener" className="inline-flex items-center gap-2 text-white/60 hover:text-primary">
