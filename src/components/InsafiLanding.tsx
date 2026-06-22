@@ -518,8 +518,6 @@ function Pricing() {
   );
 }
 
-const matIcons = [Layers, Sparkles, Zap, Wind];
-
 function Materials() {
   return (
     <section id="bahan" className="border-t border-border bg-muted/30 py-20 md:py-28">
@@ -527,7 +525,6 @@ function Materials() {
         <SectionTitle eyebrow="Keterangan Bahan" title="Pilih material sesuai karakter tim." />
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {materials.map((m, i) => {
-            const Icon = matIcons[i] ?? Layers;
             return (
               <motion.article
                 key={m.name}
@@ -539,10 +536,13 @@ function Materials() {
                 className="group relative overflow-hidden rounded-2xl border border-border bg-card p-6 transition-shadow hover:shadow-[var(--shadow-elegant)]"
               >
                 <div className="absolute -right-6 -top-6 h-24 w-24 rounded-full bg-primary/10 transition-transform group-hover:scale-150" />
-                <div className="relative grid h-11 w-11 place-items-center rounded-xl bg-[var(--charcoal)] text-primary">
-                  <Icon className="h-5 w-5" />
+                <div className="relative flex items-center justify-between">
+                  <span className="font-display text-xs font-bold uppercase tracking-[0.2em] text-muted-foreground">
+                    0{i + 1}
+                  </span>
+                  <span className="h-1.5 w-8 rounded-full bg-primary" />
                 </div>
-                <h3 className="relative mt-4 font-display text-lg font-bold">{m.name}</h3>
+                <h3 className="relative mt-5 font-display text-lg font-bold">{m.name}</h3>
                 <p className="relative mt-1 text-sm text-muted-foreground">{m.desc}</p>
                 <div className="relative mt-3 flex flex-wrap gap-1.5">
                   {m.items.map((it) => (
