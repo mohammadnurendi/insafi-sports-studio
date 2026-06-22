@@ -588,6 +588,7 @@ function Order() {
             className="absolute left-0 top-7 hidden h-px origin-left bg-primary md:block"
             style={{ right: "8%" }}
           />
+          <div className="absolute bottom-8 left-7 top-7 w-px bg-border md:hidden" />
 
           <div className="grid gap-4 md:grid-cols-5 md:gap-6">
             {steps.map((s, i) => (
@@ -597,21 +598,19 @@ function Order() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-80px" }}
                 transition={{ duration: 0.6, delay: i * 0.15, ease: [0.22, 1, 0.36, 1] }}
-                className="relative rounded-2xl border border-border bg-card p-5 shadow-sm md:border-0 md:bg-transparent md:p-0 md:shadow-none"
+                className="relative grid grid-cols-[3.5rem_1fr] gap-4 md:block"
               >
-                {i < steps.length - 1 && (
-                  <div className="absolute bottom-[-1.05rem] left-9 top-14 w-px bg-border md:hidden" />
-                )}
                 <motion.div
-                  initial={{ scale: 0 }}
-                  whileInView={{ scale: 1 }}
+                  initial={{ opacity: 0.75, scale: 0.92 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true, margin: "-80px" }}
                   transition={{ duration: 0.5, delay: i * 0.15 + 0.2, type: "spring", stiffness: 200 }}
-                  className="relative z-10 grid h-14 w-14 place-items-center rounded-full bg-primary font-display text-base font-bold text-primary-foreground shadow-[var(--shadow-lime)]"
+                  className="relative z-10 grid h-14 w-14 place-items-center self-start rounded-full bg-primary font-display text-base font-bold text-primary-foreground shadow-[var(--shadow-lime)]"
                 >
-                  {s.n}
+                  <span className="absolute inset-0 -z-10 rounded-full bg-primary/30 motion-safe:animate-ping md:hidden" />
+                  <span className="relative">{s.n}</span>
                 </motion.div>
-                <div className="mt-4 md:mt-4">
+                <div className="rounded-2xl border border-border bg-card p-5 shadow-sm md:mt-4 md:border-0 md:bg-transparent md:p-0 md:shadow-none">
                   <h3 className="font-display text-base font-bold">{s.title}</h3>
                   <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{s.desc}</p>
                 </div>
