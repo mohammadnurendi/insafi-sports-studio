@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, ArrowUpRight, MessageCircle, Instagram, Globe, Check, Sparkles, Layers, Zap, Wind } from "lucide-react";
+import { Menu, X, ArrowUpRight, MessageCircle, Instagram, Globe, Check } from "lucide-react";
 import {
   Dialog,
   DialogContent,
@@ -152,29 +152,42 @@ function Hero() {
           </motion.div>
         </div>
         <motion.div
-          initial={{ opacity: 0, scale: 0.95, rotate: -2 }}
-          animate={{ opacity: 1, scale: 1, rotate: 0 }}
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-          className="relative"
+          className="relative hidden md:block"
         >
-          <div className="absolute -inset-4 -z-10 rounded-3xl bg-primary/30 blur-2xl" />
-          <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-border bg-card shadow-[var(--shadow-elegant)]">
-            <div className="absolute inset-0" style={{ background: "linear-gradient(135deg, var(--charcoal) 0%, #243038 100%)" }} />
-            <div className="absolute inset-0 grid-pattern opacity-20" />
-            <div className="relative flex h-full flex-col justify-between p-6 text-[var(--charcoal-foreground)]">
-              <div className="flex items-center justify-between">
-                <span className="rounded-full bg-primary px-3 py-1 text-[10px] font-bold uppercase tracking-widest text-primary-foreground">
-                  Matchday 2026
-                </span>
-                <Sparkles className="h-5 w-5 text-primary" />
+          <div className="grid grid-cols-2 gap-4">
+            <div className="col-span-2 rounded-2xl border border-border bg-card p-6">
+              <div className="text-[10px] font-bold uppercase tracking-[0.25em] text-muted-foreground">
+                Insafi Sports — Est. Workshop
               </div>
-              <div>
-                <div className="font-display text-5xl font-bold leading-none">INSAFI</div>
-                <div className="font-display text-5xl font-bold leading-none text-primary">SPORTS</div>
-                <div className="mt-3 text-xs uppercase tracking-[0.3em] text-white/60">
-                  Custom · Premium · On-time
-                </div>
+              <div className="mt-3 font-display text-3xl font-bold leading-tight text-foreground">
+                Desain. Jahit. <span className="text-primary">Kirim.</span>
               </div>
+              <p className="mt-2 text-sm text-muted-foreground">
+                Workflow rapi dari mockup digital, approval, sampai jersey siap kandang & tandang.
+              </p>
+            </div>
+            <div className="rounded-2xl border border-border bg-[var(--charcoal)] p-5 text-[var(--charcoal-foreground)]">
+              <div className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary">Lead time</div>
+              <div className="mt-2 font-display text-4xl font-bold">14<span className="text-primary">d</span></div>
+              <div className="mt-1 text-xs text-white/60">Rata-rata produksi</div>
+            </div>
+            <div className="rounded-2xl border border-border bg-card p-5">
+              <div className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground">Revisi desain</div>
+              <div className="mt-2 font-display text-4xl font-bold text-foreground">∞</div>
+              <div className="mt-1 text-xs text-muted-foreground">Sampai oke</div>
+            </div>
+            <div className="rounded-2xl border border-border bg-card p-5">
+              <div className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground">Bahan</div>
+              <div className="mt-2 font-display text-2xl font-bold text-foreground">6+ pilihan</div>
+              <div className="mt-1 text-xs text-muted-foreground">Dryfit · Serena · Milano</div>
+            </div>
+            <div className="rounded-2xl border border-border bg-card p-5">
+              <div className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground">Garansi</div>
+              <div className="mt-2 font-display text-2xl font-bold text-foreground">Reprint</div>
+              <div className="mt-1 text-xs text-muted-foreground">Untuk cacat produksi</div>
             </div>
           </div>
         </motion.div>
@@ -505,8 +518,6 @@ function Pricing() {
   );
 }
 
-const matIcons = [Layers, Sparkles, Zap, Wind];
-
 function Materials() {
   return (
     <section id="bahan" className="border-t border-border bg-muted/30 py-20 md:py-28">
@@ -514,7 +525,6 @@ function Materials() {
         <SectionTitle eyebrow="Keterangan Bahan" title="Pilih material sesuai karakter tim." />
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {materials.map((m, i) => {
-            const Icon = matIcons[i] ?? Layers;
             return (
               <motion.article
                 key={m.name}
@@ -526,10 +536,13 @@ function Materials() {
                 className="group relative overflow-hidden rounded-2xl border border-border bg-card p-6 transition-shadow hover:shadow-[var(--shadow-elegant)]"
               >
                 <div className="absolute -right-6 -top-6 h-24 w-24 rounded-full bg-primary/10 transition-transform group-hover:scale-150" />
-                <div className="relative grid h-11 w-11 place-items-center rounded-xl bg-[var(--charcoal)] text-primary">
-                  <Icon className="h-5 w-5" />
+                <div className="relative flex items-center justify-between">
+                  <span className="font-display text-xs font-bold uppercase tracking-[0.2em] text-muted-foreground">
+                    0{i + 1}
+                  </span>
+                  <span className="h-1.5 w-8 rounded-full bg-primary" />
                 </div>
-                <h3 className="relative mt-4 font-display text-lg font-bold">{m.name}</h3>
+                <h3 className="relative mt-5 font-display text-lg font-bold">{m.name}</h3>
                 <p className="relative mt-1 text-sm text-muted-foreground">{m.desc}</p>
                 <div className="relative mt-3 flex flex-wrap gap-1.5">
                   {m.items.map((it) => (
