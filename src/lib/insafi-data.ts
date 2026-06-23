@@ -1,3 +1,14 @@
+import basketVintageCream1 from "@/assets/instagram/basket-vintage-cream-1.jpg";
+import basketVintageCream2 from "@/assets/instagram/basket-vintage-cream-2.jpg";
+import footballBlueProspect1 from "@/assets/instagram/football-blue-prospect-1.jpg";
+import footballBlueProspect2 from "@/assets/instagram/football-blue-prospect-2.jpg";
+import footballInstagramSlide1 from "@/assets/instagram/football-instagram-slide-1.jpg";
+import footballInstagramSlide2 from "@/assets/instagram/football-instagram-slide-2.jpg";
+import futsalMaroonMotion1 from "@/assets/instagram/futsal-maroon-motion-1.jpg";
+import futsalMaroonMotion2 from "@/assets/instagram/futsal-maroon-motion-2.jpg";
+import futsalScarletDetail1 from "@/assets/instagram/futsal-scarlet-detail-1.jpg";
+import futsalScarletDetail2 from "@/assets/instagram/futsal-scarlet-detail-2.jpg";
+
 export type Product = {
   id: string;
   name: string;
@@ -5,6 +16,7 @@ export type Product = {
   tagline: string;
   description: string;
   image: string;
+  gallery?: string[];
   recommendedFabric: string;
   features: string[];
   colors: string[];
@@ -32,6 +44,25 @@ export const products: Product[] = [
     startingPrice: 92000,
   },
   {
+    id: "arcade-raisey",
+    name: "Arcade Raisey",
+    category: "Football",
+    tagline: "Jersey bola gelap dengan aksen tribal.",
+    description:
+      "Referensi jersey bola dari postingan Instagram Insafi Sports. Komposisi hitam textured, aksen hijau, dan detail gold cocok untuk tim yang ingin look berani.",
+    image: footballInstagramSlide2,
+    gallery: [footballInstagramSlide2, footballInstagramSlide1],
+    recommendedFabric: "Premium — Embosh Brazil",
+    features: [
+      "Sublim full body",
+      "Kerah polo sporty",
+      "Pattern tekstur gelap",
+      "Logo & nama tim custom",
+    ],
+    colors: ["#1f1f1d", "#0f766e", "#d8c46d"],
+    startingPrice: 92000,
+  },
+  {
     id: "digital-squad",
     name: "Digital Squad",
     category: "E-Sport",
@@ -49,6 +80,25 @@ export const products: Product[] = [
     ],
     colors: ["#0b7fd0", "#7dd3fc", "#ffffff"],
     startingPrice: 95000,
+  },
+  {
+    id: "vintage-cream",
+    name: "Vintage Cream",
+    category: "Basket",
+    tagline: "Look vintage dengan garis klasik.",
+    description:
+      "Desain cream dengan garis vertikal, aksen gold, dan collar hijau tua. Tampilan clean untuk tim yang ingin identitas elegan.",
+    image: basketVintageCream1,
+    gallery: [basketVintageCream1, basketVintageCream2],
+    recommendedFabric: "Premium — Embosh Brazil",
+    features: [
+      "Sublim full body",
+      "Kerah polo custom",
+      "Aksen stripe klasik",
+      "Badge & sponsor custom",
+    ],
+    colors: ["#efe4cf", "#123c35", "#c89b2c"],
+    startingPrice: 92000,
   },
   {
     id: "court-classic",
@@ -70,6 +120,44 @@ export const products: Product[] = [
     startingPrice: 87000,
   },
   {
+    id: "maroon-motion",
+    name: "Maroon Motion",
+    category: "Futsal",
+    tagline: "Putih clean dengan aksen maroon.",
+    description:
+      "Jersey futsal bernuansa putih dan maroon dengan komposisi garis diagonal. Cocok untuk tim yang ingin tampilan ringan tapi tetap berkarakter.",
+    image: futsalMaroonMotion1,
+    gallery: [futsalMaroonMotion1, futsalMaroonMotion2],
+    recommendedFabric: "Microcool / Ultracool",
+    features: [
+      "Dry-fit cepat kering",
+      "Aksen diagonal dinamis",
+      "Kerah V-neck rapi",
+      "Logo tim dan sponsor custom",
+    ],
+    colors: ["#f5efe7", "#8e1f26", "#4f6f8f"],
+    startingPrice: 102000,
+  },
+  {
+    id: "scarlet-detail",
+    name: "Scarlet Detail",
+    category: "Futsal",
+    tagline: "Detail close-up hitam merah.",
+    description:
+      "Referensi detail jersey futsal dengan aksen merah tegas, kerah hitam, dan finishing label rapi untuk identitas tim.",
+    image: futsalScarletDetail1,
+    gallery: [futsalScarletDetail1, futsalScarletDetail2],
+    recommendedFabric: "Microcool / Ultracool",
+    features: [
+      "Detail kerah sporty",
+      "Finishing label ukuran",
+      "Pattern halus pada body",
+      "Warna sponsor custom",
+    ],
+    colors: ["#141414", "#e11d48", "#f3f4f6"],
+    startingPrice: 102000,
+  },
+  {
     id: "red-tempo",
     name: "Red Tempo",
     category: "Futsal",
@@ -87,6 +175,25 @@ export const products: Product[] = [
     ],
     colors: ["#e11d2e", "#ffffff", "#c4c7cc"],
     startingPrice: 102000,
+  },
+  {
+    id: "blue-prospect",
+    name: "Blue Prospect",
+    category: "Football",
+    tagline: "Biru tegas untuk identitas tim.",
+    description:
+      "Desain football biru dengan aksen merah tipis dan putih. Cocok untuk tim yang ingin look simple, terang, dan mudah dikenali.",
+    image: footballBlueProspect1,
+    gallery: [footballBlueProspect1, footballBlueProspect2],
+    recommendedFabric: "Premium — Embosh Brazil",
+    features: [
+      "Sublim full body",
+      "Kerah V-neck sporty",
+      "Aksen panel merah",
+      "Nama tim dan logo custom",
+    ],
+    colors: ["#075da8", "#ffffff", "#b91c1c"],
+    startingPrice: 92000,
   },
 ];
 

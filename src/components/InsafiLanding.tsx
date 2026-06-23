@@ -1,6 +1,6 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, ArrowUpRight, MessageCircle, Instagram, Globe, Check } from "lucide-react";
+import { Menu, X, ArrowUpRight, MessageCircle, Instagram, Globe, Check, ChevronLeft, ChevronRight } from "lucide-react";
 import {
   Dialog,
   DialogContent,
@@ -51,6 +51,17 @@ const productImageBackgrounds: Partial<Record<Product["id"], string>> = {
 
 const getProductImageBackground = (id: Product["id"]) =>
   productImageBackgrounds[id] ?? "bg-white";
+
+const coverProductImages = new Set([
+  "arcade-raisey",
+  "vintage-cream",
+  "maroon-motion",
+  "scarlet-detail",
+  "blue-prospect",
+]);
+
+const getProductImageFit = (id: Product["id"]) =>
+  coverProductImages.has(id) ? "object-cover p-0" : "object-contain p-2";
 
 function Header() {
   const [open, setOpen] = useState(false);
@@ -255,7 +266,7 @@ function ProductCard({ p, onOpen, i }: { p: Product; onOpen: () => void; i: numb
           src={p.image}
           alt={p.name}
           loading="lazy"
-          className="h-full w-full object-contain p-2 transition-transform duration-700 group-hover:scale-105"
+          className={`h-full w-full transition-transform duration-700 group-hover:scale-105 ${getProductImageFit(p.id)}`}
         />
         <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/60 to-transparent p-4">
           <span className="inline-block rounded-full bg-primary px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-primary-foreground">
@@ -265,6 +276,11 @@ function ProductCard({ p, onOpen, i }: { p: Product; onOpen: () => void; i: numb
         <div className="absolute right-3 top-3 grid h-9 w-9 place-items-center rounded-full bg-background/95 text-foreground opacity-0 transition-opacity group-hover:opacity-100">
           <ArrowUpRight className="h-4 w-4" />
         </div>
+        {p.gallery && p.gallery.length > 1 && (
+          <div className="absolute left-3 top-3 rounded-full bg-background/95 px-2.5 py-1 text-[10px] font-bold text-foreground shadow-sm">
+            {p.gallery.length} slide
+          </div>
+        )}
       </div>
       <div className="p-4">
         <h3 className="font-display text-lg font-bold">{p.name}</h3>
@@ -278,14 +294,66 @@ function ProductCard({ p, onOpen, i }: { p: Product; onOpen: () => void; i: numb
   );
 }
 
+function ProductGallery({ product, gallery }: { product: Product; gallery: string[] }) {
+  const [active, setActive] = useState(0);
+  const hasMany = gallery.length > 1;
+
+  useEffect(() => {
+    setActive(0);
+  }, [product.id]);
+
+  return (
+    <>
+      <img
+        src={gallery[active] ?? product.image}
+        alt={hasMany ? `${product.name} slide ${active + 1}` : product.name}
+        className="absolute inset-0 h-full w-full object-contain p-3"
+      />
+      {hasMany && (
+        <>
+          <button
+            type="button"
+            onClick={() => setActive((value) => (value === 0 ? gallery.length - 1 : value - 1))}
+            className="absolute left-3 top-1/2 grid h-9 w-9 -translate-y-1/2 place-items-center rounded-full bg-white/90 text-foreground shadow-sm transition-colors hover:bg-white"
+            aria-label="Slide sebelumnya"
+          >
+            <ChevronLeft className="h-5 w-5" />
+          </button>
+          <button
+            type="button"
+            onClick={() => setActive((value) => (value + 1) % gallery.length)}
+            className="absolute right-3 top-1/2 grid h-9 w-9 -translate-y-1/2 place-items-center rounded-full bg-white/90 text-foreground shadow-sm transition-colors hover:bg-white"
+            aria-label="Slide berikutnya"
+          >
+            <ChevronRight className="h-5 w-5" />
+          </button>
+          <div className="absolute bottom-4 left-1/2 flex -translate-x-1/2 gap-1.5 rounded-full bg-black/35 px-2 py-1 backdrop-blur-sm">
+            {gallery.map((image, index) => (
+              <button
+                key={image}
+                type="button"
+                onClick={() => setActive(index)}
+                className={`h-1.5 rounded-full transition-all ${active === index ? "w-4 bg-white" : "w-1.5 bg-white/60"}`}
+                aria-label={`Buka slide ${index + 1}`}
+              />
+            ))}
+          </div>
+        </>
+      )}
+    </>
+  );
+}
+
 function ProductModal({ product, onClose }: { product: Product | null; onClose: () => void }) {
+  const gallery = product?.gallery?.length ? product.gallery : product ? [product.image] : [];
+
   return (
     <Dialog open={!!product} onOpenChange={(o) => !o && onClose()}>
       <DialogContent className="max-h-[calc(100dvh-2rem)] max-w-3xl overflow-y-auto p-0 sm:rounded-2xl">
         {product && (
           <div className="grid md:grid-cols-[1.05fr_1fr]">
             <div className={`relative aspect-square ${getProductImageBackground(product.id)} md:aspect-auto md:min-h-[480px]`}>
-              <img src={product.image} alt={product.name} className="absolute inset-0 h-full w-full object-contain p-3" />
+              <ProductGallery product={product} gallery={gallery} />
               <div className="absolute left-4 top-4">
                 <span className="rounded-full bg-primary px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-primary-foreground">
                   {product.category}
