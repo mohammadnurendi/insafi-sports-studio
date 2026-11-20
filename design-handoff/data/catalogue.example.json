@@ -1,0 +1,278 @@
+{
+  "developmentOnly": true,
+  "items": [
+    {
+      "id": "d-01",
+      "code": "D-01",
+      "name": "Emerald Motion",
+      "kind": "design",
+      "tags": [
+        "football"
+      ],
+      "color": "emerald",
+      "images": {
+        "front": null,
+        "back": null
+      },
+      "publicUrl": "/katalog?desain=d-01",
+      "developmentOnly": true,
+      "sourceReference": "references/final/02-katalog.png"
+    },
+    {
+      "id": "d-02",
+      "code": "D-02",
+      "name": "Blue Line",
+      "kind": "design",
+      "tags": [
+        "football"
+      ],
+      "color": "blue",
+      "images": {
+        "front": null,
+        "back": null
+      },
+      "publicUrl": "/katalog?desain=d-02",
+      "developmentOnly": true,
+      "sourceReference": "references/final/02-katalog.png"
+    },
+    {
+      "id": "d-03",
+      "code": "D-03",
+      "name": "Pink Rush",
+      "kind": "design",
+      "tags": [
+        "football"
+      ],
+      "color": "pink",
+      "images": {
+        "front": null,
+        "back": null
+      },
+      "publicUrl": "/katalog?desain=d-03",
+      "developmentOnly": true,
+      "sourceReference": "references/final/02-katalog.png"
+    },
+    {
+      "id": "d-04",
+      "code": "D-04",
+      "name": "Purple Night",
+      "kind": "design",
+      "tags": [
+        "football"
+      ],
+      "color": "purple",
+      "images": {
+        "front": null,
+        "back": null
+      },
+      "publicUrl": "/katalog?desain=d-04",
+      "developmentOnly": true,
+      "sourceReference": "references/final/02-katalog.png"
+    },
+    {
+      "id": "d-05",
+      "code": "D-05",
+      "name": "Heritage Cream",
+      "kind": "design",
+      "tags": [
+        "football"
+      ],
+      "color": "cream",
+      "images": {
+        "front": null,
+        "back": null
+      },
+      "publicUrl": "/katalog?desain=d-05",
+      "developmentOnly": true,
+      "sourceReference": "references/final/02-katalog.png"
+    },
+    {
+      "id": "d-06",
+      "code": "D-06",
+      "name": "Orange Tempo",
+      "kind": "design",
+      "tags": [
+        "football"
+      ],
+      "color": "orange",
+      "images": {
+        "front": null,
+        "back": null
+      },
+      "publicUrl": "/katalog?desain=d-06",
+      "developmentOnly": true,
+      "sourceReference": "references/final/02-katalog.png"
+    },
+    {
+      "id": "d-07",
+      "code": "D-07",
+      "name": "Navy Stripe",
+      "kind": "design",
+      "tags": [
+        "football"
+      ],
+      "color": "white-navy",
+      "images": {
+        "front": null,
+        "back": null
+      },
+      "publicUrl": "/katalog?desain=d-07",
+      "developmentOnly": true,
+      "sourceReference": "references/final/02-katalog.png"
+    },
+    {
+      "id": "d-08",
+      "code": "D-08",
+      "name": "Forest Gold",
+      "kind": "design",
+      "tags": [
+        "football"
+      ],
+      "color": "forest",
+      "images": {
+        "front": null,
+        "back": null
+      },
+      "publicUrl": "/katalog?desain=d-08",
+      "developmentOnly": true,
+      "sourceReference": "references/final/02-katalog.png"
+    },
+    {
+      "id": "d-09",
+      "code": "D-09",
+      "name": "Yellow Strike",
+      "kind": "design",
+      "tags": [
+        "football"
+      ],
+      "color": "yellow",
+      "images": {
+        "front": null,
+        "back": null
+      },
+      "publicUrl": "/katalog?desain=d-09",
+      "developmentOnly": true,
+      "sourceReference": "references/final/02-katalog.png"
+    },
+    {
+      "id": "d-10",
+      "code": "D-10",
+      "name": "Sky Away",
+      "kind": "design",
+      "tags": [
+        "football"
+      ],
+      "color": "sky-blue",
+      "images": {
+        "front": null,
+        "back": null
+      },
+      "publicUrl": "/katalog?desain=d-10",
+      "developmentOnly": true,
+      "sourceReference": "references/final/02-katalog.png"
+    },
+    {
+      "id": "d-11",
+      "code": "D-11",
+      "name": "Red Fade",
+      "kind": "design",
+      "tags": [
+        "football"
+      ],
+      "color": "red-white",
+      "images": {
+        "front": null,
+        "back": null
+      },
+      "publicUrl": "/katalog?desain=d-11",
+      "developmentOnly": true,
+      "sourceReference": "references/final/02-katalog.png"
+    },
+    {
+      "id": "d-12",
+      "code": "D-12",
+      "name": "Scarlet",
+      "kind": "design",
+      "tags": [
+        "football"
+      ],
+      "color": "red",
+      "images": {
+        "front": null,
+        "back": null
+      },
+      "publicUrl": "/katalog?desain=d-12",
+      "developmentOnly": true,
+      "sourceReference": "references/final/02-katalog.png"
+    },
+    {
+      "id": "d-13",
+      "code": "D-13",
+      "name": "Olive Check",
+      "kind": "design",
+      "tags": [
+        "football"
+      ],
+      "color": "olive",
+      "images": {
+        "front": null,
+        "back": null
+      },
+      "publicUrl": "/katalog?desain=d-13",
+      "developmentOnly": true,
+      "sourceReference": "references/final/02-katalog.png"
+    },
+    {
+      "id": "d-14",
+      "code": "D-14",
+      "name": "Yellow Edge",
+      "kind": "design",
+      "tags": [
+        "football"
+      ],
+      "color": "yellow-black",
+      "images": {
+        "front": null,
+        "back": null
+      },
+      "publicUrl": "/katalog?desain=d-14",
+      "developmentOnly": true,
+      "sourceReference": "references/final/02-katalog.png"
+    },
+    {
+      "id": "d-15",
+      "code": "D-15",
+      "name": "Teal Line",
+      "kind": "design",
+      "tags": [
+        "football"
+      ],
+      "color": "teal",
+      "images": {
+        "front": null,
+        "back": null
+      },
+      "publicUrl": "/katalog?desain=d-15",
+      "developmentOnly": true,
+      "sourceReference": "references/final/02-katalog.png"
+    },
+    {
+      "id": "d-16",
+      "code": "D-16",
+      "name": "Cream Away",
+      "kind": "design",
+      "tags": [
+        "football"
+      ],
+      "color": "cream-olive",
+      "images": {
+        "front": null,
+        "back": null
+      },
+      "publicUrl": "/katalog?desain=d-16",
+      "developmentOnly": true,
+      "sourceReference": "references/final/02-katalog.png"
+    }
+  ]
+}
+

@@ -1,0 +1,36 @@
+/* Starting placement only. Adapt to existing JSX/layout and inspect at desktop/mobile widths. */
+/* Image src in app: /assets/heroes/insafi-hero-model.png; width=1024 height=1536. */
+/* Keep its alpha. Never recolor, distort or place a rectangular background behind the cutout. */
+.home-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #101214;
+  color: #fff;
+  min-height: clamp(34rem, 48vw, 50rem);
+}
+.home-hero__model {
+  position: absolute;
+  z-index: 0;
+  right: clamp(0rem, 3vw, 4rem);
+  bottom: 0;
+  height: 100%;
+  width: auto;
+  max-width: 60%;
+  object-fit: contain;
+  object-position: right bottom;
+  pointer-events: none;
+}
+.home-hero__content {
+  position: relative;
+  z-index: 1;
+  padding-block: clamp(3rem, 7vw, 7rem);
+  max-width: 56%;
+}
+@media (max-width: 47.99rem) {
+  .home-hero { min-height: 42rem; }
+  .home-hero__content { max-width: 100%; padding-top: 2rem; padding-bottom: 26rem; }
+  .home-hero__model { max-width: 85%; height: 26rem; right: 0; }
+}
+/* PNG 01-home remains the overall layout reference. The supplied navy model overrides its old model only. */
+

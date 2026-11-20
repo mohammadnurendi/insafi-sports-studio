@@ -1,0 +1,3 @@
+FINALISASI DATA DAN KESIAPAN RILIS INSAFI
+Baca data/STATUS-DATA.csv dan qa/OPEN-ITEMS.md. Masukkan data asli yang sudah diberikan pemilik, periksa size chart/kerah/pembayaran/pricelist/kontak/foto. Jangan merilis fixture sebagai data final. Pertahankan visual delapan PNG. Jalankan build, checks relevan dan screenshot final. Sediakan preview serta deployment instructions untuk hosting existing, tanpa mengganti domain atau menimpa production otomatis. Catat semua data yang masih belum disahkan secara spesifik.
+

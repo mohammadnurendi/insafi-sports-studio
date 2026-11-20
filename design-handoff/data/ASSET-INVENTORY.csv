@@ -1,0 +1,89 @@
+id,page,role,target_path,status,provenance,notes
+brand-logo,global,official logo,public/assets/brand/logo.svg,missing-standalone,concept visible in final PNG,Find actual valid official asset; vector not included
+home-hero,Home,hero model cutout,public/assets/heroes/insafi-hero-model.png,provided-selected-by-user,assets/hero/insafi-hero-model.png,Use supplied navy jersey model instead of brown reference model; transparent original included
+katalog-hero,Katalog,hero photo,public/assets/heroes/02-katalog.webp,missing-standalone,concept visible in final PNG,Match composition/crop of references/final/02-katalog.png
+material-hero,Material,hero photo,public/assets/heroes/03-material.webp,missing-standalone,concept visible in final PNG,Match composition/crop of references/final/03-material.png
+size-chart-hero,Size Chart,hero photo,public/assets/heroes/04-size-chart.webp,missing-standalone,concept visible in final PNG,Match composition/crop of references/final/04-size-chart.png
+how-to-order-hero,How to Order,hero photo,public/assets/heroes/05-how-to-order.webp,missing-standalone,concept visible in final PNG,Match composition/crop of references/final/05-how-to-order.png
+portfolio-hero,Portfolio,hero photo,public/assets/heroes/06-portofolio.webp,missing-standalone,concept visible in final PNG,Match composition/crop of references/final/06-portofolio.png
+about-us-hero,About Us,hero photo,public/assets/heroes/07-about-us.webp,missing-standalone,concept visible in final PNG,Match composition/crop of references/final/07-about-us.png
+contact-hero,Contact,hero photo,public/assets/heroes/08-contact.webp,missing-standalone,concept visible in final PNG,Match composition/crop of references/final/08-contact.png
+home-sport,Home,category photo,public/assets/home/sport.webp,missing-standalone,concept visible in final PNG,Six-panel asymmetric layout
+home-apparel,Home,category photo,public/assets/home/apparel.webp,missing-standalone,concept visible in final PNG,Six-panel asymmetric layout
+home-custom,Home,category photo,public/assets/home/custom.webp,missing-standalone,concept visible in final PNG,Six-panel asymmetric layout
+home-daily,Home,category photo,public/assets/home/daily.webp,missing-standalone,concept visible in final PNG,Six-panel asymmetric layout
+home-timeless,Home,category photo,public/assets/home/timeless.webp,missing-standalone,concept visible in final PNG,Six-panel asymmetric layout
+home-stylish,Home,category photo,public/assets/home/stylish.webp,missing-standalone,concept visible in final PNG,Six-panel asymmetric layout
+d-01-front,Katalog,catalogue image,public/assets/catalogue/front/d-01.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-01-back,Katalog,catalogue image,public/assets/catalogue/back/d-01.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-02-front,Katalog,catalogue image,public/assets/catalogue/front/d-02.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-02-back,Katalog,catalogue image,public/assets/catalogue/back/d-02.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-03-front,Katalog,catalogue image,public/assets/catalogue/front/d-03.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-03-back,Katalog,catalogue image,public/assets/catalogue/back/d-03.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-04-front,Katalog,catalogue image,public/assets/catalogue/front/d-04.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-04-back,Katalog,catalogue image,public/assets/catalogue/back/d-04.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-05-front,Katalog,catalogue image,public/assets/catalogue/front/d-05.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-05-back,Katalog,catalogue image,public/assets/catalogue/back/d-05.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-06-front,Katalog,catalogue image,public/assets/catalogue/front/d-06.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-06-back,Katalog,catalogue image,public/assets/catalogue/back/d-06.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-07-front,Katalog,catalogue image,public/assets/catalogue/front/d-07.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-07-back,Katalog,catalogue image,public/assets/catalogue/back/d-07.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-08-front,Katalog,catalogue image,public/assets/catalogue/front/d-08.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-08-back,Katalog,catalogue image,public/assets/catalogue/back/d-08.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-09-front,Katalog,catalogue image,public/assets/catalogue/front/d-09.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-09-back,Katalog,catalogue image,public/assets/catalogue/back/d-09.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-10-front,Katalog,catalogue image,public/assets/catalogue/front/d-10.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-10-back,Katalog,catalogue image,public/assets/catalogue/back/d-10.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-11-front,Katalog,catalogue image,public/assets/catalogue/front/d-11.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-11-back,Katalog,catalogue image,public/assets/catalogue/back/d-11.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-12-front,Katalog,catalogue image,public/assets/catalogue/front/d-12.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-12-back,Katalog,catalogue image,public/assets/catalogue/back/d-12.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-13-front,Katalog,catalogue image,public/assets/catalogue/front/d-13.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-13-back,Katalog,catalogue image,public/assets/catalogue/back/d-13.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-14-front,Katalog,catalogue image,public/assets/catalogue/front/d-14.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-14-back,Katalog,catalogue image,public/assets/catalogue/back/d-14.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-15-front,Katalog,catalogue image,public/assets/catalogue/front/d-15.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-15-back,Katalog,catalogue image,public/assets/catalogue/back/d-15.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-16-front,Katalog,catalogue image,public/assets/catalogue/front/d-16.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+d-16-back,Katalog,catalogue image,public/assets/catalogue/back/d-16.webp,missing-standalone,concept visible in final PNG,Back images not present in reference grid; do not invent availability
+fabric-milano,Material,fabric texture,public/assets/materials/milano.webp,missing-standalone,concept visible in final PNG,Reference textures are illustrative; use actual cloth image
+fabric-brazil,Material,fabric texture,public/assets/materials/brazil.webp,missing-standalone,concept visible in final PNG,Reference textures are illustrative; use actual cloth image
+fabric-serena,Material,fabric texture,public/assets/materials/serena.webp,missing-standalone,concept visible in final PNG,Reference textures are illustrative; use actual cloth image
+fabric-waffle,Material,fabric texture,public/assets/materials/waffle.webp,missing-standalone,concept visible in final PNG,Reference textures are illustrative; use actual cloth image
+fabric-benzema,Material,fabric texture,public/assets/materials/benzema.webp,missing-standalone,concept visible in final PNG,Reference textures are illustrative; use actual cloth image
+fabric-pique,Material,fabric texture,public/assets/materials/pique.webp,missing-standalone,concept visible in final PNG,Reference textures are illustrative; use actual cloth image
+collar-01,Size Chart,collar diagram,public/assets/collars/01.svg,missing-standalone,concept visible in final PNG,Confirm actual model and fee
+collar-02,Size Chart,collar diagram,public/assets/collars/02.svg,missing-standalone,concept visible in final PNG,Confirm actual model and fee
+collar-03,Size Chart,collar diagram,public/assets/collars/03.svg,missing-standalone,concept visible in final PNG,Confirm actual model and fee
+collar-04,Size Chart,collar diagram,public/assets/collars/04.svg,missing-standalone,concept visible in final PNG,Confirm actual model and fee
+collar-05,Size Chart,collar diagram,public/assets/collars/05.svg,missing-standalone,concept visible in final PNG,Confirm actual model and fee
+collar-06,Size Chart,collar diagram,public/assets/collars/06.svg,missing-standalone,concept visible in final PNG,Confirm actual model and fee
+collar-07,Size Chart,collar diagram,public/assets/collars/07.svg,missing-standalone,concept visible in final PNG,Confirm actual model and fee
+collar-08,Size Chart,collar diagram,public/assets/collars/08.svg,missing-standalone,concept visible in final PNG,Confirm actual model and fee
+collar-09,Size Chart,collar diagram,public/assets/collars/09.svg,missing-standalone,concept visible in final PNG,Confirm actual model and fee
+collar-10,Size Chart,collar diagram,public/assets/collars/10.svg,missing-standalone,concept visible in final PNG,Confirm actual model and fee
+collar-11,Size Chart,collar diagram,public/assets/collars/11.svg,missing-standalone,concept visible in final PNG,Confirm actual model and fee
+collar-12,Size Chart,collar diagram,public/assets/collars/12.svg,missing-standalone,concept visible in final PNG,Confirm actual model and fee
+collar-13,Size Chart,collar diagram,public/assets/collars/13.svg,missing-standalone,concept visible in final PNG,Confirm actual model and fee
+collar-14,Size Chart,collar diagram,public/assets/collars/14.svg,missing-standalone,concept visible in final PNG,Confirm actual model and fee
+portfolio-01,Portfolio,portfolio photo,public/assets/portfolio/01.webp,missing-standalone,concept visible in final PNG,"Concept mockup, replace with real work before client claim"
+portfolio-02,Portfolio,portfolio photo,public/assets/portfolio/02.webp,missing-standalone,concept visible in final PNG,"Concept mockup, replace with real work before client claim"
+portfolio-03,Portfolio,portfolio photo,public/assets/portfolio/03.webp,missing-standalone,concept visible in final PNG,"Concept mockup, replace with real work before client claim"
+portfolio-04,Portfolio,portfolio photo,public/assets/portfolio/04.webp,missing-standalone,concept visible in final PNG,"Concept mockup, replace with real work before client claim"
+portfolio-05,Portfolio,portfolio photo,public/assets/portfolio/05.webp,missing-standalone,concept visible in final PNG,"Concept mockup, replace with real work before client claim"
+portfolio-06,Portfolio,portfolio photo,public/assets/portfolio/06.webp,missing-standalone,concept visible in final PNG,"Concept mockup, replace with real work before client claim"
+portfolio-07,Portfolio,portfolio photo,public/assets/portfolio/07.webp,missing-standalone,concept visible in final PNG,"Concept mockup, replace with real work before client claim"
+portfolio-08,Portfolio,portfolio photo,public/assets/portfolio/08.webp,missing-standalone,concept visible in final PNG,"Concept mockup, replace with real work before client claim"
+portfolio-09,Portfolio,portfolio photo,public/assets/portfolio/09.webp,missing-standalone,concept visible in final PNG,"Concept mockup, replace with real work before client claim"
+portfolio-10,Portfolio,portfolio photo,public/assets/portfolio/10.webp,missing-standalone,concept visible in final PNG,"Concept mockup, replace with real work before client claim"
+portfolio-11,Portfolio,portfolio photo,public/assets/portfolio/11.webp,missing-standalone,concept visible in final PNG,"Concept mockup, replace with real work before client claim"
+portfolio-12,Portfolio,portfolio photo,public/assets/portfolio/12.webp,missing-standalone,concept visible in final PNG,"Concept mockup, replace with real work before client claim"
+portfolio-13,Portfolio,portfolio photo,public/assets/portfolio/13.webp,missing-standalone,concept visible in final PNG,"Concept mockup, replace with real work before client claim"
+portfolio-14,Portfolio,portfolio photo,public/assets/portfolio/14.webp,missing-standalone,concept visible in final PNG,"Concept mockup, replace with real work before client claim"
+portfolio-15,Portfolio,portfolio photo,public/assets/portfolio/15.webp,missing-standalone,concept visible in final PNG,"Concept mockup, replace with real work before client claim"
+portfolio-16,Portfolio,portfolio photo,public/assets/portfolio/16.webp,missing-standalone,concept visible in final PNG,"Concept mockup, replace with real work before client claim"
+portfolio-17,Portfolio,portfolio photo,public/assets/portfolio/17.webp,missing-standalone,concept visible in final PNG,"Concept mockup, replace with real work before client claim"
+portfolio-18,Portfolio,portfolio photo,public/assets/portfolio/18.webp,missing-standalone,concept visible in final PNG,"Concept mockup, replace with real work before client claim"
+about-detail-large,About Us,story photo,public/assets/about/detail-large.webp,missing-standalone,concept visible in final PNG,Do not label generated models as actual employees
+about-detail-overlap,About Us,story photo,public/assets/about/detail-overlap.webp,missing-standalone,concept visible in final PNG,Do not label generated models as actual employees
+about-vision,About Us,story photo,public/assets/about/vision.webp,missing-standalone,concept visible in final PNG,Do not label generated models as actual employees

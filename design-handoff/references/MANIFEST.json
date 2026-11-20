@@ -1,0 +1,96 @@
+{
+  "approvedDate": "2026-11-20",
+  "referenceCount": 8,
+  "notes": "Final visual references only. No superseded draft PNGs. Images unchanged.",
+  "pages": [
+    {
+      "title": "Home",
+      "route": "/",
+      "path": "references/final/01-home.png",
+      "width": 724,
+      "height": 2172,
+      "sha256": "e100b59553f0e39d84d9a5aca2bc08227695b26e81d43e4c00ebccea10d95481",
+      "status": "approved-visual-reference",
+      "standaloneAssetsIncluded": false
+    },
+    {
+      "title": "Katalog",
+      "route": "/katalog",
+      "path": "references/final/02-katalog.png",
+      "width": 763,
+      "height": 2061,
+      "sha256": "2887e072a8137f1ac26436b157ed186a62396f5104626392516f0c6db92e1d9a",
+      "status": "approved-visual-reference",
+      "standaloneAssetsIncluded": false
+    },
+    {
+      "title": "Material",
+      "route": "/material",
+      "path": "references/final/03-material.png",
+      "width": 959,
+      "height": 1641,
+      "sha256": "5e0f592635bca3f6c0df24032422a45f683b51d7b3d1563fd70a125c776d5020",
+      "status": "approved-visual-reference",
+      "standaloneAssetsIncluded": false
+    },
+    {
+      "title": "Size Chart",
+      "route": "/size-chart",
+      "path": "references/final/04-size-chart.png",
+      "width": 865,
+      "height": 1819,
+      "sha256": "2b9ed32b5b205ae621d4d6d4a6ce497c011dbf18f034e35de20ea34011256e60",
+      "status": "approved-visual-reference",
+      "standaloneAssetsIncluded": false
+    },
+    {
+      "title": "How to Order",
+      "route": "/how-to-order",
+      "path": "references/final/05-how-to-order.png",
+      "width": 841,
+      "height": 1870,
+      "sha256": "f6b6d5c9d18f2bcb4ef738e3bfe59670d48ae003b26b266f8f75b5e695288a3d",
+      "status": "approved-visual-reference",
+      "standaloneAssetsIncluded": false
+    },
+    {
+      "title": "Portfolio",
+      "route": "/portofolio",
+      "path": "references/final/06-portofolio.png",
+      "width": 724,
+      "height": 2172,
+      "sha256": "a96b76bbcdd9121578419a8870c6cf942e91fca05133c69317cbfffba98f6b24",
+      "status": "approved-visual-reference",
+      "standaloneAssetsIncluded": false
+    },
+    {
+      "title": "About Us",
+      "route": "/about-us",
+      "path": "references/final/07-about-us.png",
+      "width": 783,
+      "height": 2009,
+      "sha256": "b44d1a4963a817e7f5eb1b2ce397a9802f91dd264ce6037dafcf68c564e6feae",
+      "status": "approved-visual-reference",
+      "standaloneAssetsIncluded": false
+    },
+    {
+      "title": "Contact",
+      "route": "/contact",
+      "path": "references/final/08-contact.png",
+      "width": 1006,
+      "height": 1564,
+      "sha256": "12dd6f4ace599b75e6ee446547b0c28542301d11d4d8df6a511f3a774ef3c113",
+      "status": "approved-visual-reference",
+      "standaloneAssetsIncluded": false
+    }
+  ],
+  "overrides": [
+    {
+      "page": "Home",
+      "route": "/",
+      "area": "hero model only",
+      "asset": "assets/hero/insafi-hero-model.png",
+      "instruction": "Replace brown jersey model with supplied navy jersey model; preserve layout, copy, background and all other sections."
+    }
+  ]
+}

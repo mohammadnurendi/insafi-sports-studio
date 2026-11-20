@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { InsafiLanding } from "@/components/InsafiLanding";
+import { SitePage } from "@/components/SitePage";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -17,5 +17,5 @@ export const Route = createFileRoute("/")({
       },
     ],
   }),
-  component: InsafiLanding,
+  component: () => <SitePage page="home" />,
 });

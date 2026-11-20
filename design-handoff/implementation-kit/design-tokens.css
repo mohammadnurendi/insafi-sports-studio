@@ -1,0 +1,42 @@
+:root {
+  --brand-lime: #b9e600;
+  --ink: #121416;
+  --charcoal: #1b2026;
+  --night: #080909;
+  --paper: #f3f8f9;
+  --white: #fff;
+  --muted-light: #b9bec0;
+  --muted-dark: #5d6266;
+  --border-light: #d9dfe1;
+  --border-dark: #303436;
+  /* Match licensed font files to references; these are role slots, not bundled fonts. */
+  --font-body: "Insafi Body", "Arial", sans-serif;
+  --font-display: "Insafi Wide", "Arial Black", sans-serif;
+  --font-condensed: "Insafi Condensed", "Impact", sans-serif;
+  --content-max: 78rem;
+  --gutter: clamp(1.25rem, 4.6vw, 5rem);
+  --section-space: clamp(3rem, 6vw, 6rem);
+  --radius-image: .75rem;
+  --radius-card: .875rem;
+  --radius-pill: 999px;
+  --motion-fast: 180ms;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: var(--font-body); color: var(--ink); }
+img { display: block; max-width: 100%; }
+button, input, select, textarea { font: inherit; }
+a, button { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--brand-lime); outline-offset: 4px; }
+.insafi-container { width: min(calc(100% - 2 * var(--gutter)), var(--content-max)); margin-inline: auto; }
+.insafi-section { padding-block: var(--section-space); }
+.insafi-display { font-family: var(--font-display); font-weight: 900; line-height: .98; letter-spacing: -.035em; text-wrap: balance; }
+.insafi-button { display: inline-flex; justify-content: center; align-items: center; gap: .65em; min-height: 44px; padding: .8rem 1.3rem; border: 1px solid transparent; border-radius: var(--radius-pill); text-decoration: none; font-weight: 700; }
+.insafi-button--lime { background: var(--brand-lime); color: var(--ink); }
+.insafi-button--outline { background: transparent; color: inherit; border-color: currentColor; }
+/* Starting tokens only. Per-page composition, sizing and crop MUST follow PNGs. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+

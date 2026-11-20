@@ -1,0 +1,8 @@
+LANJUT TASK INSAFI SPORTS — Audit dan fondasi
+
+Folder handoff: design-handoff. Baca AGENTS.md, README dan progress terlebih dahulu. PNG FINAL adalah kontrak visual. Semua koreksi user tetap berlaku.
+
+Audit repository, lindungi perubahan existing. Baca semua 8 PNG, catat section proportions dan aset. Implementasikan shared header/footer/routes/tokens. Jangan menunggu aset sempurna untuk menyusun layout. Ikuti docs/00-WORKFLOW.md fase0–3.
+
+Kerjakan sampai hasil konkret dapat dijalankan dan diperiksa. Jangan berhenti pada rencana atau meminta persetujuan desain ulang. Catat berkas yang berubah, hasil checks nyata, dan next step di qa/PROGRESS.md. Blocker aset/data catat spesifik; lanjutkan pekerjaan independen. Jangan klaim selesai/pixel-perfect tanpa bukti.
+

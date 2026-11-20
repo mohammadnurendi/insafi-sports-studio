@@ -1,0 +1,186 @@
+{
+  "draftBrandCopy": true,
+  "home": {
+    "eyebrow": "CUSTOM JERSEY · BANDUNG",
+    "headline": [
+      "IDENTITAS TIM.",
+      "KUALITAS INSAFI."
+    ],
+    "supporting": "Jersey custom untuk tim, sekolah, komunitas, dan kantor.",
+    "primaryCta": "Konsultasi WhatsApp",
+    "secondaryCta": "Lihat Katalog",
+    "categories": [
+      "SPORT",
+      "APPAREL",
+      "CUSTOM",
+      "DAILY",
+      "TIMELESS",
+      "STYLISH"
+    ],
+    "why": [
+      "Desain sesuai identitas tim",
+      "Kain nyaman & quick dry",
+      "Pilihan bahan beragam",
+      "Jahitan rapi, lolos QC",
+      "Detail sesuai kebutuhan",
+      "Konsultasi sampai siap produksi"
+    ]
+  },
+  "catalogue": {
+    "hero": "KATALOG JERSEY",
+    "featured": "PILIH DESAINNYA. BUAT JADI MILIK TIMMU.",
+    "library": "KUMPULKAN YANG KAMU SUKA, KIRIM SEKALIGUS.",
+    "tabs": [
+      "Pilihan Desain",
+      "Pilihan Motif",
+      "Set Lengkap"
+    ]
+  },
+  "material": {
+    "hero": "BAHAN YANG KAMI PAKAI",
+    "explorer": "PILIH BAHAN, RASAKAN BEDANYA."
+  },
+  "size": {
+    "hero": "PANDUAN UKURAN",
+    "heading": "CARI UKURAN YANG PAS.",
+    "collarHeading": "KERAHNYA MAU DIPAKAI BUAT APA?"
+  },
+  "order": {
+    "hero": "HOW TO ORDER",
+    "heading": "DARI CHAT PERTAMA SAMPAI PAKET DI TANGAN.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Hubungi Admin",
+        "body": "Chat WhatsApp atau DM Instagram. Ceritakan kebutuhan tim kamu."
+      },
+      {
+        "step": 2,
+        "title": "Tentukan Spesifikasi",
+        "body": "Pilih model, bahan, kerah, jumlah, dan target pemakaian."
+      },
+      {
+        "step": 3,
+        "title": "Konfirmasi Penawaran",
+        "body": "Admin merangkum harga, spesifikasi, dan estimasi pesanan."
+      },
+      {
+        "step": 4,
+        "title": "Proses Desain",
+        "body": "Mockup disiapkan dan detail disepakati sebelum produksi."
+      },
+      {
+        "step": 5,
+        "title": "Konfirmasi Pembayaran",
+        "body": "Ikuti ketentuan pembayaran yang disampaikan admin."
+      },
+      {
+        "step": 6,
+        "title": "Produksi",
+        "body": "Jersey masuk proses cetak, jahit, dan pengecekan hasil."
+      },
+      {
+        "step": 7,
+        "title": "Pelunasan",
+        "body": "Selesaikan sisa pembayaran sebelum pesanan dikirim."
+      },
+      {
+        "step": 8,
+        "title": "Pengiriman",
+        "body": "Pesanan dikemas, lalu dikirim melalui ekspedisi."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Berapa minimum pemesanannya?",
+        "answer": null,
+        "answerApproved": false
+      },
+      {
+        "question": "Bagaimana ketentuan pembayarannya?",
+        "answer": null,
+        "answerApproved": false
+      },
+      {
+        "question": "Kapan pesanan masuk produksi?",
+        "answer": null,
+        "answerApproved": false
+      },
+      {
+        "question": "Berapa lama proses produksinya?",
+        "answer": null,
+        "answerApproved": false
+      },
+      {
+        "question": "Bahan apa saja yang tersedia?",
+        "answer": null,
+        "answerApproved": false
+      },
+      {
+        "question": "Bagaimana kalau ragu soal ukuran?",
+        "answer": null,
+        "answerApproved": false
+      },
+      {
+        "question": "Bisa kirim ke luar Bandung?",
+        "answer": null,
+        "answerApproved": false
+      }
+    ]
+  },
+  "portfolio": {
+    "hero": "DIPAKAI DI LAPANGAN",
+    "heading": "TIM YANG SUDAH PAKAI INSAFI.",
+    "filters": [
+      {
+        "id": "all",
+        "label": "Semua"
+      },
+      {
+        "id": "newest",
+        "label": "Terbaru"
+      },
+      {
+        "id": "on-field",
+        "label": "Di Lapangan"
+      },
+      {
+        "id": "detail",
+        "label": "Detail Jersey"
+      }
+    ],
+    "photosAreConceptUntilReplaced": true
+  },
+  "about": {
+    "hero": "TENTANG INSAFI",
+    "facts": "KENALI INSAFI, MULAI DARI DETAILNYA.",
+    "story": "IDENTITAS TIM, DIPERHATIKAN SAMPAI DETAIL.",
+    "vision": "Membantu setiap tim tampil percaya diri melalui jersey yang nyaman, berkarakter, dan mewakili identitas mereka.",
+    "values": [
+      "Kualitas di setiap detail",
+      "Terus belajar",
+      "Pelanggan didengar",
+      "Tim makin percaya diri"
+    ]
+  },
+  "contact": {
+    "hero": "CONTACT US",
+    "heading": "RANGKAI PESAN, KIRIM SEKALI KLIK.",
+    "topics": [
+      "Konsultasi desain",
+      "Tanya harga",
+      "Cek ukuran",
+      "Pilih bahan",
+      "Mulai order"
+    ],
+    "cta": "BELUM TAHU MAU MULAI DARI MANA?"
+  },
+  "footer": {
+    "statement": [
+      "Desain. Jahit.",
+      "Kirim."
+    ],
+    "supporting": "Custom jersey untuk tim, sekolah, komunitas, dan setiap cerita di lapangan."
+  }
+}
+

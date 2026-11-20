@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Insafi — Final Reference Review</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#111416;color:#fff}
+*{box-sizing:border-box}body{margin:0}header{padding:22px 24px;border-bottom:1px solid #394144}h1{font-size:22px;margin:0 0 8px}p{margin:6px 0;color:#bdc7cb;line-height:1.5}strong{color:#c2ed0e}
+.controls{display:flex;flex-wrap:wrap;gap:16px;padding:18px 24px;align-items:end;background:#1b2026}
+label{display:flex;gap:7px;flex-direction:column;font-size:13px}
+select,input[type=file],button{min-height:40px;max-width:100%;font:inherit;border:1px solid #586064;border-radius:6px;background:#111416;color:white;padding:8px}
+button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b9e600;outline-offset:3px}
+.range{width:150px;accent-color:#b9e600}.hint{padding:10px 24px;font-size:13px}
+.viewport{padding:24px;overflow:auto;min-height:60vh;background:#252b2f}.stage{position:relative;margin:auto;background:#101010;box-shadow:0 8px 40px #0008}
+.stage img{display:block;width:100%;height:auto}.stage .actual{position:absolute;inset:0 auto auto 0;pointer-events:none}
+[hidden]{display:none!important}.route{font-family:monospace;color:#b9e600}.status{padding:0 24px 14px;min-height:24px;color:#cad2d5;font-size:13px}
+</style></head>
+<body>
+<header><h1><strong>INSAFI SPORTS</strong> — 8 Final References</h1><p>Acuan desain yang sudah disetujui. Ini pembaca referensi, bukan website hasil implementasi.</p></header>
+<div class="controls">
+<label>Halaman<select id="page"></select></label>
+<label>Lebar tampilan<select id="sizing"><option value="fit">Fit area</option><option value="native">Native width</option><option value="1440">1440 px</option><option value="390">390 px (hanya skala gambar)</option></select></label>
+<label>Screenshot implementasi<input id="upload" type="file" accept="image/*"></label>
+<label>Overlay implementasi <span id="alphaLabel">50%</span><input class="range" id="alpha" type="range" min="0" max="100" value="50"></label>
+<button id="clear" type="button">Hapus overlay</button>
+</div>
+<p class="hint">Pilih screenshot pada viewport yang sama. Overlay hanya membantu membandingkan; tidak menilai otomatis. Berkas diproses lokal, tidak diunggah. Opsi390 hanya memperkecil PNG, bukan simulasi layout HP.</p>
+<details style="padding:12px 24px"><summary>Update Home: model navy dari user menggantikan model cokelat pada PNG</summary><p>Layout tetap mengikuti referensi; gunakan aset transparan berikut untuk orang di kanan hero.</p><img src="assets/hero/insafi-hero-model.png" alt="Model hero navy yang dipilih user" style="width:220px;height:auto;display:block;background:#171b20"></details>
+<div id="meta" class="status" aria-live="polite"></div>
+<div class="viewport"><div class="stage" id="stage"><img id="reference" alt="Referensi final"><img id="actual" class="actual" alt="Screenshot implementasi untuk overlay" hidden></div></div>
+<script>
+const pages=[{"title":"Home","route":"/","path":"references/final/01-home.png"},{"title":"Katalog","route":"/katalog","path":"references/final/02-katalog.png"},{"title":"Material","route":"/material","path":"references/final/03-material.png"},{"title":"Size Chart","route":"/size-chart","path":"references/final/04-size-chart.png"},{"title":"How to Order","route":"/how-to-order","path":"references/final/05-how-to-order.png"},{"title":"Portfolio","route":"/portofolio","path":"references/final/06-portofolio.png"},{"title":"About Us","route":"/about-us","path":"references/final/07-about-us.png"},{"title":"Contact","route":"/contact","path":"references/final/08-contact.png"}];
+const el=id=>document.getElementById(id);
+const chooser=el('page'),ref=el('reference'),actual=el('actual'),stage=el('stage');
+let uploadUrl=null;
+pages.forEach((p,i)=>{const option=document.createElement('option');option.value=i;option.textContent=(i+1)+'. '+p.title;chooser.append(option)});
+function width(){const mode=el('sizing').value;stage.style.width=mode==='fit'?Math.min(ref.naturalWidth||1000,Math.max(280,document.querySelector('.viewport').clientWidth-48))+'px':mode==='native'?ref.naturalWidth+'px':mode+'px'}
+function meta(){const p=pages[Number(chooser.value)];el('meta').textContent=p.route+' — '+ref.naturalWidth+' × '+ref.naturalHeight+' px'+(!actual.hidden?' | Overlay '+actual.naturalWidth+' × '+actual.naturalHeight+' px; lebar ditampilkan sama, tinggi tidak dipaksa.':'')}
+function reset(){actual.hidden=true;actual.removeAttribute('src');if(uploadUrl){URL.revokeObjectURL(uploadUrl);uploadUrl=null}el('upload').value='';meta()}
+function load(){reset();const p=pages[Number(chooser.value)];ref.alt='Referensi final halaman '+p.title;ref.src=p.path}
+ref.addEventListener('load',()=>{width();meta()});chooser.addEventListener('change',load);el('sizing').addEventListener('change',width);window.addEventListener('resize',width);
+el('upload').addEventListener('change',event=>{const file=event.target.files[0];if(!file)return;if(!file.type.startsWith('image/'))return;if(uploadUrl)URL.revokeObjectURL(uploadUrl);uploadUrl=URL.createObjectURL(file);actual.src=uploadUrl;actual.hidden=false;actual.style.opacity=el('alpha').value/100});
+actual.addEventListener('load',meta);el('alpha').addEventListener('input',event=>{actual.style.opacity=event.target.value/100;el('alphaLabel').textContent=event.target.value+'%'});el('clear').addEventListener('click',reset);load();
+</script></body></html>
+

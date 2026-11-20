@@ -1,0 +1,119 @@
+{
+  "approvedForProduction": false,
+  "source": "references/final/04-size-chart.png",
+  "items": [
+    {
+      "id": "collar-01",
+      "label": "Tipe 1",
+      "image": null,
+      "tags": [],
+      "extraPrice": null,
+      "availabilityApproved": false
+    },
+    {
+      "id": "collar-02",
+      "label": "Tipe 2",
+      "image": null,
+      "tags": [],
+      "extraPrice": null,
+      "availabilityApproved": false
+    },
+    {
+      "id": "collar-03",
+      "label": "Tipe 3",
+      "image": null,
+      "tags": [],
+      "extraPrice": null,
+      "availabilityApproved": false
+    },
+    {
+      "id": "collar-04",
+      "label": "Tipe 4",
+      "image": null,
+      "tags": [],
+      "extraPrice": null,
+      "availabilityApproved": false
+    },
+    {
+      "id": "collar-05",
+      "label": "Tipe 5",
+      "image": null,
+      "tags": [],
+      "extraPrice": null,
+      "availabilityApproved": false
+    },
+    {
+      "id": "collar-06",
+      "label": "Tipe 6",
+      "image": null,
+      "tags": [],
+      "extraPrice": null,
+      "availabilityApproved": false
+    },
+    {
+      "id": "collar-07",
+      "label": "Tipe 7",
+      "image": null,
+      "tags": [],
+      "extraPrice": null,
+      "availabilityApproved": false
+    },
+    {
+      "id": "collar-08",
+      "label": "Tipe 8",
+      "image": null,
+      "tags": [],
+      "extraPrice": null,
+      "availabilityApproved": false
+    },
+    {
+      "id": "collar-09",
+      "label": "Tipe 9",
+      "image": null,
+      "tags": [],
+      "extraPrice": null,
+      "availabilityApproved": false
+    },
+    {
+      "id": "collar-10",
+      "label": "Tipe 10",
+      "image": null,
+      "tags": [],
+      "extraPrice": null,
+      "availabilityApproved": false
+    },
+    {
+      "id": "collar-11",
+      "label": "Tipe 11",
+      "image": null,
+      "tags": [],
+      "extraPrice": null,
+      "availabilityApproved": false
+    },
+    {
+      "id": "collar-12",
+      "label": "Tipe 12",
+      "image": null,
+      "tags": [],
+      "extraPrice": null,
+      "availabilityApproved": false
+    },
+    {
+      "id": "collar-13",
+      "label": "Tipe 13",
+      "image": null,
+      "tags": [],
+      "extraPrice": null,
+      "availabilityApproved": false
+    },
+    {
+      "id": "collar-14",
+      "label": "Tipe 14",
+      "image": null,
+      "tags": [],
+      "extraPrice": null,
+      "availabilityApproved": false
+    }
+  ]
+}
+

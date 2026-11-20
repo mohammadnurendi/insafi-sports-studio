@@ -1,0 +1,8 @@
+LANJUT TASK INSAFI SPORTS — Order dan Portfolio
+
+Folder handoff: design-handoff. Baca AGENTS.md, README dan progress terlebih dahulu. PNG FINAL adalah kontrak visual. Semua koreksi user tetap berlaku.
+
+Implementasikan05-how-to-order.png dan06-portofolio.png.8 langkah+FAQ;portfolio masonry3 kolomfilter/lightbox. Tanpa deposit Herya dan tanpa mockup-to-field. Foto konsep jangan diklaim klien asli.
+
+Kerjakan sampai hasil konkret dapat dijalankan dan diperiksa. Jangan berhenti pada rencana atau meminta persetujuan desain ulang. Catat berkas yang berubah, hasil checks nyata, dan next step di qa/PROGRESS.md. Blocker aset/data catat spesifik; lanjutkan pekerjaan independen. Jangan klaim selesai/pixel-perfect tanpa bukti.
+

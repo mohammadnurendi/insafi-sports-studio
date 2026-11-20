@@ -1,0 +1,8 @@
+LANJUT TASK INSAFI SPORTS — Katalog
+
+Folder handoff: design-handoff. Baca AGENTS.md, README dan progress terlebih dahulu. PNG FINAL adalah kontrak visual. Semua koreksi user tetap berlaku.
+
+Implementasikan Katalog mengikuti02-katalog.png. Selesaikan tabs, front/back, favoritepersistent,selectionbar, WA dengan beberapa desain. Jangan Shopee. Jalankan skenario reload/storage rusak/tanpa pilihan.
+
+Kerjakan sampai hasil konkret dapat dijalankan dan diperiksa. Jangan berhenti pada rencana atau meminta persetujuan desain ulang. Catat berkas yang berubah, hasil checks nyata, dan next step di qa/PROGRESS.md. Blocker aset/data catat spesifik; lanjutkan pekerjaan independen. Jangan klaim selesai/pixel-perfect tanpa bukti.
+
