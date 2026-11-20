@@ -9,43 +9,18 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as SizeChartRouteImport } from './routes/size-chart'
-import { Route as PortofolioRouteImport } from './routes/portofolio'
-import { Route as MaterialRouteImport } from './routes/material'
-import { Route as KatalogRouteImport } from './routes/katalog'
-import { Route as HowToOrderRouteImport } from './routes/how-to-order'
-import { Route as ContactRouteImport } from './routes/contact'
-import { Route as AboutUsRouteImport } from './routes/about-us'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutUsRouteImport } from './routes/about-us'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as HowToOrderRouteImport } from './routes/how-to-order'
+import { Route as KatalogRouteImport } from './routes/katalog'
+import { Route as MaterialRouteImport } from './routes/material'
+import { Route as PortofolioRouteImport } from './routes/portofolio'
+import { Route as SizeChartRouteImport } from './routes/size-chart'
 
-const SizeChartRoute = SizeChartRouteImport.update({
-  id: '/size-chart',
-  path: '/size-chart',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PortofolioRoute = PortofolioRouteImport.update({
-  id: '/portofolio',
-  path: '/portofolio',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MaterialRoute = MaterialRouteImport.update({
-  id: '/material',
-  path: '/material',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const KatalogRoute = KatalogRouteImport.update({
-  id: '/katalog',
-  path: '/katalog',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const HowToOrderRoute = HowToOrderRouteImport.update({
-  id: '/how-to-order',
-  path: '/how-to-order',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ContactRoute = ContactRouteImport.update({
-  id: '/contact',
-  path: '/contact',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AboutUsRoute = AboutUsRouteImport.update({
@@ -53,9 +28,34 @@ const AboutUsRoute = AboutUsRouteImport.update({
   path: '/about-us',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HowToOrderRoute = HowToOrderRouteImport.update({
+  id: '/how-to-order',
+  path: '/how-to-order',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KatalogRoute = KatalogRouteImport.update({
+  id: '/katalog',
+  path: '/katalog',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MaterialRoute = MaterialRouteImport.update({
+  id: '/material',
+  path: '/material',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PortofolioRoute = PortofolioRouteImport.update({
+  id: '/portofolio',
+  path: '/portofolio',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SizeChartRoute = SizeChartRouteImport.update({
+  id: '/size-chart',
+  path: '/size-chart',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -136,46 +136,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/size-chart': {
-      id: '/size-chart'
-      path: '/size-chart'
-      fullPath: '/size-chart'
-      preLoaderRoute: typeof SizeChartRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/portofolio': {
-      id: '/portofolio'
-      path: '/portofolio'
-      fullPath: '/portofolio'
-      preLoaderRoute: typeof PortofolioRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/material': {
-      id: '/material'
-      path: '/material'
-      fullPath: '/material'
-      preLoaderRoute: typeof MaterialRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/katalog': {
-      id: '/katalog'
-      path: '/katalog'
-      fullPath: '/katalog'
-      preLoaderRoute: typeof KatalogRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/how-to-order': {
-      id: '/how-to-order'
-      path: '/how-to-order'
-      fullPath: '/how-to-order'
-      preLoaderRoute: typeof HowToOrderRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/contact': {
-      id: '/contact'
-      path: '/contact'
-      fullPath: '/contact'
-      preLoaderRoute: typeof ContactRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/about-us': {
@@ -185,11 +150,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutUsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/how-to-order': {
+      id: '/how-to-order'
+      path: '/how-to-order'
+      fullPath: '/how-to-order'
+      preLoaderRoute: typeof HowToOrderRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/katalog': {
+      id: '/katalog'
+      path: '/katalog'
+      fullPath: '/katalog'
+      preLoaderRoute: typeof KatalogRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/material': {
+      id: '/material'
+      path: '/material'
+      fullPath: '/material'
+      preLoaderRoute: typeof MaterialRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/portofolio': {
+      id: '/portofolio'
+      path: '/portofolio'
+      fullPath: '/portofolio'
+      preLoaderRoute: typeof PortofolioRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/size-chart': {
+      id: '/size-chart'
+      path: '/size-chart'
+      fullPath: '/size-chart'
+      preLoaderRoute: typeof SizeChartRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
