@@ -1,0 +1,182 @@
+{
+  "source": "Website Insafi observed in session; availability/specifications need approval",
+  "tiers": [
+    {
+      "id": "reguler",
+      "name": "Reguler",
+      "summary": "Pilihan ekonomis",
+      "fabrics": [
+        {
+          "id": "milano",
+          "name": "Milano",
+          "image": null,
+          "gsm": null,
+          "price": null,
+          "performanceClaims": [],
+          "availabilityApproved": false
+        },
+        {
+          "id": "brazil",
+          "name": "Brazil",
+          "image": null,
+          "gsm": null,
+          "price": null,
+          "performanceClaims": [],
+          "availabilityApproved": false
+        },
+        {
+          "id": "serena",
+          "name": "Serena",
+          "image": null,
+          "gsm": null,
+          "price": null,
+          "performanceClaims": [],
+          "availabilityApproved": false
+        },
+        {
+          "id": "waffle",
+          "name": "Waffle",
+          "image": null,
+          "gsm": null,
+          "price": null,
+          "performanceClaims": [],
+          "availabilityApproved": false
+        },
+        {
+          "id": "benzema",
+          "name": "Benzema",
+          "image": null,
+          "gsm": null,
+          "price": null,
+          "performanceClaims": [],
+          "availabilityApproved": false
+        },
+        {
+          "id": "pique",
+          "name": "Pique",
+          "image": null,
+          "gsm": null,
+          "price": null,
+          "performanceClaims": [],
+          "availabilityApproved": false
+        }
+      ],
+      "approvedForProduction": false
+    },
+    {
+      "id": "premium",
+      "name": "Premium",
+      "summary": "Tekstur emboss",
+      "fabrics": [
+        {
+          "id": "embosh-brazil",
+          "name": "Embosh Brazil",
+          "image": null,
+          "gsm": null,
+          "price": null,
+          "performanceClaims": [],
+          "availabilityApproved": false
+        },
+        {
+          "id": "embosh-straw",
+          "name": "Embosh Straw",
+          "image": null,
+          "gsm": null,
+          "price": null,
+          "performanceClaims": [],
+          "availabilityApproved": false
+        },
+        {
+          "id": "embosh-mix",
+          "name": "Embosh Mix",
+          "image": null,
+          "gsm": null,
+          "price": null,
+          "performanceClaims": [],
+          "availabilityApproved": false
+        },
+        {
+          "id": "airwalk",
+          "name": "Airwalk",
+          "image": null,
+          "gsm": null,
+          "price": null,
+          "performanceClaims": [],
+          "availabilityApproved": false
+        }
+      ],
+      "approvedForProduction": false
+    },
+    {
+      "id": "top-tier",
+      "name": "Top Tier",
+      "summary": "Pilihan berkarakter",
+      "fabrics": [
+        {
+          "id": "dropneedle",
+          "name": "Dropneedle",
+          "image": null,
+          "gsm": null,
+          "price": null,
+          "performanceClaims": [],
+          "availabilityApproved": false
+        },
+        {
+          "id": "puma-smash",
+          "name": "Puma Smash",
+          "image": null,
+          "gsm": null,
+          "price": null,
+          "performanceClaims": [],
+          "availabilityApproved": false
+        },
+        {
+          "id": "rabbit",
+          "name": "Rabbit",
+          "image": null,
+          "gsm": null,
+          "price": null,
+          "performanceClaims": [],
+          "availabilityApproved": false
+        },
+        {
+          "id": "jacquard",
+          "name": "Jacquard",
+          "image": null,
+          "gsm": null,
+          "price": null,
+          "performanceClaims": [],
+          "availabilityApproved": false
+        }
+      ],
+      "approvedForProduction": false
+    },
+    {
+      "id": "microcool",
+      "name": "Microcool / Ultracool",
+      "summary": "Pilihan untuk aktivitas tim",
+      "fabrics": [
+        {
+          "id": "microcool",
+          "name": "Microcool",
+          "image": null,
+          "gsm": null,
+          "price": null,
+          "performanceClaims": [],
+          "availabilityApproved": false
+        },
+        {
+          "id": "ultracool",
+          "name": "Ultracool",
+          "image": null,
+          "gsm": null,
+          "price": null,
+          "performanceClaims": [],
+          "availabilityApproved": false
+        }
+      ],
+      "approvedForProduction": false
+    }
+  ]
+}
+

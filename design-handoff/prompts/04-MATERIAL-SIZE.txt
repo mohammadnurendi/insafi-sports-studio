@@ -1,0 +1,8 @@
+LANJUT TASK INSAFI SPORTS — Material dan ukuran
+
+Folder handoff: design-handoff. Baca AGENTS.md, README dan progress terlebih dahulu. PNG FINAL adalah kontrak visual. Semua koreksi user tetap berlaku.
+
+Implementasikan03-material.png dan04-size-chart.png. Ikuti fixture/approval data,reset tier,zoom thumbnail,validasi input ukuran,filter kerah. Jangan menjadikan size contoh standar produksi. Kedua halaman punya dark/light berbeda.
+
+Kerjakan sampai hasil konkret dapat dijalankan dan diperiksa. Jangan berhenti pada rencana atau meminta persetujuan desain ulang. Catat berkas yang berubah, hasil checks nyata, dan next step di qa/PROGRESS.md. Blocker aset/data catat spesifik; lanjutkan pekerjaan independen. Jangan klaim selesai/pixel-perfect tanpa bukti.
+

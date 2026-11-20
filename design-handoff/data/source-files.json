@@ -1,0 +1,51 @@
+[
+  {
+    "title": "Home",
+    "route": "/",
+    "sourceFilename": "exec-f03b4574-4614-4891-836e-7befa6564307.png",
+    "targetFilename": "01-home.png"
+  },
+  {
+    "title": "Katalog",
+    "route": "/katalog",
+    "sourceFilename": "exec-d8a687c6-3b61-4730-ba96-9d01e8508a3d.png",
+    "targetFilename": "02-katalog.png"
+  },
+  {
+    "title": "Material",
+    "route": "/material",
+    "sourceFilename": "exec-9398719b-234b-43d0-9337-0453b0552413.png",
+    "targetFilename": "03-material.png"
+  },
+  {
+    "title": "Size Chart",
+    "route": "/size-chart",
+    "sourceFilename": "exec-7720ef40-c746-416e-b786-58ef9757aed6.png",
+    "targetFilename": "04-size-chart.png"
+  },
+  {
+    "title": "How to Order",
+    "route": "/how-to-order",
+    "sourceFilename": "exec-834f0548-50f2-40c6-92d8-b7b45ab905d7.png",
+    "targetFilename": "05-how-to-order.png"
+  },
+  {
+    "title": "Portfolio",
+    "route": "/portofolio",
+    "sourceFilename": "exec-957d13c2-c125-4c79-ae34-a3087d50bcb9.png",
+    "targetFilename": "06-portofolio.png"
+  },
+  {
+    "title": "About Us",
+    "route": "/about-us",
+    "sourceFilename": "exec-b4874741-20eb-4958-899f-aa0462daa459.png",
+    "targetFilename": "07-about-us.png"
+  },
+  {
+    "title": "Contact",
+    "route": "/contact",
+    "sourceFilename": "exec-572f2a5b-9286-410e-ba47-c3df463bb8e7.png",
+    "targetFilename": "08-contact.png"
+  }
+]
+

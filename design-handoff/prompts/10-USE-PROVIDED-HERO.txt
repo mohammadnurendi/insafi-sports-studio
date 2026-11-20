@@ -1,0 +1,11 @@
+UPDATE ASET USER — HERO HOME INSAFI SPORTS
+
+Saya menambahkan model utama untuk hero Home. Gunakan design-handoff/assets/hero/insafi-hero-model.png (PNG transparan navy, 1024 × 1536).
+Baca docs/07-HERO-MODEL-UPDATE.md dan data/provided-assets.json.
+
+Ganti model jersey cokelat dalam referensi Home dengan aset ini. Jangan generate ulang wajah, rambut, pose, proporsi badan, logo atau desain jersey. Jangan tempelkan kotak background di belakang cutout. Letakkan model besar di kanan hero dengan transparansi asli dan background section tetap gelap.
+
+Pertahankan headline kiri IDENTITAS TIM. KUALITAS INSAFI., CTA, layout, warna dan seluruh section lainnya. Tidak ada inset baju di bawah tulisan dan tidak ada model lama kedua.
+
+Terapkan responsive, cek kepala tidak terpotong, teks/tombol tetap dapat dibaca dan digunakan. Foto-model-only override ini adalah instruksi terbaru di atas PNG Home yang masih menunjukkan jersey cokelat. Tujuh halaman lain tidak berubah. Update progress dan screenshot review.
+

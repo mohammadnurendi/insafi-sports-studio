@@ -1,0 +1,36 @@
+UPDATE USER TERBARU: model hero Home wajib memakai design-handoff/assets/hero/insafi-hero-model.png (PNG transparan dari user). Ini menggantikan model cokelat pada referensi Home; struktur dan copy tetap sama. Baca docs/07-HERO-MODEL-UPDATE.md. Jangan generate ulang model.
+
+Kamu mengerjakan rebranding website INSAFI SPORTS. Folder handoff ada di design-handoff.
+Saya sudah menyetujui semua delapan desain FINAL dalam folder tersebut. ROMBAK website mengikuti PNG tersebut sedekat mungkin. Jangan tawarkan konsep baru, jangan mendesain ulang, jangan menggabungkan semua halaman menjadi satu, dan jangan sekadar menampilkan PNG sebagai halaman.
+
+Pertama baca design-handoff/AGENTS.md, README-MULAI-DI-SINI.md, docs/00-WORKFLOW.md, docs/01-DESIGN-CONTRACT.md, docs/02-FUNCTIONAL-REQUIREMENTS.md, semua docs/pages, dan references/MANIFEST.json. BUKA delapan file PNG secara visual; jangan mengandalkan teks spesifikasi saja. Lalu baca aturan repository existing.
+
+Audit source dan stack lebih dulu. Kerjakan di repository existing bila tersedia, pertahankan data/backend/integrasi yang relevan dan perubahan lokal saya. Jika folder kerja belum berisi aplikasi, buat project React + TypeScript + Vite dengan routing, gunakan versi kompatibel yang tersedia dan lockfile, bukan instal dependency berulang. Jika repo memakai framework lain, ikuti framework itu; jangan migrasi tanpa kebutuhan.
+
+Paket adalah handoff, bukan source aplikasi selesai. implementation-kit berisi modul dasar yang boleh diadaptasi, dan references adalah acuan saja. Baca data/STATUS-DATA.csv untuk membedakan data contoh dan data bisnis. Angka ukuran contoh tidak boleh diam-diam menjadi standar produksi.
+
+Target route:
+Home / ; Katalog /katalog ; Material /material ; Size Chart /size-chart ; How to Order /how-to-order ; Portfolio /portofolio ; About Us /about-us ; Contact /contact.
+Pertahankan aliases URL lama yang dipakai repo.
+
+Terapkan design system sama: navbar putih, identitas Insafi lime/charcoal/off-white, hero fotografis, headline lebar tegas, footer Desain. Jahit. Kirim. Home hero harus memakai komposisi model jersey navy dari assets/hero/insafi-hero-model.png di kanan, headline IDENTITAS TIM. KUALITAS INSAFI. kiri, tanpa foto kecil baju di bawah tulisan.
+Setiap halaman mengikuti PNG final miliknya sendiri: Home bukan hero semua halaman. Portfolio masonry tiga kolom; Size Chart section tabel berwarna gelap; Material selector empat kelas; Contact dua kolom form gelap dan kontak terang.
+
+Larangan berlaku untuk semua halaman: tidak ada Shopee. Home tanpa video produksi, Baru Keluar dari Workshop dan Dipercaya Oleh. Portfolio tanpa Dari Mockup ke Lapangan. Jangan memunculkan kembali bagian yang sudah dihapus. Foto generatif dan metrik mockup jangan diklaim sebagai portofolio pelanggan asli.
+
+Kerjakan runtut:
+1. Audit, peta section tiap PNG, inventaris aset, setup data/types dan komponen bersama.
+2. Header/footer dan Home desktop, lanjut responsive.
+3. Katalog + favorit persisten + kirim pilihan WA.
+4. Material + thumbnail/kelas/foto detail.
+5. Size Chart + input ukuran + pilihan kerah.
+6. How to Order + FAQ.
+7. Portfolio + filter/masonry/lightbox.
+8. About Us + Contact + message builder WA.
+9. Semua route/keyboard/reduced motion/responsive/SEO/gambar/loading/error states.
+10. Screenshot tiap halaman; bandingkan dengan PNG pada lebar yang sama; perbaiki mismatch besar sebelum menyatakan selesai.
+
+Jangan meminta approval tiap fase. Simpan progress dan keputusan di qa/PROGRESS.md dan data/aset yang belum lengkap di qa/OPEN-ITEMS.md. Bila aset asli belum tersedia, gunakan media paling dekat dari materi yang diberikan dan catat keterbatasan; jangan menunggu sambil menghentikan seluruh implementasi. Jangan menambahkan stock/generative baru yang mengubah arah visual. Jangan memaksa asset beresolusi kecil terlihat setara foto original.
+
+Lakukan build dan checks relevan. Berikan cara menjalankan, file yang diubah, hasil checks yang benar-benar dilakukan, screenshot review, dan daftar keterbatasan yang masih nyata. Jangan mengklaim pixel-perfect tanpa review visual. Jangan deploy produksi atau mengganti domain pada tahap ini; hasilkan implementasi yang dapat saya review dan siap deploy pada hosting existing.
+

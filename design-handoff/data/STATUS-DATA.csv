@@ -1,0 +1,21 @@
+field,status,value,action
+brand,observed,Insafi Sports,Use
+whatsapp,observed-reconfirm,6289654269940,Reconfirm before production
+instagram,observed-reconfirm,insafisports,Reconfirm before production
+city,observed-reconfirm,Bandung,No precise street or map pin available
+minimum_order,observed-reconfirm,12,Confirm final policy
+material_tiers,observed-reconfirm,Reguler|Premium|Top Tier|Microcool-Ultracool,Confirm availability
+size_chart,reference-only,8 adult rows,Do not publish as final without approval
+children_chart,missing,,Provide actual data
+collars,reference-only,14 concept types,Confirm actual choices and fees
+prices,missing,,Use confirmed pricelist only
+payment,missing,,Never copy competitor deposit or DP
+lead_time,missing,,Ask admin in customer UI until confirmed
+portfolio_photos,concept-mockup,,Replace with actual completed jobs before real claims
+about_team_photo,concept-mockup,,Do not identify as real team
+official_logo_vector,missing,,Use valid repository asset if available
+fonts,not-bundled,,Use licensed matching fonts
+precise_address,missing,,Do not invent address
+email_tiktok,missing,,Do not invent contact channels
+
+home_hero_model,provided-selected-by-user,assets/hero/insafi-hero-model.png,Use navy jersey model instead of brown reference photo

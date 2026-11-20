@@ -1,0 +1,21 @@
+{
+  "version": "1.1.0",
+  "assets": [
+    {
+      "id": "home-hero-model",
+      "path": "assets/hero/insafi-hero-model.png",
+      "applicationPath": "public/assets/heroes/insafi-hero-model.png",
+      "sourceType": "user-provided",
+      "status": "selected-by-user",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "alt": "Model mengenakan jersey navy bermotif kontur dengan kerah putih.",
+      "sha256": "8cd123d2868c96dacd09be06ccb4fc7f240f53dd48e6f13304e86ab0221e10d8",
+      "sourceFilename": "Model in navy topographic football jersey(1).png",
+      "modifyImage": false,
+      "placement": "Right side of Home hero; no frame or inset; preserve head and jersey proportions."
+    }
+  ]
+}

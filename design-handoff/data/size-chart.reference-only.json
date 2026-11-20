@@ -1,0 +1,61 @@
+{
+  "datasetId": "reference-adult-v1",
+  "label": "Dewasa — fixture dari mockup",
+  "unit": "cm",
+  "approvedForProduction": false,
+  "source": "references/final/04-size-chart.png",
+  "warning": "Development fixture only; replace with approved Insafi chart before launch.",
+  "rows": [
+    {
+      "size": "S",
+      "width": 48,
+      "length": 68,
+      "chest": 96
+    },
+    {
+      "size": "M",
+      "width": 50,
+      "length": 70,
+      "chest": 100
+    },
+    {
+      "size": "L",
+      "width": 52,
+      "length": 72,
+      "chest": 104
+    },
+    {
+      "size": "XL",
+      "width": 54,
+      "length": 74,
+      "chest": 108
+    },
+    {
+      "size": "XXL",
+      "width": 56,
+      "length": 76,
+      "chest": 112
+    },
+    {
+      "size": "3XL",
+      "width": 58,
+      "length": 78,
+      "chest": 116
+    },
+    {
+      "size": "4XL",
+      "width": 60,
+      "length": 80,
+      "chest": 120
+    },
+    {
+      "size": "5XL",
+      "width": 62,
+      "length": 82,
+      "chest": 124
+    }
+  ],
+  "children": null,
+  "toleranceCm": null
+}
+

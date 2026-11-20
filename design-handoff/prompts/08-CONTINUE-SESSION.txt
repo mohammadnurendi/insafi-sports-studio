@@ -1,0 +1,8 @@
+LANJUT TASK INSAFI SPORTS — Lanjut sesi
+
+Folder handoff: design-handoff. Baca AGENTS.md, README dan progress terlebih dahulu. PNG FINAL adalah kontrak visual. Semua koreksi user tetap berlaku.
+
+BacaAGENTS,qa/PROGRESS.md,qa/OPEN-ITEMS.md dan Gitstatus. Lanjutkan pekerjaanyangbelumselesai;pertahankan desainfinal,tidakrestart. Selesaikan langkahberikutnyadanchecksrelevan.
+
+Kerjakan sampai hasil konkret dapat dijalankan dan diperiksa. Jangan berhenti pada rencana atau meminta persetujuan desain ulang. Catat berkas yang berubah, hasil checks nyata, dan next step di qa/PROGRESS.md. Blocker aset/data catat spesifik; lanjutkan pekerjaan independen. Jangan klaim selesai/pixel-perfect tanpa bukti.
+

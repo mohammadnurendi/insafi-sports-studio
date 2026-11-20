@@ -79,9 +79,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Insafi Sports — Custom Jersey & Apparel" },
-      { name: "description", content: "Vendor custom jersey, celana, dan apparel Insafi Sports. Desain, jahit, dan packaging rapi. Minimum order 12 pcs." },
+      {
+        name: "description",
+        content:
+          "Vendor custom jersey, celana, dan apparel Insafi Sports. Desain, jahit, dan packaging rapi. Minimum order 12 pcs.",
+      },
       { property: "og:title", content: "Insafi Sports — Custom Jersey & Apparel" },
-      { property: "og:description", content: "Custom jersey premium untuk tim, komunitas, sekolah, dan brand." },
+      {
+        property: "og:description",
+        content: "Custom jersey premium untuk tim, komunitas, sekolah, dan brand.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -89,9 +96,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "icon", type: "image/png", href: favicon },
       { rel: "apple-touch-icon", href: favicon },
       { rel: "stylesheet", href: appCss },
-      { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" },
+      {
+        rel: "stylesheet",
+      },
     ],
   }),
   shellComponent: RootShell,
@@ -102,7 +109,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="id">
       <head>
         <HeadContent />
       </head>

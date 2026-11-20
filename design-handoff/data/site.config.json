@@ -1,0 +1,104 @@
+{
+  "brand": "Insafi Sports",
+  "draft": true,
+  "domain": "https://www.insafisports.com",
+  "primaryLanguage": "id",
+  "allowBilingualCopy": true,
+  "whatsapp": {
+    "value": "6289654269940",
+    "display": "+62 896 5426 9940",
+    "status": "observed-on-existing-site-reconfirm-before-launch",
+    "source": "https://www.insafisports.com/",
+    "observedDate": "2026-11-20"
+  },
+  "instagram": {
+    "value": "insafisports",
+    "url": "https://www.instagram.com/insafisports/",
+    "status": "observed-on-existing-site-reconfirm-before-launch"
+  },
+  "location": {
+    "city": "Bandung",
+    "region": "Jawa Barat",
+    "street": null,
+    "mapUrl": null
+  },
+  "minimumOrder": {
+    "value": 12,
+    "unit": "pcs",
+    "approvedForProduction": false,
+    "status": "observed-on-existing-site-reconfirm"
+  },
+  "email": null,
+  "tiktok": null,
+  "workingHours": null,
+  "payment": {
+    "depositAmount": null,
+    "productionDpPercent": null,
+    "policyApproved": false
+  },
+  "productionLeadDays": null,
+  "revisionLimit": null,
+  "sizeToleranceCm": null,
+  "removed": {
+    "shopee": true,
+    "homeProductionVideo": true,
+    "homeLatestWorkshopGallery": true,
+    "homeTrustedLogos": true,
+    "portfolioMockupToField": true,
+    "homeInsetJersey": true
+  },
+  "routes": [
+    {
+      "title": "Home",
+      "path": "/",
+      "reference": "01-home.png"
+    },
+    {
+      "title": "Katalog",
+      "path": "/katalog",
+      "reference": "02-katalog.png"
+    },
+    {
+      "title": "Material",
+      "path": "/material",
+      "reference": "03-material.png"
+    },
+    {
+      "title": "Size Chart",
+      "path": "/size-chart",
+      "reference": "04-size-chart.png"
+    },
+    {
+      "title": "How to Order",
+      "path": "/how-to-order",
+      "reference": "05-how-to-order.png"
+    },
+    {
+      "title": "Portfolio",
+      "path": "/portofolio",
+      "reference": "06-portofolio.png"
+    },
+    {
+      "title": "About Us",
+      "path": "/about-us",
+      "reference": "07-about-us.png"
+    },
+    {
+      "title": "Contact",
+      "path": "/contact",
+      "reference": "08-contact.png"
+    }
+  ],
+  "kitVersion": "1.1.0",
+  "homeHero": {
+    "assetPath": "assets/hero/insafi-hero-model.png",
+    "applicationPath": "public/assets/heroes/insafi-hero-model.png",
+    "source": "user-provided PNG",
+    "hasAlpha": true,
+    "width": 1024,
+    "height": 1536,
+    "overrides": "Model photo only in references/final/01-home.png",
+    "preserveLayout": true,
+    "preserveFacePoseJersey": true
+  }
+}
