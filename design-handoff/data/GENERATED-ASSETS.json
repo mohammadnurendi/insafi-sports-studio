@@ -1,12 +1,13 @@
 {
   "createdDate": "2026-11-21",
-  "count": 54,
+  "count": 64,
   "notes": [
     "Original standalone assets generated for this remake; no pixels extracted from handoff screenshots.",
     "Official user logo referenced for branded garments; colors adapted with user permission.",
     "Concept imagery does not document actual customer work, staff, or approved fabric specifications.",
     "Original transparent navy hero and existing original product photographs retained separately.",
-    "Original ImageGen PNG outputs retained in generation workspace; repository contains optimized production WebPs."
+    "Original ImageGen PNG outputs retained in generation workspace; repository contains optimized production WebPs.",
+    "Product-photo review adds ten person-free detail/still-life assets. People photographs are used only in hero sections; unused prior concepts are retained for provenance."
   ],
   "assets": [
     {
@@ -872,6 +873,176 @@
       },
       "officialLogoApplied": true,
       "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/details/jersey-hanging.webp",
+      "dimensions": [1024, 1536],
+      "bytes": 256040,
+      "sha256": "e8866ef057984536dfe07643b4d83012e39fb8fcdd51b52a698894476577707f",
+      "kind": "apparel detail or still life",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-adcacc47-d299-4cc8-860a-a879777eb031",
+      "sourceSha256": "126a4d810c06505690b21ce4c242d000b280ecd96b871ef520a3cec883213b1c",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false,
+      "peoplePresent": false
+    },
+    {
+      "path": "public/media/remake/details/polo-black.webp",
+      "dimensions": [1024, 1536],
+      "bytes": 334580,
+      "sha256": "4b4c55827142d97e6efdcfd120828d792595ee981a1ca935be9672dfcdc42ab0",
+      "kind": "apparel detail or still life",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-0b879d4a-8801-4545-a520-53a2365be933",
+      "sourceSha256": "bc2914ddcf3b0362a5aa3332d6cb8abbbbe14763d43c00fa30c824566c5ac7a2",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false,
+      "peoplePresent": false
+    },
+    {
+      "path": "public/media/remake/details/polo-blue.webp",
+      "dimensions": [1536, 1024],
+      "bytes": 158022,
+      "sha256": "b080f985e7338b9f9778a9a523cbe6be53a33a7a9d84f267f62315bc9947a616",
+      "kind": "apparel detail or still life",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-97385305-9c7a-4c1e-85b8-7b0d2edf80b5",
+      "sourceSha256": "7c0187c770ea96d8f6f8adca4b9902c83c943597b3a10d4947ca16e1d7b3f4c6",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false,
+      "peoplePresent": false
+    },
+    {
+      "path": "public/media/remake/details/folded-kits.webp",
+      "dimensions": [1536, 1024],
+      "bytes": 203424,
+      "sha256": "e346636969117b1cd3f66cd86736e62b9558d5e1d495160bb3482d314dd88443",
+      "kind": "apparel detail or still life",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-fbe11413-e7d9-4b26-8d24-a2a61183b103",
+      "sourceSha256": "e12418e7179ee1bdd3eb58b65303266491f3e19858efb410167b9321a75b1cbb",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false,
+      "peoplePresent": false
+    },
+    {
+      "path": "public/media/remake/details/hem-stitch.webp",
+      "dimensions": [1536, 1024],
+      "bytes": 364544,
+      "sha256": "03b005b8ed49c31e52d4fb9fd9f0bc1f787ab91c8839d473a5e87b1506fb2e5d",
+      "kind": "apparel detail or still life",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-77f22dae-4d62-453d-af28-bba147b93fdd",
+      "sourceSha256": "7d752d58acd7130cffd3ae8de1968d751524ce9fd3cba300e0608f857ea5aeda",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false,
+      "peoplePresent": false
+    },
+    {
+      "path": "public/media/remake/details/jersey-flatlay.webp",
+      "dimensions": [1024, 1536],
+      "bytes": 393800,
+      "sha256": "de42540f0cb3315f5bad21f279acc954886546fe28aa161ec6f2807c026b2dd1",
+      "kind": "apparel detail or still life",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-13751852-2bdc-49dd-9bbe-baf2c0e1a67f",
+      "sourceSha256": "6ce6f2d5c5b72a48a355d1748a339cdd6d14794694430c241aa3ad11ead21105",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false,
+      "peoplePresent": false
+    },
+    {
+      "path": "public/media/remake/details/embroidery-cream.webp",
+      "dimensions": [1024, 1536],
+      "bytes": 308014,
+      "sha256": "f56548a19c5d63b7d1243fd31f944540343a0f5b123906c38a47dee3dc92dd12",
+      "kind": "apparel detail or still life",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-6b8f7348-38b6-437a-ae47-62bdfaa519fe",
+      "sourceSha256": "f209a5be7c25717456a032336ae16036a24c5e1ed7b90f82cec3a5ee703813d8",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false,
+      "peoplePresent": false
+    },
+    {
+      "path": "public/media/remake/details/collar-burgundy.webp",
+      "dimensions": [1024, 1536],
+      "bytes": 435206,
+      "sha256": "749b4c75f6b0bbe5d2d02091d90dc28d71348a4307fdd696b040a4c884cbe76b",
+      "kind": "apparel detail or still life",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-a28c4567-24d3-4cab-b32e-8c20f4a74d34",
+      "sourceSha256": "3526ef3d76df22b640b3fe0e3eca3baa6811e020557324e7181d32e22a56b300",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false,
+      "peoplePresent": false
+    },
+    {
+      "path": "public/media/remake/details/cuff-black.webp",
+      "dimensions": [1536, 1024],
+      "bytes": 257840,
+      "sha256": "4a2bd1b540bdb2127658192ac11ed5b32b994adaff0746f55bb8a09756778f4a",
+      "kind": "apparel detail or still life",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-ce26b54b-4c7d-4f52-99ec-d87de2dcb478",
+      "sourceSha256": "51bf405c00ce1a6f44204c4fb0076accc20e3c71bdbff8a0ec653f2131f42a47",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": false,
+      "isClientDocumentation": false,
+      "peoplePresent": false
+    },
+    {
+      "path": "public/media/remake/details/sublimation-blue.webp",
+      "dimensions": [1536, 1024],
+      "bytes": 524968,
+      "sha256": "9b2feb4b8d4f9054a4e01a40a5513bd97369af7005a8ffe1aee2e21d935f118a",
+      "kind": "apparel detail or still life",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-0f2eee83-5e81-42a2-85e7-b1a6a7430604",
+      "sourceSha256": "f19539a8a66c88adc4cb53ce02a7b5ec6910d7a91729a4dae8430a74a920a6a1",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": false,
+      "isClientDocumentation": false,
+      "peoplePresent": false
     }
   ]
 }

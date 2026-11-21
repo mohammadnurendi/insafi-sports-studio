@@ -1,5 +1,7 @@
 # Hasil validasi remake
 
+Review lanjutan foto produk dan alignment tersedia pada [PRODUCT-PHOTO-REVIEW.md](PRODUCT-PHOTO-REVIEW.md). Catatan di bawah merekam baseline remake PR #3. Hasil browser terbaru sudah diperbarui pada `BROWSER-RESULTS.json`.
+
 21 November 2026, branch `feat/sharp-assets-remake`.
 
 | Pemeriksaan                                        | Hasil                                                                                                          |

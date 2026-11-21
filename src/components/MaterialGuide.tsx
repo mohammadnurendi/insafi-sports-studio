@@ -8,6 +8,7 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 import { materials } from "@/lib/insafi-data";
+import { Marquee } from "./Marquee";
 
 const materialSummaries = [
   "Pilihan ekonomis",
@@ -49,20 +50,7 @@ export function MaterialGuide() {
           <p>Kenali tekstur dan pilihan bahan sebelum menentukan jersey tim kamu.</p>
         </div>
       </section>
-      <div className="marquee">
-        <div className="container">
-          <span>REGULER</span>
-          <span>
-            <i>/</i>PREMIUM
-          </span>
-          <span>
-            <i>/</i>TOP TIER
-          </span>
-          <span>
-            <i>/</i>MICROCOOL
-          </span>
-        </div>
-      </div>
+      <Marquee words={["REGULER", "PREMIUM", "TOP TIER", "MICROCOOL"]} />
       <section className="light-section material-section">
         <div className="container">
           <div className="section-head">
