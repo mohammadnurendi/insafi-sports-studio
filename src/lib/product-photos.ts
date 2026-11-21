@@ -54,7 +54,39 @@ export const realFeaturedProducts = [
   },
 ];
 
+export const editorialDetails = [
+  {
+    id: "detail-embroidered-crest",
+    image: "/media/jersey-details/embroidered-crest.preview.webp",
+    name: "Referensi bordir simbol pada jersey hijau tua",
+    tag: "Detail Jersey",
+    ratio: 0.8,
+  },
+  {
+    id: "detail-matte-transfer",
+    image: "/media/jersey-details/matte-transfer.preview.webp",
+    name: "Referensi aplikasi logo pada jersey navy",
+    tag: "Detail Jersey",
+    ratio: 0.8,
+  },
+  {
+    id: "detail-woven-patch",
+    image: "/media/jersey-details/woven-patch.preview.webp",
+    name: "Referensi patch dan jahitan pada jersey burgundy",
+    tag: "Detail Jersey",
+    ratio: 0.8,
+  },
+  {
+    id: "detail-double-needle-hem",
+    image: "/media/jersey-details/double-needle-hem.preview.webp",
+    name: "Referensi finishing jahitan dan rib jersey cream",
+    tag: "Detail Jersey",
+    ratio: 0.8,
+  },
+];
+
 export const productGallery = [
+  ...editorialDetails,
   {
     id: "cream-detail",
     image: creamDetail,

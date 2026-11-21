@@ -1,7 +1,7 @@
 export const materialTextures = [
   {
     id: "texture-05",
-    name: "Tekstur 05",
+    name: "Rajutan halus",
     description: "Rajutan halus dengan lipatan lembut.",
     file: "fine-knit",
     width: 1765,
@@ -9,7 +9,7 @@ export const materialTextures = [
   },
   {
     id: "texture-06",
-    name: "Tekstur 06",
+    name: "Pori mikro",
     description: "Detail pori kecil pada permukaan kain.",
     file: "micro-mesh",
     width: 1753,
@@ -17,7 +17,7 @@ export const materialTextures = [
   },
   {
     id: "texture-07",
-    name: "Tekstur 07",
+    name: "Garis memanjang",
     description: "Garis rajutan memanjang yang teratur.",
     file: "needle-stripe",
     width: 1750,
@@ -25,7 +25,7 @@ export const materialTextures = [
   },
   {
     id: "texture-08",
-    name: "Tekstur 08",
+    name: "Pori diagonal",
     description: "Pola pori halus dengan arah diagonal.",
     file: "dotted-knit",
     width: 1748,
@@ -33,7 +33,7 @@ export const materialTextures = [
   },
   {
     id: "texture-09",
-    name: "Tekstur 09",
+    name: "Rajutan kotak",
     description: "Detail rajutan kecil dan lapisan kain.",
     file: "square-knit",
     width: 1753,
@@ -41,6 +41,7 @@ export const materialTextures = [
   },
 ].map((texture) => ({
   ...texture,
+  fabricName: null as string | null,
   image: `/media/material-textures/${texture.file}.webp`,
   thumbnail: `/media/material-textures/${texture.file}.thumbnail.webp`,
 }));

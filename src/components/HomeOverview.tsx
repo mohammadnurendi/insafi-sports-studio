@@ -1,6 +1,6 @@
 import { FeaturedCarousel } from "./FeaturedCarousel";
 import { OrderCardStack } from "./OrderCardStack";
-import { productPhotos } from "@/lib/product-photos";
+import { productPhotos, editorialDetails } from "@/lib/product-photos";
 import { mixedFeaturedProducts } from "@/lib/featured-selection";
 import { startingJerseyPriceLabel } from "@/lib/quotation";
 import { materialTextures } from "@/lib/material-textures";
@@ -22,10 +22,10 @@ function MoreLink({ href, children }: { href: string; children: React.ReactNode 
 export function HomeOverview({ steps }: { steps: [string, string][] }) {
   const previews = [
     {
-      id: "label-detail",
-      image: productPhotos.scarletLabel,
+      id: editorialDetails[0].id,
+      image: editorialDetails[0].image,
       title: "Logo & identitas",
-      text: "Lihat penempatan logo dan label dari dekat.",
+      text: "Lihat referensi benang bordir dan penempatan simbol dari dekat.",
     },
     {
       id: "cream-detail",
@@ -34,10 +34,10 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
       text: "Perhatikan bentuk kerah dan komposisi desain.",
     },
     {
-      id: "maroon-detail",
-      image: productPhotos.maroonDetail,
+      id: editorialDetails[3].id,
+      image: editorialDetails[3].image,
       title: "Kain & finishing",
-      text: "Intip tekstur, tepi lengan, dan detail jahitan.",
+      text: "Intip referensi rib, tepi lengan, dan jalur jahitan.",
     },
   ];
   return (

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { useRouterState } from "@tanstack/react-router";
 import { catalogue } from "@/lib/catalogue";
 import {
   Dialog as AccessibleDialog,
@@ -132,7 +133,16 @@ function Header({ page }: { page: Page }) {
       }
     };
     window.addEventListener("keydown", close);
-    return () => window.removeEventListener("keydown", close);
+    const outside = (event: PointerEvent) => {
+      const target = event.target as Node;
+      if (!navigation.current?.contains(target) && !menuButton.current?.contains(target))
+        setOpen(false);
+    };
+    window.addEventListener("pointerdown", outside);
+    return () => {
+      window.removeEventListener("keydown", close);
+      window.removeEventListener("pointerdown", outside);
+    };
   }, [open]);
   return (
     <header className="site-header">
@@ -717,7 +727,11 @@ function Portfolio() {
                       aria-label={`Lihat ${item.name}`}
                       onClick={() => setActive(index)}
                     >
-                      <img src={item.image} alt={`Referensi ${item.name}`} loading="eager" />
+                      <img
+                        src={item.image}
+                        alt={item.name}
+                        loading={index < 3 ? "eager" : "lazy"}
+                      />
                     </button>
                   ))}
               </div>
@@ -729,7 +743,7 @@ function Portfolio() {
             </button>
           )}
           <p className="portfolio-note">
-            Foto produk dari koleksi Insafi Sports. Konsultasikan desain dan spesifikasi pilihanmu
+            Foto produk dan referensi detail jersey. Konsultasikan desain dan spesifikasi pilihanmu
             dengan admin.
           </p>
           <a className="instagram-link" href={instagram} target="_blank" rel="noopener noreferrer">
@@ -1048,10 +1062,11 @@ function Contact() {
   );
 }
 export function SitePage({ page }: { page: Page }) {
+  const locationKey = useRouterState({ select: (state) => state.location.href });
   return (
     <>
       <Header page={page} />
-      <main data-page={page}>
+      <main key={locationKey} data-page={page} id="main-content">
         {page === "home" ? (
           <Home />
         ) : page === "katalog" ? (

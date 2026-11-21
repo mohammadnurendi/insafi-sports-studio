@@ -1,0 +1,108 @@
+{
+  "assets": [
+    {
+      "id": "embroidered-crest",
+      "name": "Bordir simbol pada jersey hijau tua",
+      "sourceType": "Original ImageGen concept, not customer documentation",
+      "generationId": "exec-4dbbceae-756f-4cd6-b2d6-c3ca4932f922",
+      "files": [
+        {
+          "path": "public/media/jersey-details/embroidered-crest.webp",
+          "sha256": "bb5ca4c249f58950ed619e00122a9934d3df4b55fa9ca44417213fe9eb08ba02",
+          "bytes": 412056,
+          "dimensions": [
+            1122,
+            1402
+          ]
+        },
+        {
+          "path": "public/media/jersey-details/embroidered-crest.preview.webp",
+          "sha256": "fc37fd8708a8847dd4911433306ae2a3536e7980d2cff8195aeaf1c405fe2161",
+          "bytes": 284484,
+          "dimensions": [
+            896,
+            1120
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matte-transfer",
+      "name": "Detail aplikasi logo pada jersey navy",
+      "sourceType": "Original ImageGen concept, not customer documentation",
+      "generationId": "exec-df94b993-db0c-4025-8c35-efccc74470cd",
+      "files": [
+        {
+          "path": "public/media/jersey-details/matte-transfer.webp",
+          "sha256": "e960ac07c505df7c188acbad26bfee00f810c84509d3c9bea4e72c235fe3d973",
+          "bytes": 330100,
+          "dimensions": [
+            1122,
+            1402
+          ]
+        },
+        {
+          "path": "public/media/jersey-details/matte-transfer.preview.webp",
+          "sha256": "ba5a13b4d727a190573738c06cf92a27d1da806dd8d55f44232862b4f07a77c8",
+          "bytes": 229912,
+          "dimensions": [
+            896,
+            1120
+          ]
+        }
+      ]
+    },
+    {
+      "id": "woven-patch",
+      "name": "Patch dan jahitan pada jersey burgundy",
+      "sourceType": "Original ImageGen concept, not customer documentation",
+      "generationId": "exec-20a0d224-58e1-492a-aafc-0a14b317a42f",
+      "files": [
+        {
+          "path": "public/media/jersey-details/woven-patch.webp",
+          "sha256": "8f6db70e821e1509c5e9f0c6cba5ec7dc13e0567b72726a713274ee56fd18a44",
+          "bytes": 352628,
+          "dimensions": [
+            1122,
+            1402
+          ]
+        },
+        {
+          "path": "public/media/jersey-details/woven-patch.preview.webp",
+          "sha256": "21fcc683ad1beaba3fadf9fd082a909623637771f50899524c7561b1e51b64c2",
+          "bytes": 244138,
+          "dimensions": [
+            896,
+            1120
+          ]
+        }
+      ]
+    },
+    {
+      "id": "double-needle-hem",
+      "name": "Finishing jahitan dan rib jersey cream",
+      "sourceType": "Original ImageGen concept, not customer documentation",
+      "generationId": "exec-536e5a19-8039-46f8-9e0e-f7ae6b32b6ae",
+      "files": [
+        {
+          "path": "public/media/jersey-details/double-needle-hem.webp",
+          "sha256": "818be4059eb5136f3d2a6aa97984c8b83ee4295c1170b3d98481b1a22aca68d8",
+          "bytes": 387206,
+          "dimensions": [
+            1122,
+            1402
+          ]
+        },
+        {
+          "path": "public/media/jersey-details/double-needle-hem.preview.webp",
+          "sha256": "f2ba8c333b12b58808628f77daa7e581291e59c21a4bb55b48e3d1287ab026fd",
+          "bytes": 277380,
+          "dimensions": [
+            896,
+            1120
+          ]
+        }
+      ]
+    }
+  ]
+}
