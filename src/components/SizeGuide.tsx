@@ -1,6 +1,5 @@
 import { useId, useState } from "react";
 import logoIcon from "@/assets/logo-icon.png";
-import { productPhotos } from "@/lib/product-photos";
 
 const collarReferences = [
   { number: 1, category: "Kompetitif", style: "round" },
@@ -216,7 +215,8 @@ export function SizeGuide() {
       <section
         className="page-hero size-hero"
         style={{
-          backgroundImage: `linear-gradient(90deg, rgba(0,0,0,.58), rgba(0,0,0,.06)), url('${productPhotos.scarletFront}')`,
+          backgroundImage:
+            "linear-gradient(90deg, rgba(0,0,0,.58), rgba(0,0,0,.06)), url('/media/remake/size-hero.webp')",
         }}
       >
         <div className="container">

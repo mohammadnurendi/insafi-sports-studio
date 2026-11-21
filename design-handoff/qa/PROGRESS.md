@@ -1,5 +1,15 @@
 # Progress implementasi
 
+## Tekstur dan campuran aset hero
+
+21 November 2026 — branch `feat/fabric-texture-samples`.
+
+- Lima foto tekstur kecil terakhir diperjelas melalui remake berbasis referensi user, diekspor ke WebP, dan diberi label netral Tekstur 05–09. Empat foto awal yang lebih besar tidak diubah.
+- Preview bahan Home terhubung ke foto terkait pada Material. Thumbnail, zoom, navigasi foto, resolusi penuh, dan pesan WhatsApp kontekstual selesai.
+- Hero tekstur lama tanpa orang dipakai kembali; navy Home tetap utuh. Hero jersey lain memakai aset tanpa orang yang sudah tersedia.
+- Koleksi unggulan Home dan Katalog mencampur dua desain sebelumnya dan dua produk existing, dengan ID katalog tetap.
+- Build, TypeScript, lint (nol error), sembilan route, 45 viewport, empat kelompok interaksi, dan 20 screenshot diperiksa. Catatan ada di `qa/TEXTURE-HERO-REVIEW.md`; arahan terbaru di `docs/10-TEXTURE-AND-HERO-UPDATE.md`.
+
 ## Home terstruktur dan foto produk existing
 
 21 November 2026 — branch `feat/home-guided-overview`.

@@ -1,0 +1,359 @@
+{
+  "base": "http://127.0.0.1:3200",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "h1": 1,
+      "broken": [],
+      "hero": "radial-gradient(at 70% 45%, rgb(53, 57, 55) 0px, rgb(29, 33, 31) 39%, rgb(14, 16, 15) 78%)"
+    },
+    {
+      "route": "/katalog",
+      "status": 200,
+      "h1": 1,
+      "broken": [],
+      "hero": "linear-gradient(90deg, rgba(0, 0, 0, 0.81), rgba(0, 0, 0, 0.1)), url(\"http://127.0.0.1:3200/media/remake/custom-hanging.webp\")"
+    },
+    {
+      "route": "/material",
+      "status": 200,
+      "h1": 1,
+      "broken": [],
+      "hero": "linear-gradient(90deg, rgba(0, 0, 0, 0.48), rgba(0, 0, 0, 0.04)), url(\"http://127.0.0.1:3200/media/remake/fabric-hero.webp\")"
+    },
+    {
+      "route": "/size-chart",
+      "status": 200,
+      "h1": 1,
+      "broken": [],
+      "hero": "linear-gradient(90deg, rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.06)), url(\"http://127.0.0.1:3200/media/remake/size-hero.webp\")"
+    },
+    {
+      "route": "/how-to-order",
+      "status": 200,
+      "h1": 1,
+      "broken": [],
+      "hero": "linear-gradient(90deg, rgba(0, 0, 0, 0.81), rgba(0, 0, 0, 0.1)), url(\"http://127.0.0.1:3200/media/remake/details/folded-kits.webp\")"
+    },
+    {
+      "route": "/portofolio",
+      "status": 200,
+      "h1": 1,
+      "broken": [],
+      "hero": "linear-gradient(90deg, rgba(0, 0, 0, 0.81), rgba(0, 0, 0, 0.1)), url(\"http://127.0.0.1:3200/media/remake/fabric-hero.webp\")"
+    },
+    {
+      "route": "/about-us",
+      "status": 200,
+      "h1": 1,
+      "broken": [],
+      "hero": "linear-gradient(90deg, rgba(0, 0, 0, 0.81), rgba(0, 0, 0, 0.1)), url(\"http://127.0.0.1:3200/media/remake/stylish.webp\")"
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "h1": 1,
+      "broken": [],
+      "hero": "linear-gradient(90deg, rgba(0, 0, 0, 0.81), rgba(0, 0, 0, 0.1)), url(\"http://127.0.0.1:3200/media/remake/fabric-hero.webp\")"
+    },
+    {
+      "route": "/harga",
+      "status": 200,
+      "h1": 1,
+      "broken": [],
+      "hero": "linear-gradient(90deg, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.267)), url(\"http://127.0.0.1:3200/media/insafi-originals/basket-vintage-cream-1.preview.webp\")"
+    }
+  ],
+  "responsive": [
+    {
+      "route": "/",
+      "width": 360,
+      "viewport": 360,
+      "content": 360
+    },
+    {
+      "route": "/katalog",
+      "width": 360,
+      "viewport": 360,
+      "content": 360
+    },
+    {
+      "route": "/material",
+      "width": 360,
+      "viewport": 360,
+      "content": 360
+    },
+    {
+      "route": "/size-chart",
+      "width": 360,
+      "viewport": 360,
+      "content": 360
+    },
+    {
+      "route": "/how-to-order",
+      "width": 360,
+      "viewport": 360,
+      "content": 360
+    },
+    {
+      "route": "/portofolio",
+      "width": 360,
+      "viewport": 360,
+      "content": 360
+    },
+    {
+      "route": "/about-us",
+      "width": 360,
+      "viewport": 360,
+      "content": 360
+    },
+    {
+      "route": "/contact",
+      "width": 360,
+      "viewport": 360,
+      "content": 360
+    },
+    {
+      "route": "/harga",
+      "width": 360,
+      "viewport": 360,
+      "content": 360
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "viewport": 390,
+      "content": 390
+    },
+    {
+      "route": "/katalog",
+      "width": 390,
+      "viewport": 390,
+      "content": 390
+    },
+    {
+      "route": "/material",
+      "width": 390,
+      "viewport": 390,
+      "content": 390
+    },
+    {
+      "route": "/size-chart",
+      "width": 390,
+      "viewport": 390,
+      "content": 390
+    },
+    {
+      "route": "/how-to-order",
+      "width": 390,
+      "viewport": 390,
+      "content": 390
+    },
+    {
+      "route": "/portofolio",
+      "width": 390,
+      "viewport": 390,
+      "content": 390
+    },
+    {
+      "route": "/about-us",
+      "width": 390,
+      "viewport": 390,
+      "content": 390
+    },
+    {
+      "route": "/contact",
+      "width": 390,
+      "viewport": 390,
+      "content": 390
+    },
+    {
+      "route": "/harga",
+      "width": 390,
+      "viewport": 390,
+      "content": 390
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "viewport": 768,
+      "content": 768
+    },
+    {
+      "route": "/katalog",
+      "width": 768,
+      "viewport": 768,
+      "content": 768
+    },
+    {
+      "route": "/material",
+      "width": 768,
+      "viewport": 768,
+      "content": 768
+    },
+    {
+      "route": "/size-chart",
+      "width": 768,
+      "viewport": 768,
+      "content": 768
+    },
+    {
+      "route": "/how-to-order",
+      "width": 768,
+      "viewport": 768,
+      "content": 768
+    },
+    {
+      "route": "/portofolio",
+      "width": 768,
+      "viewport": 768,
+      "content": 768
+    },
+    {
+      "route": "/about-us",
+      "width": 768,
+      "viewport": 768,
+      "content": 768
+    },
+    {
+      "route": "/contact",
+      "width": 768,
+      "viewport": 768,
+      "content": 768
+    },
+    {
+      "route": "/harga",
+      "width": 768,
+      "viewport": 768,
+      "content": 768
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "viewport": 1024,
+      "content": 1024
+    },
+    {
+      "route": "/katalog",
+      "width": 1024,
+      "viewport": 1024,
+      "content": 1024
+    },
+    {
+      "route": "/material",
+      "width": 1024,
+      "viewport": 1024,
+      "content": 1024
+    },
+    {
+      "route": "/size-chart",
+      "width": 1024,
+      "viewport": 1024,
+      "content": 1024
+    },
+    {
+      "route": "/how-to-order",
+      "width": 1024,
+      "viewport": 1024,
+      "content": 1024
+    },
+    {
+      "route": "/portofolio",
+      "width": 1024,
+      "viewport": 1024,
+      "content": 1024
+    },
+    {
+      "route": "/about-us",
+      "width": 1024,
+      "viewport": 1024,
+      "content": 1024
+    },
+    {
+      "route": "/contact",
+      "width": 1024,
+      "viewport": 1024,
+      "content": 1024
+    },
+    {
+      "route": "/harga",
+      "width": 1024,
+      "viewport": 1024,
+      "content": 1024
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "viewport": 1440,
+      "content": 1440
+    },
+    {
+      "route": "/katalog",
+      "width": 1440,
+      "viewport": 1440,
+      "content": 1440
+    },
+    {
+      "route": "/material",
+      "width": 1440,
+      "viewport": 1440,
+      "content": 1440
+    },
+    {
+      "route": "/size-chart",
+      "width": 1440,
+      "viewport": 1440,
+      "content": 1440
+    },
+    {
+      "route": "/how-to-order",
+      "width": 1440,
+      "viewport": 1440,
+      "content": 1440
+    },
+    {
+      "route": "/portofolio",
+      "width": 1440,
+      "viewport": 1440,
+      "content": 1440
+    },
+    {
+      "route": "/about-us",
+      "width": 1440,
+      "viewport": 1440,
+      "content": 1440
+    },
+    {
+      "route": "/contact",
+      "width": 1440,
+      "viewport": 1440,
+      "content": 1440
+    },
+    {
+      "route": "/harga",
+      "width": 1440,
+      "viewport": 1440,
+      "content": 1440
+    }
+  ],
+  "interactions": [
+    {
+      "name": "Home mixes two approved designs and two existing product photos with valid catalogue links",
+      "pass": true
+    },
+    {
+      "name": "Five unique texture previews, independent named-fabric selection, and contextual WhatsApp",
+      "pass": true
+    },
+    {
+      "name": "Home texture link selects reference 07 and zoom supports navigation, full image, Escape and focus return",
+      "pass": true
+    },
+    {
+      "name": "Invalid texture link falls back safely; mobile zoom stays within viewport",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

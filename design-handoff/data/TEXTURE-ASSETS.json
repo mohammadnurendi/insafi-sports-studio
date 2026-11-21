@@ -1,0 +1,132 @@
+{
+  "date": "2026-11-21",
+  "count": 5,
+  "source": "Last five low-resolution landscape photos, references 05–09 supplied by the user in chat",
+  "notes": [
+    "First four larger emboss/rib photographs were visually reviewed as sufficiently clear and were not altered.",
+    "These are assisted clarity remakes, not byte-identical originals or verified technical swatches.",
+    "No fabric names, GSM or performance specifications are inferred. Neutral texture IDs remain until exact names are confirmed."
+  ],
+  "assets": [
+    {
+      "name": "fine-knit",
+      "inputIndex": 5,
+      "source": "User chat texture reference 05",
+      "path": "public/media/material-textures/fine-knit.webp",
+      "dimensions": [
+        1765,
+        891
+      ],
+      "bytes": 188948,
+      "sha256": "e35186218e4b849e78ef33c20e83df063e7759f0812dcb8614facd072bb3d77e",
+      "sourceType": "AI-assisted clarity remake from user chat reference",
+      "generationId": "exec-3e780342-52b2-4027-9385-3c62c234a54d",
+      "fabricNameConfirmed": false,
+      "thumbnail": {
+        "path": "public/media/material-textures/fine-knit.thumbnail.webp",
+        "dimensions": [
+          320,
+          162
+        ],
+        "bytes": 5264,
+        "sha256": "3261f7587dabd0cfca6fd4f24a6bdb34781846c609917d4fcc75c08517335807"
+      }
+    },
+    {
+      "name": "micro-mesh",
+      "inputIndex": 6,
+      "source": "User chat texture reference 06",
+      "path": "public/media/material-textures/micro-mesh.webp",
+      "dimensions": [
+        1753,
+        897
+      ],
+      "bytes": 396910,
+      "sha256": "26a12b64461fb1d313f6b82adf66ce834b7b0bfd747726e55d0b1a605c27e006",
+      "sourceType": "AI-assisted clarity remake from user chat reference",
+      "generationId": "exec-eaff796c-adcf-4437-866f-bd37100fa479",
+      "fabricNameConfirmed": false,
+      "thumbnail": {
+        "path": "public/media/material-textures/micro-mesh.thumbnail.webp",
+        "dimensions": [
+          320,
+          164
+        ],
+        "bytes": 13606,
+        "sha256": "45996e4e83e5c4012138fceedf4b6b9ba730f83a843a327647cf97a6ff132269"
+      }
+    },
+    {
+      "name": "needle-stripe",
+      "inputIndex": 7,
+      "source": "User chat texture reference 07",
+      "path": "public/media/material-textures/needle-stripe.webp",
+      "dimensions": [
+        1750,
+        899
+      ],
+      "bytes": 484164,
+      "sha256": "6784a8d075825e23c93836c1975d7d6b155be69b41b1fce4d13caae63cb3fc01",
+      "sourceType": "AI-assisted clarity remake from user chat reference",
+      "generationId": "exec-155e6957-5ac0-4e6b-9cbb-514abb931660",
+      "fabricNameConfirmed": false,
+      "thumbnail": {
+        "path": "public/media/material-textures/needle-stripe.thumbnail.webp",
+        "dimensions": [
+          320,
+          164
+        ],
+        "bytes": 12412,
+        "sha256": "26cf856735257b44f30214bc6ab8edfd560dcc73cf36f8bb8a37b2b25781f688"
+      }
+    },
+    {
+      "name": "dotted-knit",
+      "inputIndex": 8,
+      "source": "User chat texture reference 08",
+      "path": "public/media/material-textures/dotted-knit.webp",
+      "dimensions": [
+        1748,
+        900
+      ],
+      "bytes": 408080,
+      "sha256": "7204644440956f93360e821adb8b7d095d5c5a3d4049dc317e5f5038c0656a1e",
+      "sourceType": "AI-assisted clarity remake from user chat reference",
+      "generationId": "exec-dec881ea-d614-4904-b3e2-fa672200c5e6",
+      "fabricNameConfirmed": false,
+      "thumbnail": {
+        "path": "public/media/material-textures/dotted-knit.thumbnail.webp",
+        "dimensions": [
+          320,
+          165
+        ],
+        "bytes": 8080,
+        "sha256": "8415fcb623fcc932e9792e4772b2a0f5cc2604cfa0d07c25a72e336e93bccddf"
+      }
+    },
+    {
+      "name": "square-knit",
+      "inputIndex": 9,
+      "source": "User chat texture reference 09",
+      "path": "public/media/material-textures/square-knit.webp",
+      "dimensions": [
+        1753,
+        897
+      ],
+      "bytes": 495428,
+      "sha256": "99aed2a37f51278c239a9859635bc0d3ad8ee7056dce1f5e6d4526b845e3e518",
+      "sourceType": "AI-assisted clarity remake from user chat reference",
+      "generationId": "exec-b9731ec9-32e7-411f-9f72-56dea93b3455",
+      "fabricNameConfirmed": false,
+      "thumbnail": {
+        "path": "public/media/material-textures/square-knit.thumbnail.webp",
+        "dimensions": [
+          320,
+          164
+        ],
+        "bytes": 8684,
+        "sha256": "087446efc985d4c9c0333adb22d523a743ad8ceae2b16d37322eeab768581e80"
+      }
+    }
+  ]
+}
