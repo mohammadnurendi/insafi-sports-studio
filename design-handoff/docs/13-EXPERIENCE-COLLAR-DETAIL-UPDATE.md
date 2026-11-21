@@ -44,3 +44,7 @@ User kemudian memberikan gambar acuan dan meminta memakai gambar tersebut saja. 
 Empat gambar standalone tanpa orang ditambahkan: bordir pada hijau tua, aplikasi simbol navy, patch burgundy, dan finishing jahitan/rib cream. Galeri menjadi 14 foto unik, terdiri dari sepuluh foto existing dan empat konsep baru. Home menampilkan dua preview konsep baru dan satu detail existing, semuanya dapat membuka resolusi penuh.
 
 Asal dan ekspor gambar ada di `data/JERSEY-DETAIL-ASSETS.json`. Hero yang sudah disukai, font, harga mulai Rp70.000, tabel ukuran terkonfirmasi, produk, dan favorit tidak dihapus atau diganti.
+
+## Penyesuaian terakhir user
+
+Gaya halaman dipertahankan dengan lembar thumbnail kerah ringkas dan informasi di samping. Preview besar hanya muncul saat thumbnail diklik; tidak ada preview besar permanen. Klik langsung membuka dialog dan Escape mengembalikan fokus ke pilihan. Diperiksa pada 320, 390, dan 1440 px.

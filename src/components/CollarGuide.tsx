@@ -1,12 +1,6 @@
 import { useState } from "react";
 import { collarReferences, type CollarReference } from "@/lib/collars";
-import {
-  Dialog,
-  DialogContent,
-  DialogTitle,
-  DialogDescription,
-  DialogTrigger,
-} from "@/components/ui/dialog";
+import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/components/ui/dialog";
 
 export function CollarMockup({ collar }: { collar: CollarReference }) {
   const n = collar.variant;
@@ -152,74 +146,73 @@ export function CollarGuide({
   whatsappUrl: string;
 }) {
   const [filter, setFilter] = useState("Semua");
+  const [zoom, setZoom] = useState(false);
   const active = collarReferences.find((c) => c.number === selected)!;
   const visible = collarReferences.filter((c) => filter === "Semua" || c.category === filter);
   return (
-    <section className="light-section collar-guide" id="kerah">
-      <div className="container">
-        <div className="overview-head">
-          <div>
-            <span className="eyebrow">PILIHAN KERAH JERSEY</span>
-            <h2>
-              DETAIL KECIL.
-              <br />
-              KARAKTER BERBEDA.
-            </h2>
+    <section className="light-section collar-guide collar-compact" id="kerah">
+      <div className="container collar-guide-layout">
+        <div className="collar-choice-sheet">
+          <span className="eyebrow">INSAFI SPORTS</span>
+          <h3>INSAFI COLLAR TYPE</h3>
+          <div className="collar-guide-filters" role="group" aria-label="Bentuk kerah">
+            {["Semua", "Classic", "Normal"].map((name) => (
+              <button key={name} aria-pressed={filter === name} onClick={() => setFilter(name)}>
+                {name}
+              </button>
+            ))}
           </div>
-          <p>Pilih bentuk kerah, lalu perbesar untuk melihat bukaan, rib, dan sambungannya.</p>
-        </div>
-        <div className="collar-guide-layout">
-          <div className="collar-guide-preview">
-            <Dialog>
-              <DialogTrigger asChild>
-                <button className="collar-enlarge" aria-label={`Perbesar kerah ${active.name}`}>
-                  <CollarMockup collar={active} />
-                  <span>Perbesar detail ↗</span>
-                </button>
-              </DialogTrigger>
-              <DialogContent className="collar-guide-dialog">
-                <DialogTitle>{active.name}</DialogTitle>
-                <DialogDescription>{active.detail}</DialogDescription>
-                <CollarMockup collar={active} />
-              </DialogContent>
-            </Dialog>
-            <span className="eyebrow">
-              {active.category.toUpperCase()} {active.variant}
-            </span>
-            <h3>{active.name}</h3>
-            <p>{active.detail}</p>
-            <small>
-              Mockup bentuk kerah. Warna, bahan rib, dan detail akhir disesuaikan bersama admin.
-            </small>
-            <a className="pill" href={whatsappUrl} target="_blank" rel="noopener noreferrer">
-              Tanya ukuran & kerah ke admin <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-          <div>
-            <div className="collar-guide-filters" role="group" aria-label="Bentuk kerah">
-              {["Semua", "Classic", "Normal"].map((name) => (
-                <button key={name} aria-pressed={filter === name} onClick={() => setFilter(name)}>
-                  {name}
-                </button>
-              ))}
-            </div>
-            <div className="collar-guide-options" role="group" aria-label="Tipe kerah">
-              {visible.map((c) => (
-                <button
-                  key={c.number}
-                  aria-pressed={selected === c.number}
-                  onClick={() => onSelect(c.number)}
-                >
-                  <CollarMockup collar={c} />
-                  <span>
-                    <small>{c.category === "Classic" ? "C" : "N"}</small>
-                    {c.name}
-                  </span>
-                </button>
-              ))}
-            </div>
+          <div className="collar-guide-options" role="group" aria-label="Tipe kerah">
+            {visible.map((c) => (
+              <button
+                key={c.number}
+                data-collar-ref={c.number}
+                aria-label={`Perbesar kerah ${c.name}`}
+                aria-pressed={selected === c.number}
+                onClick={() => {
+                  onSelect(c.number);
+                  setZoom(true);
+                }}
+              >
+                <CollarMockup collar={c} />
+                <span>{c.name}</span>
+              </button>
+            ))}
           </div>
         </div>
+        <div className="collar-guide-preview">
+          <span className="eyebrow">COLLAR OPTIONS</span>
+          <h2>
+            KERAHNYA
+            <br />
+            MAU DIPAKAI
+            <br />
+            BUAT APA?
+          </h2>
+          <p>Klik salah satu kerah untuk melihat preview besar dan detail bentuknya.</p>
+          <h3>{active.name}</h3>
+          <p>{active.detail}</p>
+          <button className="collar-preview-link" onClick={() => setZoom(true)}>
+            Perbesar pilihan ↗
+          </button>
+          <small>Warna, bahan rib, dan detail akhir disesuaikan bersama admin.</small>
+          <a className="pill" href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+            Tanya ukuran & kerah ke admin <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <Dialog open={zoom} onOpenChange={setZoom}>
+          <DialogContent
+            className="collar-guide-dialog"
+            onCloseAutoFocus={(event) => {
+              event.preventDefault();
+              document.querySelector<HTMLButtonElement>(`[data-collar-ref="${selected}"]`)?.focus();
+            }}
+          >
+            <DialogTitle>{active.name}</DialogTitle>
+            <DialogDescription>{active.detail}</DialogDescription>
+            <CollarMockup collar={active} />
+          </DialogContent>
+        </Dialog>
       </div>
     </section>
   );
