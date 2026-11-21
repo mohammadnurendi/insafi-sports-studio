@@ -8,14 +8,14 @@ material_tiers,observed-reconfirm,Reguler|Premium|Top Tier|Microcool-Ultracool,C
 size_chart,reference-only,8 adult rows,Do not publish as final without approval
 children_chart,missing,,Provide actual data
 collars,reference-only,14 concept types,Confirm actual choices and fees
-prices,missing,,Use confirmed pricelist only
+prices,starting-price-user-confirmed,70000 IDR per pcs,Landing starting price only; final quote via admin; full tier matrix unconfirmed
 payment,missing,,Never copy competitor deposit or DP
 lead_time,missing,,Ask admin in customer UI until confirmed
-portfolio_photos,concept-mockup,,Replace with actual completed jobs before real claims
-about_team_photo,concept-mockup,,Do not identify as real team
+portfolio_photos,repository-product-photos,10 existing product photos,Use existing originals and optimized previews; no new order-date claims
+about_team_photo,not-used,product photos instead,Do not identify product imagery as staff
 official_logo_vector,missing,,Use valid repository asset if available
-fonts,not-bundled,,Use licensed matching fonts
+fonts,licensed-local,Anton 400|Syne 800|Inter,Closest fonts approved by user; local license files retained
 precise_address,missing,,Do not invent address
 email_tiktok,missing,,Do not invent contact channels
-
 home_hero_model,provided-selected-by-user,assets/hero/insafi-hero-model.png,Use navy jersey model instead of brown reference photo
+logo_applications,user-confirmed,Bordir|DTF|Sublimasi|Patch|Logo 3D,Consult exact materials and specifications with admin

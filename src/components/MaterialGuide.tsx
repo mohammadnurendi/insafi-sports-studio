@@ -9,6 +9,7 @@ import {
 } from "@/components/ui/dialog";
 import { materials } from "@/lib/insafi-data";
 import { Marquee } from "./Marquee";
+import { productPhotos } from "@/lib/product-photos";
 
 const materialSummaries = [
   "Pilihan ekonomis",
@@ -18,8 +19,15 @@ const materialSummaries = [
 ];
 
 function materialPhoto(tierIndex: number, fabricIndex: number) {
-  const imageIndex = ((tierIndex * 2 + fabricIndex) % 6) + 1;
-  return `/media/remake/fabric-${String(imageIndex).padStart(2, "0")}.webp`;
+  const photographs = [
+    productPhotos.maroonDetail,
+    productPhotos.blueDetail,
+    productPhotos.creamDetail,
+    productPhotos.scarletLabel,
+    productPhotos.blackDetail,
+    productPhotos.scarletFront,
+  ];
+  return photographs[(tierIndex * 2 + fabricIndex) % photographs.length];
 }
 
 export function MaterialGuide() {
@@ -36,8 +44,7 @@ export function MaterialGuide() {
       <section
         className="page-hero material-hero"
         style={{
-          backgroundImage:
-            "linear-gradient(90deg, rgba(0,0,0,.48), rgba(0,0,0,.04)), url('/media/remake/fabric-hero.webp')",
+          backgroundImage: `linear-gradient(90deg, rgba(0,0,0,.48), rgba(0,0,0,.04)), url('${productPhotos.blueDetail}')`,
         }}
       >
         <div className="container">
@@ -95,11 +102,11 @@ export function MaterialGuide() {
                   <button
                     type="button"
                     className="fabric-image"
-                    aria-label={`Perbesar referensi tekstur ${selectedFabric}`}
+                    aria-label="Perbesar detail produk Insafi"
                   >
                     <img
                       src={selectedPhoto}
-                      alt={`Ilustrasi tekstur kain untuk pilihan ${selectedFabric}`}
+                      alt="Detail tekstur dan finishing produk Insafi"
                       width="1024"
                       height="1024"
                     />
@@ -107,20 +114,21 @@ export function MaterialGuide() {
                       <Search size={21} strokeWidth={1.8} />
                     </span>
                     <div className="fabric-photo-caption">
-                      <b>{selectedFabric.toUpperCase()}</b>
-                      <small>{selectedTier.name}</small>
+                      <b>DETAIL PRODUK</b>
+                      <small>Insafi Sports</small>
                     </div>
                   </button>
                 </DialogTrigger>
                 <DialogContent className="material-zoom-dialog">
-                  <DialogTitle>Tekstur {selectedFabric}</DialogTitle>
+                  <DialogTitle>Detail produk Insafi</DialogTitle>
                   <DialogDescription>
-                    Referensi visual tekstur. Konfirmasikan sampel bahan dengan admin.
+                    Foto detail produk. Untuk mencocokkan jenis kain pilihanmu, mintalah sampel
+                    terbaru kepada admin.
                   </DialogDescription>
                   <img
                     className="dialog-image"
                     src={selectedPhoto}
-                    alt={`Referensi tekstur pilihan ${selectedFabric} diperbesar`}
+                    alt="Detail produk Insafi diperbesar"
                     width="1024"
                     height="1024"
                   />
@@ -135,13 +143,6 @@ export function MaterialGuide() {
                     aria-pressed={selection.fabricIndex === fabricIndex}
                     onClick={() => setSelection({ tierIndex: selection.tierIndex, fabricIndex })}
                   >
-                    <img
-                      src={materialPhoto(selection.tierIndex, fabricIndex)}
-                      alt=""
-                      width="150"
-                      height="110"
-                      loading="lazy"
-                    />
                     <small>{fabric}</small>
                   </button>
                 ))}
@@ -151,8 +152,8 @@ export function MaterialGuide() {
               <span className="eyebrow">BAHAN {selectedTier.name.toUpperCase()}</span>
               <h2>{selectedFabric.toUpperCase()}</h2>
               <p>
-                Salah satu pilihan bahan untuk jersey tim. Bandingkan teksturnya dan konsultasikan
-                kebutuhanmu dengan admin.
+                Salah satu pilihan bahan untuk jersey tim. Foto menunjukkan detail produk Insafi.
+                Untuk memastikan tekstur kain yang kamu pilih, konsultasikan sampelnya dengan admin.
               </p>
               <div className="tags">
                 <span>{selectedTier.name}</span>

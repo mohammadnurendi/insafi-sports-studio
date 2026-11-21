@@ -3,14 +3,20 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 
 import { featuredProducts } from "@/lib/catalogue";
 
-export function FeaturedCarousel({ variant = "home" }: { variant?: "home" | "catalogue" }) {
+export function FeaturedCarousel({
+  variant = "home",
+  products = featuredProducts,
+}: {
+  variant?: "home" | "catalogue";
+  products?: typeof featuredProducts;
+}) {
   const trackId = useId();
   const trackRef = useRef<HTMLDivElement>(null);
   const [firstProduct, setFirstProduct] = useState(0);
   const [announcement, setAnnouncement] = useState("");
-  const orderedProducts = featuredProducts.map((_, index) => {
-    const sourceIndex = (firstProduct + index) % featuredProducts.length;
-    return { ...featuredProducts[sourceIndex], sourceIndex };
+  const orderedProducts = products.map((_, index) => {
+    const sourceIndex = (firstProduct + index) % products.length;
+    return { ...products[sourceIndex], sourceIndex };
   });
 
   function move(direction: number) {
@@ -18,10 +24,9 @@ export function FeaturedCarousel({ variant = "home" }: { variant?: "home" | "cat
     if (!track) return;
     const maximum = track.scrollWidth - track.clientWidth;
     if (maximum < 2) {
-      const nextFirst =
-        (firstProduct + direction + featuredProducts.length) % featuredProducts.length;
+      const nextFirst = (firstProduct + direction + products.length) % products.length;
       setFirstProduct(nextFirst);
-      setAnnouncement(`Pilihan pertama ${featuredProducts[nextFirst].name}.`);
+      setAnnouncement(`Pilihan pertama ${products[nextFirst].name}.`);
       return;
     }
     const firstCard = track.children[0] as HTMLElement | undefined;
@@ -85,7 +90,7 @@ export function FeaturedCarousel({ variant = "home" }: { variant?: "home" | "cat
             <a href={`/katalog?desain=${product.id}`} aria-label={`Lihat desain ${product.name}`}>
               <img
                 src={product.image}
-                alt={`Set jersey ${product.name}`}
+                alt={`Jersey ${product.name}`}
                 width="800"
                 height="800"
                 loading="lazy"

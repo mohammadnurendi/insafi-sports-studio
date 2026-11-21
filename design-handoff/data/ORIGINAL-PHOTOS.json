@@ -1,0 +1,185 @@
+{
+  "count": 10,
+  "assets": [
+    {
+      "source": "src/assets/instagram/basket-vintage-cream-1.jpg",
+      "path": "public/media/insafi-originals/basket-vintage-cream-1.webp",
+      "sourceSha256": "f5e8bcbc6cfdee945ab437fa290313b4114d4147e8f6f1f701d2d5072c6a36ef",
+      "sha256": "c33a4e0c082ea9fd11b545c278fc040bbe7c672d027db0b546acd9e78c33996e",
+      "dimensions": [896, 1194],
+      "bytes": 233742,
+      "sourceType": "existing Insafi product photograph",
+      "export": "WebP quality 92; original dimensions; no retouching or generation",
+      "techniqueIdentification": "Not inferred from photographs",
+      "preview": {
+        "path": "public/media/insafi-originals/basket-vintage-cream-1.preview.webp",
+        "dimensions": [896, 1194],
+        "bytes": 185796,
+        "sha256": "baacff35c576b165e8e11a2d691b42dc8e44df8c0be6ffd226bc6e2d305520df",
+        "export": "WebP quality 88, proportional web preview, no retouching or generation"
+      }
+    },
+    {
+      "source": "src/assets/instagram/basket-vintage-cream-2.jpg",
+      "path": "public/media/insafi-originals/basket-vintage-cream-2.webp",
+      "sourceSha256": "b39296890c9d6152b5744078bbac33143842ee5b844dc4ddebc43d1056be5bb0",
+      "sha256": "cfa9c5b90f594c7e0347a087638cd733e7e15bd12ed5af7c9948a0f01e4e7209",
+      "dimensions": [3024, 4032],
+      "bytes": 2799670,
+      "sourceType": "existing Insafi product photograph",
+      "export": "WebP quality 92; original dimensions; no retouching or generation",
+      "techniqueIdentification": "Not inferred from photographs",
+      "preview": {
+        "path": "public/media/insafi-originals/basket-vintage-cream-2.preview.webp",
+        "dimensions": [1280, 1707],
+        "bytes": 562760,
+        "sha256": "7ffdf47b72c9da1e039c05478dae583b4cefd22a069b778339ab27ef1914967c",
+        "export": "WebP quality 88, proportional web preview, no retouching or generation"
+      }
+    },
+    {
+      "source": "src/assets/instagram/football-blue-prospect-1.jpg",
+      "path": "public/media/insafi-originals/football-blue-prospect-1.webp",
+      "sourceSha256": "865876b5cd88e6cac3cb592a7134cc45accd08aaf32cfbde01f042da45e07e22",
+      "sha256": "f3972ded7c8bd143c83d631fc134f8e983df7b1abe5271f9eb3ee918e1a79992",
+      "dimensions": [1440, 1803],
+      "bytes": 197190,
+      "sourceType": "existing Insafi product photograph",
+      "export": "WebP quality 92; original dimensions; no retouching or generation",
+      "techniqueIdentification": "Not inferred from photographs",
+      "preview": {
+        "path": "public/media/insafi-originals/football-blue-prospect-1.preview.webp",
+        "dimensions": [1280, 1603],
+        "bytes": 139552,
+        "sha256": "5827cbd221a2c4ab53d6de11acf8ef54fd66f375f3acbe28a0b07692e6db20e7",
+        "export": "WebP quality 88, proportional web preview, no retouching or generation"
+      }
+    },
+    {
+      "source": "src/assets/instagram/football-blue-prospect-2.jpg",
+      "path": "public/media/insafi-originals/football-blue-prospect-2.webp",
+      "sourceSha256": "1a15e77491ad909e36a3f95af8503af0121d80769790b778d2921ea5772e7e29",
+      "sha256": "930cb81cbd101dee0c327672ae99d144e02fa1cfddbca6fc9c648cf4b015ee32",
+      "dimensions": [1440, 1803],
+      "bytes": 256042,
+      "sourceType": "existing Insafi product photograph",
+      "export": "WebP quality 92; original dimensions; no retouching or generation",
+      "techniqueIdentification": "Not inferred from photographs",
+      "preview": {
+        "path": "public/media/insafi-originals/football-blue-prospect-2.preview.webp",
+        "dimensions": [1280, 1603],
+        "bytes": 175508,
+        "sha256": "e7642571b57d4675f275607ee1498dd1786c2f72c236370dfc13edb52cfb6ff8",
+        "export": "WebP quality 88, proportional web preview, no retouching or generation"
+      }
+    },
+    {
+      "source": "src/assets/instagram/football-instagram-slide-1.jpg",
+      "path": "public/media/insafi-originals/football-instagram-slide-1.webp",
+      "sourceSha256": "b70586a3be20b9b091068b0baff3766e73f15c170213e8d161f157c5ffdd28dc",
+      "sha256": "0a8b15cc18a8c43e6fa845dbd22dbd21ac9e68f1337cb5bfc7a042dd507a7d1f",
+      "dimensions": [896, 1194],
+      "bytes": 241042,
+      "sourceType": "existing Insafi product photograph",
+      "export": "WebP quality 92; original dimensions; no retouching or generation",
+      "techniqueIdentification": "Not inferred from photographs",
+      "preview": {
+        "path": "public/media/insafi-originals/football-instagram-slide-1.preview.webp",
+        "dimensions": [896, 1194],
+        "bytes": 194048,
+        "sha256": "5f20b02682843f01f30e1aa485304f70691bcd149d7a4a23bb5de8fefece1b6a",
+        "export": "WebP quality 88, proportional web preview, no retouching or generation"
+      }
+    },
+    {
+      "source": "src/assets/instagram/football-instagram-slide-2.jpg",
+      "path": "public/media/insafi-originals/football-instagram-slide-2.webp",
+      "sourceSha256": "2269c4c115faf3357a719935a5efc44ba9e63e3590860249e527d4c368a2375b",
+      "sha256": "14da294921cb0d0997934383eb4e9f5225a8d9adbbe06df55b5ce6a0190fbe4f",
+      "dimensions": [3024, 4032],
+      "bytes": 1006062,
+      "sourceType": "existing Insafi product photograph",
+      "export": "WebP quality 92; original dimensions; no retouching or generation",
+      "techniqueIdentification": "Not inferred from photographs",
+      "preview": {
+        "path": "public/media/insafi-originals/football-instagram-slide-2.preview.webp",
+        "dimensions": [1280, 1707],
+        "bytes": 208400,
+        "sha256": "ff097549df1aa4156ef23ab90f36de870222f296b7a698022c1d241634c65a63",
+        "export": "WebP quality 88, proportional web preview, no retouching or generation"
+      }
+    },
+    {
+      "source": "src/assets/instagram/futsal-maroon-motion-1.jpg",
+      "path": "public/media/insafi-originals/futsal-maroon-motion-1.webp",
+      "sourceSha256": "08c006a4c247711f11b101b179b6fa09ec04b145ba46a46ae27f9359bd26f805",
+      "sha256": "7624e2eadb0a2d1d1a8b5c864bda6708be41642f97466e8a1adbdf3b6eed2e06",
+      "dimensions": [1440, 1803],
+      "bytes": 146870,
+      "sourceType": "existing Insafi product photograph",
+      "export": "WebP quality 92; original dimensions; no retouching or generation",
+      "techniqueIdentification": "Not inferred from photographs",
+      "preview": {
+        "path": "public/media/insafi-originals/futsal-maroon-motion-1.preview.webp",
+        "dimensions": [1280, 1603],
+        "bytes": 102864,
+        "sha256": "941e053853c500d23b99810df09e99f649f1c014b2cb4ccf15a50430a8ef2395",
+        "export": "WebP quality 88, proportional web preview, no retouching or generation"
+      }
+    },
+    {
+      "source": "src/assets/instagram/futsal-maroon-motion-2.jpg",
+      "path": "public/media/insafi-originals/futsal-maroon-motion-2.webp",
+      "sourceSha256": "0fa5c32ff69be0ef53cfe9dcbf99387a5826808d12697c3f8fefca5d508a5dba",
+      "sha256": "26504a317cea9ad03f377528befc82f9d87dd5524d4168c8d2dd1364103022c2",
+      "dimensions": [1440, 1803],
+      "bytes": 314246,
+      "sourceType": "existing Insafi product photograph",
+      "export": "WebP quality 92; original dimensions; no retouching or generation",
+      "techniqueIdentification": "Not inferred from photographs",
+      "preview": {
+        "path": "public/media/insafi-originals/futsal-maroon-motion-2.preview.webp",
+        "dimensions": [1280, 1603],
+        "bytes": 233038,
+        "sha256": "3825c54cf3f393adc4536918134d1660b2c0888f22d2075b812b0a816ad4231d",
+        "export": "WebP quality 88, proportional web preview, no retouching or generation"
+      }
+    },
+    {
+      "source": "src/assets/instagram/futsal-scarlet-detail-1.jpg",
+      "path": "public/media/insafi-originals/futsal-scarlet-detail-1.webp",
+      "sourceSha256": "62052c5b02cc19216abe9ca7a574625d8d27e3f71aa8c2ce64c3c422035647ac",
+      "sha256": "69d8f83bf4162c873bdf6359b39784920198046dd6c0a9090b7c7631f368ec0b",
+      "dimensions": [1080, 1352],
+      "bytes": 179184,
+      "sourceType": "existing Insafi product photograph",
+      "export": "WebP quality 92; original dimensions; no retouching or generation",
+      "techniqueIdentification": "Not inferred from photographs",
+      "preview": {
+        "path": "public/media/insafi-originals/futsal-scarlet-detail-1.preview.webp",
+        "dimensions": [1080, 1352],
+        "bytes": 144412,
+        "sha256": "30ced80952e4a5df8da005081a53ae72f48f1dc897496201daf38a3d9c555955",
+        "export": "WebP quality 88, proportional web preview, no retouching or generation"
+      }
+    },
+    {
+      "source": "src/assets/instagram/futsal-scarlet-detail-2.jpg",
+      "path": "public/media/insafi-originals/futsal-scarlet-detail-2.webp",
+      "sourceSha256": "33298d4b0d900c91bc36cd6221116111ef29588063f280aaa092532ae0d9bf3a",
+      "sha256": "40de2b5b68a08690ceb33938dbd4e5b68c3845a0e8adbb26ffee88a517a78855",
+      "dimensions": [1080, 1352],
+      "bytes": 135602,
+      "sourceType": "existing Insafi product photograph",
+      "export": "WebP quality 92; original dimensions; no retouching or generation",
+      "techniqueIdentification": "Not inferred from photographs",
+      "preview": {
+        "path": "public/media/insafi-originals/futsal-scarlet-detail-2.preview.webp",
+        "dimensions": [1080, 1352],
+        "bytes": 108032,
+        "sha256": "6738ca2325020c70bbbb05379de21c60a1710f4edfa7a9a2fdf5a061c31c12c5",
+        "export": "WebP quality 88, proportional web preview, no retouching or generation"
+      }
+    }
+  ]
+}

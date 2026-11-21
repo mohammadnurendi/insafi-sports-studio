@@ -55,6 +55,13 @@
       "h1": 1,
       "missing": [],
       "oldBackgrounds": []
+    },
+    {
+      "route": "/harga",
+      "status": 200,
+      "h1": 1,
+      "missing": [],
+      "oldBackgrounds": []
     }
   ],
   "overflows": [],
@@ -98,12 +105,58 @@
     {
       "name": "mobile navigation Escape and route close",
       "pass": true
+    },
+    {
+      "name": "Home overview links, original photos and starting price CTA",
+      "pass": true
+    },
+    {
+      "name": "Home preview opens matching original photo at full resolution and restores focus",
+      "pass": true
+    },
+    {
+      "name": "Default catalogue uses original product photos and real product links retain IDs",
+      "pass": true
+    },
+    {
+      "name": "Quote validates quantity and exactly matches WhatsApp payload without sending",
+      "pass": true
+    },
+    {
+      "name": "All original gallery photos are unique, badges absent, techniques listed",
+      "pass": true
     }
   ],
   "errors": [],
+  "priceViewportRetest": [
+    {
+      "width": 360,
+      "viewport": 360
+    },
+    {
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "width": 768,
+      "viewport": 768
+    },
+    {
+      "width": 1024,
+      "viewport": 1024
+    },
+    {
+      "width": 1440,
+      "viewport": 1440
+    }
+  ],
+  "headerAt1200": {
+    "overlap": false,
+    "scrollWidth": 1200
+  },
   "viewportWidths": [360, 390, 768, 1024, 1440],
-  "viewportChecks": 40,
+  "viewportChecks": 45,
   "date": "2026-11-21",
   "environment": "local Chromium / development server",
-  "review": "product-photo and alignment polish"
+  "review": "guided Home overview and original product photography"
 }

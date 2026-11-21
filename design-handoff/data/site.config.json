@@ -100,5 +100,15 @@
     "overrides": "Model photo only in references/final/01-home.png",
     "preserveLayout": true,
     "preserveFacePoseJersey": true
-  }
+  },
+  "pricing": {
+    "startingJerseyPrice": 70000,
+    "currency": "IDR",
+    "unit": "pcs",
+    "source": "explicit user confirmation 2026-11-21",
+    "finalQuoteViaAdmin": true,
+    "tierMatrixApproved": false
+  },
+  "logoApplications": ["Bordir", "DTF", "Sublimasi", "Patch", "Logo 3D"],
+  "additionalRoutes": ["/harga"]
 }

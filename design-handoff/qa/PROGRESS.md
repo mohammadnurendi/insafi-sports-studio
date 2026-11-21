@@ -1,5 +1,16 @@
 # Progress implementasi
 
+## Home terstruktur dan foto produk existing
+
+21 November 2026 — branch `feat/home-guided-overview`.
+
+- Home direvisi atas permintaan user menjadi preview singkat dengan tautan cepat, koleksi, detail, bahan/ukuran, harga, serta cara pesan. Setiap bagian mengarah ke halaman lengkap.
+- Harga mulai Rp70.000/pcs dan lima aplikasi logo (bordir, DTF, sublim, patch, logo 3D) dikonfirmasi user. CTA penawaran diarahkan ke admin.
+- Foto editorial generatif diganti dengan sepuluh foto produk dari repository. Original dipertahankan, preview dioptimalkan, dan foto resolusi penuh dapat dibuka dari preview Home.
+- Katalog default Produk Jadi, galeri sepuluh foto asli tanpa badge, dan panduan aplikasi logo yang didukung referensi produsen.
+- Route `/harga` melengkapi sembilan halaman publik dengan penjelasan penawaran dan penyusun pesan WhatsApp.
+- Spesifikasi revisi ada di `docs/08-HOME-OVERVIEW-UPDATE.md`; referensi teknik di `docs/09-LOGO-APPLICATION-RESEARCH.md`. Review dan hasil pengujian terbaru ada di `qa/HOME-OVERVIEW-REVIEW.md`.
+
 ## Review foto produk dan alignment
 
 21 November 2026 — branch `fix/product-gallery-polish`, mengikuti koreksi terbaru user setelah PR #3.

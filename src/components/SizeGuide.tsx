@@ -1,5 +1,6 @@
 import { useId, useState } from "react";
 import logoIcon from "@/assets/logo-icon.png";
+import { productPhotos } from "@/lib/product-photos";
 
 const collarReferences = [
   { number: 1, category: "Kompetitif", style: "round" },
@@ -215,8 +216,7 @@ export function SizeGuide() {
       <section
         className="page-hero size-hero"
         style={{
-          backgroundImage:
-            "linear-gradient(90deg, rgba(0,0,0,.58), rgba(0,0,0,.06)), url('/media/remake/size-hero.webp')",
+          backgroundImage: `linear-gradient(90deg, rgba(0,0,0,.58), rgba(0,0,0,.06)), url('${productPhotos.scarletFront}')`,
         }}
       >
         <div className="container">
@@ -310,7 +310,7 @@ export function SizeGuide() {
             <div className="measure-panel">
               <div
                 className="measure-visual"
-                style={{ backgroundImage: "url('/media/remake/fabric-05.webp')" }}
+                style={{ backgroundImage: "linear-gradient(135deg, #f5f6f3, #e8ece7)" }}
               >
                 <JerseyMeasurement />
               </div>
@@ -330,7 +330,7 @@ export function SizeGuide() {
         <div className="container collar-grid">
           <div
             className="collar-poster"
-            style={{ backgroundImage: "url('/media/remake/fabric-05.webp')" }}
+            style={{ backgroundImage: "linear-gradient(135deg, #f5f6f3, #e8ece7)" }}
           >
             <span className="eyebrow">INSAFI SPORTS</span>
             <h3>INSAFI COLLAR TYPE</h3>

@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutUsRouteImport } from './routes/about-us'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as HargaRouteImport } from './routes/harga'
 import { Route as HowToOrderRouteImport } from './routes/how-to-order'
 import { Route as KatalogRouteImport } from './routes/katalog'
 import { Route as MaterialRouteImport } from './routes/material'
@@ -31,6 +32,11 @@ const AboutUsRoute = AboutUsRouteImport.update({
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HargaRoute = HargaRouteImport.update({
+  id: '/harga',
+  path: '/harga',
   getParentRoute: () => rootRouteImport,
 } as any)
 const HowToOrderRoute = HowToOrderRouteImport.update({
@@ -63,6 +69,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
   '/contact': typeof ContactRoute
+  '/harga': typeof HargaRoute
   '/how-to-order': typeof HowToOrderRoute
   '/katalog': typeof KatalogRoute
   '/material': typeof MaterialRoute
@@ -73,6 +80,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
   '/contact': typeof ContactRoute
+  '/harga': typeof HargaRoute
   '/how-to-order': typeof HowToOrderRoute
   '/katalog': typeof KatalogRoute
   '/material': typeof MaterialRoute
@@ -84,6 +92,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
   '/contact': typeof ContactRoute
+  '/harga': typeof HargaRoute
   '/how-to-order': typeof HowToOrderRoute
   '/katalog': typeof KatalogRoute
   '/material': typeof MaterialRoute
@@ -96,6 +105,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about-us'
     | '/contact'
+    | '/harga'
     | '/how-to-order'
     | '/katalog'
     | '/material'
@@ -106,6 +116,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about-us'
     | '/contact'
+    | '/harga'
     | '/how-to-order'
     | '/katalog'
     | '/material'
@@ -116,6 +127,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about-us'
     | '/contact'
+    | '/harga'
     | '/how-to-order'
     | '/katalog'
     | '/material'
@@ -127,6 +139,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutUsRoute: typeof AboutUsRoute
   ContactRoute: typeof ContactRoute
+  HargaRoute: typeof HargaRoute
   HowToOrderRoute: typeof HowToOrderRoute
   KatalogRoute: typeof KatalogRoute
   MaterialRoute: typeof MaterialRoute
@@ -155,6 +168,13 @@ declare module '@tanstack/react-router' {
       path: '/contact'
       fullPath: '/contact'
       preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/harga': {
+      id: '/harga'
+      path: '/harga'
+      fullPath: '/harga'
+      preLoaderRoute: typeof HargaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/how-to-order': {
@@ -199,6 +219,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutUsRoute: AboutUsRoute,
   ContactRoute: ContactRoute,
+  HargaRoute: HargaRoute,
   HowToOrderRoute: HowToOrderRoute,
   KatalogRoute: KatalogRoute,
   MaterialRoute: MaterialRoute,
