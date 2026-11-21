@@ -1,0 +1,877 @@
+{
+  "createdDate": "2026-11-21",
+  "count": 54,
+  "notes": [
+    "Original standalone assets generated for this remake; no pixels extracted from handoff screenshots.",
+    "Official user logo referenced for branded garments; colors adapted with user permission.",
+    "Concept imagery does not document actual customer work, staff, or approved fabric specifications.",
+    "Original transparent navy hero and existing original product photographs retained separately.",
+    "Original ImageGen PNG outputs retained in generation workspace; repository contains optimized production WebPs."
+  ],
+  "assets": [
+    {
+      "path": "public/media/remake/about-hands.webp",
+      "dimensions": [1536, 1024],
+      "bytes": 254596,
+      "sha256": "b8ab0604f21bb5c341d7118abf984f97ec739a42e7a2e838a7b80eb8474d1410",
+      "kind": "editorial",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-e2f1508a-5f8f-4c06-be76-47e2574b5b3d",
+      "sourceSha256": "3fadce6c3940231d95f4e01af9e2017ce0c00cde98e22751c4c62d3348319d01",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/apparel.webp",
+      "dimensions": [1024, 1536],
+      "bytes": 139560,
+      "sha256": "3939568cd18d6d0f618fc93353f438032009db0fed8c75de60fde020fe89c843",
+      "kind": "editorial",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-7f597283-7021-48e1-8165-55ac1db7c2a0",
+      "sourceSha256": "7d5ff764eebfc2cb9a06aa15eee0f84bd7629864285ebf5fc7e2cc32bc4d797e",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/custom-hanging.webp",
+      "dimensions": [1536, 1024],
+      "bytes": 288158,
+      "sha256": "f8af6a3d8f75c5c337dad876efdc56e3a179c7d8cb039fa0da8b630b63f44869",
+      "kind": "editorial",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-43f6165d-9066-4fae-a9c7-b199692556ea",
+      "sourceSha256": "ac29aa6976409ffec392bfece73ae2371e28cbb29ed4b6468d14fe4c564c06be",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/daily.webp",
+      "dimensions": [1536, 1024],
+      "bytes": 387248,
+      "sha256": "bf4f5a4677205332b14dfd58f6080749183d3680d5c19c28f311190b8eec5953",
+      "kind": "editorial",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-2d0175b3-9bbd-4e63-829a-571cc0120840",
+      "sourceSha256": "704774fe414e7a3a1556697ba4241d19bbd56580a0112dfe182ef850d9d11ca8",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/detail-collar.webp",
+      "dimensions": [1086, 1448],
+      "bytes": 482822,
+      "sha256": "4222a5083cf21521a0f070e084e16351582083ee5e1aeccd190685bc1f872a25",
+      "kind": "editorial",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-88b45956-b71d-4af2-8a92-37a2cac0470d",
+      "sourceSha256": "6b84fa2789dff0612c9a5dff61150621ff54f664bd7209476827ff1073f1bbf7",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/detail-embroidery.webp",
+      "dimensions": [1086, 1448],
+      "bytes": 431698,
+      "sha256": "143a075763400c6856919ff36f42b24e7630091db68586780f19b68a878691c6",
+      "kind": "editorial",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-eeb8e8fa-a653-4962-9ff5-4abfa0b5db85",
+      "sourceSha256": "8ccfd87a3100551c9e1b667c21c4258f9c26b17309e9e7c3e039f5e8481c19f3",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/fabric-01.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 350030,
+      "sha256": "79d0d2dbfa86f2c020b4c80fb564aebfdf11e870ef4f31ad87cd5dcba7ff3e6f",
+      "kind": "fabric",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-854772fe-2cc9-4cd2-b08b-18a452ab679e",
+      "sourceSha256": "08adc4c25e326fc3052428b943772bbc94e2b9223e63105cf12a523737cfd423",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": false,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/fabric-02.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 382094,
+      "sha256": "f8f9d10c9b121c46d21d9468529a3536822d0d680dac62adfdef90ee25dd5509",
+      "kind": "fabric",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-c4352c92-ffc1-4ee0-b5b4-7c6d324356be",
+      "sourceSha256": "e6c08acfa0f3531a3ce1c478a6a923e3566d4e3af30d9ec7b58615b98e75305b",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": false,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/fabric-03.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 376036,
+      "sha256": "65dfecdc6694b309a668189acb9f568fc4f75b17a8515fb4ac14f6aa0a30bcd1",
+      "kind": "fabric",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-2ff1a1c1-d098-4b48-a1e6-6b1890c9b14a",
+      "sourceSha256": "aef3be1c2173c051ccd0c5f967a015a4a6af73f4c05cda72a5a29c4324cdf1e0",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": false,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/fabric-04.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 275302,
+      "sha256": "31f36d70da3b1627fcd6a25e68e1738a89416491130938091c52ef6582d19c0c",
+      "kind": "fabric",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-8587efd6-5570-4ea2-9a73-ec4d16819934",
+      "sourceSha256": "44cb618760742095807019b669f1531e423fea770e6f5ecabe1e242547135806",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": false,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/fabric-05.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 465770,
+      "sha256": "30bbc73f0a6b4278a5dede6dfc1b1ee4a4bb1e679efedaa3e802a0439d5f3f7f",
+      "kind": "fabric",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-4ecc1750-279a-4921-8304-5db81282e482",
+      "sourceSha256": "97f3c1edce0eca624e43d5ac8722ea333ebb394c19f7d794b473259bdffa6390",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": false,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/fabric-06.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 329970,
+      "sha256": "643214f7fa552fc014b28f49750c5787ee6f0dc2a8680960e2261e8840961f16",
+      "kind": "fabric",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-b24e85af-d71e-4cc9-85f7-6568624b24ed",
+      "sourceSha256": "0d7aa79ef256c22844bad0128c38e9d6287a8525b1253d814d01ed9c6868779b",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": false,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/fabric-hero.webp",
+      "dimensions": [1536, 1024],
+      "bytes": 478762,
+      "sha256": "a033f4dcaa7c1909dd851df1630183265312ff35089205d42f2378472e9d1bb1",
+      "kind": "editorial",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-4011c67d-4ab9-45fa-b084-188d8a186c10",
+      "sourceSha256": "fc037ee7764f65ebd3b56379bf012d150b5c3bf6452ce7ff2bb852306127c85a",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/motifs/motif-01.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 204514,
+      "sha256": "0ad9d0d5e916510e6d4848e169435dbd396a7f71a5f3b1cc5c995624ca3dcacb",
+      "kind": "motif",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-fcbb1ad8-099b-415e-8e27-af8dc4b0dd5a",
+      "sourceSha256": "b3275863ef1d9ea17ae5270fc091a3d488ead293dd479180b1e75bf3537a6bdf",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": false,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/motifs/motif-02.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 396756,
+      "sha256": "acd84ea215276db924d84db4109364896f90615f53b226e46549010dc359aa60",
+      "kind": "motif",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-5316cc24-ef05-4d4b-bf56-8534ad0dfe1b",
+      "sourceSha256": "63e08e0344ccc767c58454e3a952c0013a613f3005f67d52effb1d99beca1c2e",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": false,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/motifs/motif-03.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 382260,
+      "sha256": "ce13a0774d6603d5425d539aae6f2eb12c0bd4c117842c171c15f9ad5ed7ad2a",
+      "kind": "motif",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-41f403f5-1e66-4e13-a3de-bac27df2d584",
+      "sourceSha256": "227e4aa29ffa177bcd994733b20a59837a2905aed2f41fba1c41f94b98b931ea",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": false,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/motifs/motif-04.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 484012,
+      "sha256": "a08a8e69b3bba5d63554096a911036252e8bf1aec1bc10785046da60a6a7a930",
+      "kind": "motif",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-1eba7345-fa13-497f-a46e-76a561fbf1b2",
+      "sourceSha256": "4923295a0823fef3e996ffc92055e1d4f114022034fe4a4e11a6fd5f770ebd9a",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": false,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/motifs/motif-05.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 91080,
+      "sha256": "c72ee4cd4bd499f2553c51757014d4cfb3111970dabf10f0aff3ee3f2b9388a9",
+      "kind": "motif",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-3a0fb0af-c74e-42e0-a500-8ba5f0b43237",
+      "sourceSha256": "edc1659ed0609af089e9005c5d9e6eaffb4346055dc1950b878e04fb65977afe",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": false,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/motifs/motif-06.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 121892,
+      "sha256": "514c73300607e8fdccea40b44a11c5561eef9acc42eadaee8efccf7c7e834ad1",
+      "kind": "motif",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-41c09b75-ec7b-477a-a60d-3fdb50c3012b",
+      "sourceSha256": "8ca95f2fa3a13228952ef63b1a6a6f921bd0c9e9e809f1fa3f3cd98eb454b22e",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": false,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/order-hero.webp",
+      "dimensions": [1536, 1024],
+      "bytes": 273042,
+      "sha256": "9c4b93abd660786161fed5c6b43ee021dcbcf6fad296251afcfd73ed6d0c9b20",
+      "kind": "editorial",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-1ef25676-e438-4ea8-b415-6de1394730df",
+      "sourceSha256": "43946ec964efe28fb8be6ec1ebcce3a2a5b032bd60672b9430d2c7366dfed0d7",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/portfolio-field-01.webp",
+      "dimensions": [1122, 1402],
+      "bytes": 279280,
+      "sha256": "11538d33c71bbf69dcd08d43c0bf7b18821b0cdaf28c392bc6556b5e45aa40a4",
+      "kind": "portfolio",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-63706714-0114-48b1-bfe5-acb93e83f958",
+      "sourceSha256": "c13ca5b03cda7a0241baea8c61241ba1b208d3bcc543f77cfa646aa7e3628b7d",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/portfolio-field-02.webp",
+      "dimensions": [1536, 1024],
+      "bytes": 299846,
+      "sha256": "a7f286ff2d45a721d5a603bad9f6e4413018db556df7ff21f27116fc8b0cad0d",
+      "kind": "portfolio",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-fb719179-109a-4639-9982-e35ccf0b78f0",
+      "sourceSha256": "ab1605736ee44588b82464dfa429d6f8acf3a86f170dc9126142c9a866224594",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/portfolio-field-03.webp",
+      "dimensions": [1536, 1024],
+      "bytes": 221406,
+      "sha256": "32cb30ca1e702b824ee0950d1b1bf9b7ef3367654b3f803e0655c1612ae69499",
+      "kind": "portfolio",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-b15e8140-f236-4e67-adea-937f01690804",
+      "sourceSha256": "4db263d65f178a2a9e8acb20290c9fbe07fac7d257988e5a4c20ce39e0709d4e",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/portfolio-field-04.webp",
+      "dimensions": [1122, 1402],
+      "bytes": 227274,
+      "sha256": "334127948d4531fed272425e97defaf47def2cf2a90817aaa5cd43b09e97946e",
+      "kind": "portfolio",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-3407ceb3-f244-4a30-bb54-fe93991dcdfe",
+      "sourceSha256": "42270c0488dfa6c2b6a93ed265dcee80163fb2ff63c415e3f087646dfb6b0bf5",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/portfolio-field-05.webp",
+      "dimensions": [1536, 1024],
+      "bytes": 295396,
+      "sha256": "5779ca90c560bb1c7374d9c32f9bd69e9abd84b5066b9b53af91c534e2a838f7",
+      "kind": "portfolio",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-b929844f-a9a2-4ed1-b4f0-b6bfd1cf31e9",
+      "sourceSha256": "967fe1e3d30edd69bdb803ee6a29229027007c0388916c8eb812809b85ef84b1",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/portfolio-field-06.webp",
+      "dimensions": [1536, 1024],
+      "bytes": 295028,
+      "sha256": "f622591d40f54e197ef9555b06fda3ca313b13586af3ab0afacb7c7aea6283eb",
+      "kind": "portfolio",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-fe002d8e-1078-477f-b6e9-83062b4be916",
+      "sourceSha256": "d25b3f488fc45ee2557ba7db76bf20c59e65c4d93c7a5cf24a8267ec43d49158",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/design-01.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 137646,
+      "sha256": "461d0a8282786f1775f09e2412337cd3d0b1e9851ef3175f2c8f4df895bd0861",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-4b4ec9d9-c413-4d3f-945f-4c08e476b402",
+      "sourceSha256": "ef5bffa4341965a00e684bba6b439957a640f3819ec3c05ce6d5b439b4ee277b",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/design-02.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 182596,
+      "sha256": "57927f10120fd6c970e134def757b9c705344bee2289061671c32ebca2c6b4d5",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-64b0c612-4c3c-41ab-89f5-3c1f69f49e59",
+      "sourceSha256": "664f3373a2c931f40dd7fabac4dd3b1d3308946f4ce6f5bec2ecbc41ba3cbaf9",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/design-03.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 244572,
+      "sha256": "ad7fea469293c2bc65bf300af2987f41befcf2edce726a3105acfc54ad672c2b",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-5e4c1afc-2cba-4e42-91c8-b0dcbd4516c7",
+      "sourceSha256": "6ae27b3f16544ec70f6f656a2203e9da14cd5b0b5c611d7d90979b0813b0c432",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/design-04.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 203252,
+      "sha256": "2ce24bc0a57402df06d7951b5c8a93205b3e380260e18bdacbcdb715d12d3c7e",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-ad563ae8-04ae-413f-95ab-d94bc9ef8650",
+      "sourceSha256": "cb34604d49fce9369b931e468f2e000ee5ea51ef64e7906acc9a3507ca8de590",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/design-05.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 184060,
+      "sha256": "d704172b3a113a6ad0e87ba0515f77735f2fab601a700117a3d8a94a582ed536",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-d312cef5-8b76-47b8-bc9c-6edfa7d08066",
+      "sourceSha256": "2efcc00b4bb52dbc25597e80ad7f918b3a69579c15970923d0abc7f27484f8d0",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/design-06.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 157810,
+      "sha256": "056252ea89c6a2a7f024737d00c5d8be8cfd81d550cf97e835e815b22cc8e1e0",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-f46e97fa-74c4-40a5-95c9-69f091699413",
+      "sourceSha256": "38ad7903a0d5e49f5ee1970b77031835f626a16029495e8a817224755d33733f",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/design-07.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 173462,
+      "sha256": "a26cc66a90192dea7f075b5682abc2c5e2559745b4888e313d3f5c9c2bf411b0",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-cb372b82-8a36-4997-b325-2f4a399c53c4",
+      "sourceSha256": "5244a0417c64a623e250b1c0c79ef1c0a54a9ea1e3be9a13de79d6b0a17d859e",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/design-08.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 224248,
+      "sha256": "7bb8d08fea47e68caa9bb684d4ef08764457feb40a9274e363be21c95e259ffd",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-9d133f20-9972-4ecc-916c-278d73411176",
+      "sourceSha256": "d2fd58f8e0c062316b90dbcc2d5fd34d6e04ff35c291dc04f307a320293beb31",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/design-09.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 246640,
+      "sha256": "4c223ac03c114758f2d9f355858d9e9f38d093876508e8168486b1f050a6d28e",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-58838b75-6d91-4d54-a293-815527f7881f",
+      "sourceSha256": "89635fc4644ae548d55cd16265d9a798ae90e8959d5f2a46b2ff6a3779dc0717",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/design-10.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 204630,
+      "sha256": "6439cb533c7d0990f9e59d095f9124cf80c73a5fb227bdcdcbeb41817d23a224",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-f8020091-a51a-4f1e-aba6-fd7871be736e",
+      "sourceSha256": "e57d144637c94a1cebe1dfde464b4a679381dc44c04d2b12fda768aae8c362c0",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/design-11.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 201598,
+      "sha256": "a933da031ab7638e6ed743184fd78cc4557fa7255f5ba3669169faa2224c3623",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-cd2415a5-e6e5-4ff9-a079-8ffa73233474",
+      "sourceSha256": "fb962d9e4eac7dcda37ac6efb42a12e18f37e7436cb137104aaf528eb715efd3",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/design-12.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 239722,
+      "sha256": "1aa1e1249023629e1bb09b10bb73f87d4a1c17ee55c8b9fd96b36f235aa8f2a8",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-b1a1eadb-2836-4fa4-b011-6cd9f61fb634",
+      "sourceSha256": "f2e3e6e5f953e6748e5c0c657e17dce434482af0ff8adc7a1c5fd0b08177d15a",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/design-13.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 208964,
+      "sha256": "a6821d2bba84bb34afa163df81d66f9f8d3db8e001485d35b781447aec57f2e0",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-62299aaf-ab1b-46c2-ba73-e7ddd07a7855",
+      "sourceSha256": "b204269a453309d04ab31531ab27705979c8e8876c83c380ecb89674646d74f9",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/design-14.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 133878,
+      "sha256": "3e66f7309420917e16e9afc5a92cf159327ac054cf33c6530ec65b20e5f9ee75",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-d1a73bee-cf48-4216-b579-864901356f42",
+      "sourceSha256": "6c6831b2dec5677736de2d0d0cbbb7a8cf2ed78a3a72112f565336cbdad531cd",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/design-15.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 198054,
+      "sha256": "19b13e51af7cdd0a62f491b89c9cc59c972eb0acc8943ee8bc91424dfb14deb8",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-cd9dd663-769f-4390-b6c4-4ecb47824ca8",
+      "sourceSha256": "6fb4b7c9701705299da40b2b9430d016df4ab519170f7aeae15f0763b6ec74d4",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/design-16.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 159630,
+      "sha256": "492e90474c4f21cada427a4f8b47eb5c96dc66826fbacb3ae964cf2cc6d26348",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-ef460da9-ed7c-4e6d-8f55-9f69518fb7de",
+      "sourceSha256": "9c0555400009d4aca575277f88aa0ff01b4a1c16a8915e29f8d55e72b19a0c95",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/featured-1.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 170820,
+      "sha256": "c6a1e4236ab3bb3b96c8bd399e8b7a2f55744ba9223ed9976c1ef6ecf7abe20d",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-292e5b92-dd1c-4242-9718-af1cabf3ba44",
+      "sourceSha256": "9182e26e53b99e5e5962c2fb6e8f4b1e0c319ce712e1cf73f31b6b87d0dc12e9",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/featured-2.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 161860,
+      "sha256": "c45da12e07e2a398de26119986100ed20311c787996d8215a17ed82d6de137c3",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-5d74ef2f-b30f-4f01-a1e7-19db2b4e8b74",
+      "sourceSha256": "56a8b01d80ed31d973c543fff8e55d4004337c036438de8195f56f381e10edfe",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/featured-3.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 167818,
+      "sha256": "a09454e608c03ba1efa6d4db10767137b1fa9b47e7d203458aa29a59e3bfaa5e",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-480429d9-c32b-4fc7-8c33-976b06044592",
+      "sourceSha256": "03c096b45f351cb404e9711795a561ea0136b59b1caeb1c8a70ce8cdfca08db5",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/products/featured-4.webp",
+      "dimensions": [1254, 1254],
+      "bytes": 146558,
+      "sha256": "0d3eec8c879e536c3b19997c95387b661f0f009ff51ce65103a6ec589ef0cc14",
+      "kind": "product",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-8505cc06-e86a-4b24-b219-a69de9cdc07e",
+      "sourceSha256": "4fd25accdab40c8246725b6e15aa9bf06ad92eaf24861a26c55f864fded704ac",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/size-hero.webp",
+      "dimensions": [1536, 1024],
+      "bytes": 301196,
+      "sha256": "2d2d7a26a17ea36524c9d738b1172293ee0167ce0cfe7c701de360353d630467",
+      "kind": "editorial",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-45272f8c-646a-4661-a864-23b4b65ce047",
+      "sourceSha256": "df02a8e730044027549cdfa1ba068aa28b43ea4c545f8793cbf43895c899882c",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/sport-action.webp",
+      "dimensions": [1536, 1024],
+      "bytes": 234606,
+      "sha256": "cd8f2517271870f8f6681a09e3acbac4479021e2bf58099c3c64e45465d4f5cb",
+      "kind": "editorial",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-c51e99c9-3f9d-4690-a343-4d1a3f3c00da",
+      "sourceSha256": "e25400e61f8d9df7ab232943ef76b7cef193daa5361d251aae08df8efe213e69",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/stylish.webp",
+      "dimensions": [2172, 724],
+      "bytes": 287152,
+      "sha256": "ce2c88e5f271e0825bb6f58347ff17a5527fa2b46663d8cebd45fcc7a3462436",
+      "kind": "editorial",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-4e4881b5-7997-4ced-8c63-520a6dbbd33b",
+      "sourceSha256": "290d81fcaf8b40391b5e61d85896c5da93afb0b28f412ca3d2724e019fe15b82",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/team-banner.webp",
+      "dimensions": [1774, 887],
+      "bytes": 204726,
+      "sha256": "fe36e73b2518b41e4b62eb5ca752f02151691af9f89c50f05c5fdfabcd4c1e4d",
+      "kind": "editorial",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-7f5e4a70-f2b0-4f82-8518-9faa66478f08",
+      "sourceSha256": "ec3404e2794100d2b31274ee79eab8c5b156aff1ad37fe535cfa2ce4d9485d11",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/team-hero.webp",
+      "dimensions": [1672, 941],
+      "bytes": 235336,
+      "sha256": "b2613fae93682a4ab6f1f08eb9c764feba02a27cf2183bb2e61d94e73d36b354",
+      "kind": "editorial",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-65dc15a1-85bd-4fe8-ab3f-935ea1f1220f",
+      "sourceSha256": "fe0c122331d4ff5549e9449f742b58e014d0091514fc40d4155a27ceacfea896",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/timeless.webp",
+      "dimensions": [1536, 1024],
+      "bytes": 321102,
+      "sha256": "a32a94c20ab8fe68cc01bc1b5d8fea2810cecbd0bc0230ac7b5812e736ed6ce6",
+      "kind": "editorial",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-37e470a9-a694-4726-8119-f1a9b9ff74c1",
+      "sourceSha256": "f6559555412abb2076289deee1934c94758228e58161218cea5f442685760a13",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/vision.webp",
+      "dimensions": [1402, 1122],
+      "bytes": 151310,
+      "sha256": "b22c175e6e4488b641249af0401969e0faa6f2438c25d0f12f9af66c525aae0b",
+      "kind": "editorial",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-b4331a9a-b2f4-497a-84da-a69176b60797",
+      "sourceSha256": "7f6ee31473c1be0ce2a769ec47b07127eba0972c5481a3ff72dc0d9354fa1795",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    },
+    {
+      "path": "public/media/remake/why-detail.webp",
+      "dimensions": [1122, 1402],
+      "bytes": 371220,
+      "sha256": "39228ac134906c19c866b032be9b4b7c8dfbd7c50769bff134c0dbb1f1a45f17",
+      "kind": "editorial",
+      "sourceType": "original ImageGen concept",
+      "generationId": "exec-ccb25c12-9b1d-4876-9f11-0744a218d05c",
+      "sourceSha256": "1e8c50d44448c86018c8bb0730e7c0ac855f2cd25797ab4f2653203f8b3fe60d",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      },
+      "officialLogoApplied": true,
+      "isClientDocumentation": false
+    }
+  ]
+}

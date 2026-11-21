@@ -1,15 +1,21 @@
-# Hasil validasi implementasi
+# Hasil validasi remake
 
-20 November 2026 pada branch `feat/design-handoff-site`.
+21 November 2026, branch `feat/sharp-assets-remake`.
 
-- `python scripts/verify_package.py` lulus. Delapan referensi, hash, route, JSON, dan paket valid.
-- `node --test scripts/core.test.mjs` lulus, 10 pengujian modul handoff.
-- `npm run build` lulus untuk client, SSR, dan output Vercel.
-- `npx tsc --noEmit` lulus setelah regenerasi route tree oleh build.
-- `npm run lint` lulus dengan 6 warning Fast Refresh pada komponen UI existing, tanpa error.
-- Browser smoke di 1440 dan 390 piksel menghasilkan HTTP 200 dan satu H1 untuk setiap route, tanpa overflow horizontal.
-- Pemeriksaan tambahan pada 360, 768, dan 1024 piksel menemukan nol route dengan overflow horizontal.
-- Browser interaction check lulus untuk favorit setelah reload, filter katalog, pemilihan kelas material, validasi input ukuran, FAQ, preview pesan, dan navigasi HP.
-- Hash SHA-256 model hero di paket dan aplikasi sama, `8cd123d2868c96dacd09be06ccb4fc7f240f53dd48e6f13304e86ab0221e10d8`.
+| Pemeriksaan                                        | Hasil                                                                                                          |
+| -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| `npm run build`                                    | Lulus, output client, SSR, dan Vercel terbentuk.                                                               |
+| `npx tsc --noEmit`                                 | Lulus tanpa error.                                                                                             |
+| `npm run lint`                                     | Lulus tanpa error, enam warning Fast Refresh pada komponen UI existing.                                        |
+| `node --test design-handoff/scripts/core.test.mjs` | 10 pengujian lulus.                                                                                            |
+| `python design-handoff/scripts/verify_package.py`  | Lulus untuk delapan referensi, hash, route, JSON, spesifikasi, dan berkas paket.                               |
+| Browser Chromium lokal                             | Delapan route HTTP 200, satu H1 per halaman, tanpa gambar hilang, error JavaScript, atau background crop lama. |
+| Responsive                                         | 40 kombinasi delapan route dengan lebar 360, 390, 768, 1024, 1440 piksel. Tidak ada overflow horizontal.       |
+| Visual                                             | 24 screenshot, masing-masing halaman pada lebar PNG asli, desktop 1440, dan ponsel 390.                        |
+| Aset                                               | 54 WebP standalone, dimensi dan SHA-256 dicatat dalam `data/GENERATED-ASSETS.json`. 49 crop PNG lama dihapus.  |
 
-Screenshot ada di `qa/screenshots/`. Pengujian ini memakai server development lokal. Produksi belum dideploy.
+Sepuluh kelompok interaksi lulus, meliputi favorit persisten dan storage rusak, penghapusan pilihan satu per satu, fokus modal, filter katalog dan detail, deep link desain/set, reset kelas material dan zoom, input ukuran valid/tidak valid/anak/kerah, kesesuaian preview pesan dengan payload WhatsApp, carousel dan stack melalui keyboard, filter/lightbox portofolio, serta fokus/Escape navigasi mobile. Tautan WhatsApp dicegat untuk memeriksa pesan; pengujian tidak mengirim pesan keluar.
+
+Ringkasan browser tersedia pada `BROWSER-RESULTS.json`. Screenshot tersedia pada `screenshots/`. Pengujian interaksi dilakukan terhadap server development lokal; hasil deployment produksi diperiksa melalui status Vercel dan URL publik setelah merge.
+
+SHA-256 hero navy pada handoff dan aplikasi sama, `8cd123d2868c96dacd09be06ccb4fc7f240f53dd48e6f13304e86ab0221e10d8`. Delapan referensi PNG tidak diubah. Angka size chart belum disahkan dan tetap tidak dipublikasikan sebagai kebijakan produksi.
