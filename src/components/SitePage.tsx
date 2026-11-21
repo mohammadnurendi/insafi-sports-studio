@@ -10,6 +10,7 @@ import { MaterialGuide } from "./MaterialGuide";
 import { SizeGuide } from "./SizeGuide";
 import { FeaturedCarousel } from "./FeaturedCarousel";
 import { OrderCardStack } from "./OrderCardStack";
+import { Marquee } from "./Marquee";
 import {
   MessageCircle,
   SlidersHorizontal,
@@ -22,6 +23,8 @@ import {
 } from "lucide-react";
 import logo from "@/assets/logo.png";
 import logoWhite from "@/assets/logo-white.png";
+import vintageCollar from "@/assets/instagram/basket-vintage-cream-2.jpg";
+import printedDetail from "@/assets/instagram/football-instagram-slide-1.jpg";
 
 const phone = "6289654269940";
 const instagram = "https://www.instagram.com/insafisports/";
@@ -247,20 +250,6 @@ function Hero({
     </section>
   );
 }
-function Marquee({ words }: { words: string[] }) {
-  return (
-    <div className="marquee">
-      <div className="container">
-        {words.map((word, index) => (
-          <span key={word}>
-            {index > 0 && <i>/</i>}
-            {word}
-          </span>
-        ))}
-      </div>
-    </div>
-  );
-}
 function SectionHeader({
   eyebrow,
   title,
@@ -282,10 +271,10 @@ function SectionHeader({
 }
 function Home() {
   const categories = [
-    ["SPORT", "/media/remake/sport-action.webp", "/katalog"],
-    ["APPAREL", "/media/remake/apparel.webp", "/katalog"],
+    ["SPORT", "/media/remake/details/jersey-hanging.webp", "/katalog"],
+    ["APPAREL", "/media/remake/details/polo-black.webp", "/katalog"],
     ["CUSTOM", "/media/remake/custom-hanging.webp", "/katalog"],
-    ["DAILY", "/media/remake/daily.webp", "/katalog"],
+    ["DAILY", "/media/remake/details/polo-blue.webp", "/katalog"],
     ["TIMELESS", "/media/remake/timeless.webp", "/katalog"],
     ["STYLISH", "/media/remake/stylish.webp", "/katalog"],
   ];
@@ -769,39 +758,39 @@ function Portfolio() {
   const [limit, setLimit] = useState(18);
   const [active, setActive] = useState<number | null>(null);
   const items = [
-    ["portfolio-field-01", "Tim burgundy di lapangan", "Di Lapangan", 209 / 276],
-    ["team-hero", "Identitas tim burgundy dan navy", "Di Lapangan", 209 / 134],
-    ["sport-action", "Aksi futsal biru", "Di Lapangan", 209 / 222],
-    ["portfolio-field-03", "Penjaga gawang", "Di Lapangan", 209 / 129],
-    ["portfolio-field-04", "Kebersamaan tim komunitas", "Di Lapangan", 209 / 204],
-    ["portfolio-field-06", "Momen di depan gawang", "Di Lapangan", 209 / 120],
-    ["sport-action", "Gerak di lapangan futsal", "Di Lapangan", 198 / 242],
-    ["portfolio-field-02", "Satu identitas tim", "Di Lapangan", 198 / 126],
-    ["custom-hanging", "Desain jersey custom", "Detail Jersey", 198 / 264],
-    ["team-banner", "Bersama sebagai satu tim", "Di Lapangan", 198 / 120],
-    ["why-detail", "Motif kontur dan jahitan", "Detail Jersey", 198 / 215],
-    ["detail-collar", "Detail kerah dan label", "Detail Jersey", 198 / 118],
-    ["detail-embroidery", "Bordir identitas Insafi", "Detail Jersey", 206 / 260],
-    ["portfolio-field-01", "Komposisi jersey satu tim", "Di Lapangan", 206 / 134],
-    ["timeless", "Kerah klasik", "Detail Jersey", 206 / 240],
-    ["daily", "Warna biru khas tim", "Detail Jersey", 206 / 132],
-    ["portfolio-field-05", "Cerita di lapangan", "Di Lapangan", 206 / 177],
-    ["stylish", "Tekstur dan finishing", "Detail Jersey", 206 / 142],
+    ["details/embroidery-cream", "Bordir benang ivory", "Detail Jersey", 209 / 276],
+    ["details/hem-stitch", "Jahitan tepi jersey", "Detail Jersey", 209 / 134],
+    ["detail-embroidery", "Bordir Insafi pada jersey navy", "Detail Jersey", 209 / 222],
+    [vintageCollar, "Detail kerah dan printing jersey cream", "Detail Jersey", 209 / 129],
+    ["details/cuff-black", "Finishing rib pada lengan", "Detail Jersey", 209 / 204],
+    ["custom-hanging", "Pilihan jersey custom", "Jersey", 209 / 120],
+    ["details/collar-burgundy", "Kerah dan label jersey burgundy", "Detail Jersey", 198 / 242],
+    ["details/folded-kits", "Set jersey navy, burgundy dan cream", "Jersey", 198 / 126],
+    ["timeless", "Detail kerah klasik", "Detail Jersey", 198 / 264],
+    ["details/sublimation-blue", "Detail sublimasi biru", "Detail Jersey", 198 / 120],
+    ["detail-collar", "Detail kerah dan label", "Detail Jersey", 198 / 215],
+    [printedDetail, "Detail printing jersey motif gelap", "Detail Jersey", 198 / 118],
+    ["why-detail", "Motif kontur dan jahitan", "Detail Jersey", 206 / 260],
+    ["details/jersey-hanging", "Jersey burgundy dan navy", "Jersey", 206 / 134],
+    ["stylish", "Tekstur dan finishing", "Detail Jersey", 206 / 240],
+    ["details/jersey-flatlay", "Set jersey hijau dan cream", "Jersey", 206 / 132],
+    ["fabric-hero", "Tekstur rajut dan bordir", "Detail Jersey", 206 / 177],
+    ["size-hero", "Potongan jersey hitam", "Jersey", 206 / 142],
   ].map(([asset, name, tag, ratio], i) => ({
     id: `concept-${i + 1}`,
-    image: `/media/remake/${asset}.webp`,
+    image: String(asset).startsWith("/") ? String(asset) : `/media/remake/${asset}.webp`,
     name: String(name),
     tag: String(tag),
     ratio: Number(ratio),
-    createdAt: "2026-11-21",
+    addedAt: "2026-11-21",
   }));
   const filtered =
     filter === "Detail Jersey"
       ? items.filter((x) => x.tag === "Detail Jersey")
-      : filter === "Di Lapangan"
-        ? items.filter((x) => x.tag === "Di Lapangan")
+      : filter === "Jersey"
+        ? items.filter((x) => x.tag === "Jersey")
         : filter === "Terbaru"
-          ? [...items].sort((a, b) => b.createdAt.localeCompare(a.createdAt))
+          ? [...items].sort((a, b) => b.addedAt.localeCompare(a.addedAt))
           : items;
   const visible = filtered.slice(0, limit);
   const columnSize = Math.ceil(visible.length / 3);
@@ -810,19 +799,19 @@ function Portfolio() {
       <Hero
         eyebrow="OUR PORTFOLIO"
         title={"DIPAKAI DI\nLAPANGAN"}
-        note="Jersey untuk tim dan komunitas. Detail yang dirancang, momen yang dikenang."
+        note="Pilihan jersey, bordir, dan finishing untuk identitas tim kamu."
         image="/media/remake/fabric-hero.webp"
       />
       <Marquee words={["FOOTBALL", "FUTSAL", "BASKET", "COMMUNITY"]} />
       <section className="light-section">
         <div className="container">
           <SectionHeader
-            eyebrow="ON AND OFF THE FIELD"
+            eyebrow="JERSEY & DETAILS"
             title={"INSPIRASI\nUNTUK\nIDENTITAS\nTIMMU."}
             note="Jelajahi pilihan desain dan detail bahan sebagai inspirasi untuk jersey tim kamu."
           />
           <div className="tabs portfolio-tabs">
-            {["Semua", "Terbaru", "Di Lapangan", "Detail Jersey"].map((x) => (
+            {["Semua", "Terbaru", "Jersey", "Detail Jersey"].map((x) => (
               <button
                 key={x}
                 className={filter === x ? "active" : ""}
@@ -843,10 +832,10 @@ function Portfolio() {
                     className="portfolio-item"
                     style={{ aspectRatio: item.ratio }}
                     key={item.id}
+                    aria-label={`Lihat ${item.name}`}
                     onClick={() => setActive(column * columnSize + i)}
                   >
                     <img src={item.image} alt={`Referensi ${item.name}`} loading="eager" />
-                    <span>{item.tag}</span>
                   </button>
                 ))}
               </div>
@@ -858,8 +847,8 @@ function Portfolio() {
             </button>
           )}
           <p className="portfolio-note">
-            Foto konsep dibuat untuk menunjukkan inspirasi jersey. Tanyakan dokumentasi pesanan asli
-            kepada admin.
+            Pilihan foto produk dan konsep detail jersey untuk referensi desain. Tanyakan
+            dokumentasi pesanan lainnya kepada admin.
           </p>
           <a className="instagram-link" href={instagram} target="_blank" rel="noopener noreferrer">
             Lihat karya terbaru di Instagram →<br />
@@ -1015,7 +1004,10 @@ function About() {
                 mewakili identitas mereka.
               </h2>
             </div>
-            <img src="/media/remake/vision.webp" alt="Ilustrasi konsep apparel tim" />
+            <img
+              src="/media/remake/details/folded-kits.webp"
+              alt="Detail set jersey navy, burgundy dan cream"
+            />
           </div>
           <span className="eyebrow">OUR VALUES</span>
           <div className="service-grid values-four">

@@ -1,0 +1,326 @@
+{
+  "screenshots": [
+    {
+      "route": "/",
+      "width": 1440,
+      "path": "qa/screenshots/product-review/01.webp"
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "path": "qa/screenshots/product-review/mobile-01.webp"
+    },
+    {
+      "route": "/katalog",
+      "width": 1440,
+      "path": "qa/screenshots/product-review/02.webp"
+    },
+    {
+      "route": "/katalog",
+      "width": 390,
+      "path": "qa/screenshots/product-review/mobile-02.webp"
+    },
+    {
+      "route": "/material",
+      "width": 1440,
+      "path": "qa/screenshots/product-review/03.webp"
+    },
+    {
+      "route": "/material",
+      "width": 390,
+      "path": "qa/screenshots/product-review/mobile-03.webp"
+    },
+    {
+      "route": "/size-chart",
+      "width": 1440,
+      "path": "qa/screenshots/product-review/04.webp"
+    },
+    {
+      "route": "/size-chart",
+      "width": 390,
+      "path": "qa/screenshots/product-review/mobile-04.webp"
+    },
+    {
+      "route": "/how-to-order",
+      "width": 1440,
+      "path": "qa/screenshots/product-review/05.webp"
+    },
+    {
+      "route": "/how-to-order",
+      "width": 390,
+      "path": "qa/screenshots/product-review/mobile-05.webp"
+    },
+    {
+      "route": "/portofolio",
+      "width": 1440,
+      "path": "qa/screenshots/product-review/06.webp"
+    },
+    {
+      "route": "/portofolio",
+      "width": 390,
+      "path": "qa/screenshots/product-review/mobile-06.webp"
+    },
+    {
+      "route": "/about-us",
+      "width": 1440,
+      "path": "qa/screenshots/product-review/07.webp"
+    },
+    {
+      "route": "/about-us",
+      "width": 390,
+      "path": "qa/screenshots/product-review/mobile-07.webp"
+    },
+    {
+      "route": "/contact",
+      "width": 1440,
+      "path": "qa/screenshots/product-review/08.webp"
+    },
+    {
+      "route": "/contact",
+      "width": 390,
+      "path": "qa/screenshots/product-review/mobile-08.webp"
+    }
+  ],
+  "outsideHero": [
+    {
+      "route": "/",
+      "people": []
+    },
+    {
+      "route": "/katalog",
+      "people": []
+    },
+    {
+      "route": "/material",
+      "people": []
+    },
+    {
+      "route": "/size-chart",
+      "people": []
+    },
+    {
+      "route": "/how-to-order",
+      "people": []
+    },
+    {
+      "route": "/portofolio",
+      "people": []
+    },
+    {
+      "route": "/about-us",
+      "people": []
+    },
+    {
+      "route": "/contact",
+      "people": []
+    }
+  ],
+  "marquee": [
+    {
+      "route": "/",
+      "width": 360,
+      "left": 11.75,
+      "right": 348.234375,
+      "centerOffset": -0.0078125,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 4
+    },
+    {
+      "route": "/material",
+      "width": 360,
+      "left": 13.203125,
+      "right": 346.796875,
+      "centerOffset": 0,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 4
+    },
+    {
+      "route": "/how-to-order",
+      "width": 360,
+      "left": 6.890625,
+      "right": 353.109375,
+      "centerOffset": 0,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 5
+    },
+    {
+      "route": "/portofolio",
+      "width": 360,
+      "left": 20.8125,
+      "right": 339.15625,
+      "centerOffset": -0.015625,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 4
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "left": 26.75,
+      "right": 363.234375,
+      "centerOffset": -0.0078125,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 4
+    },
+    {
+      "route": "/material",
+      "width": 390,
+      "left": 23.375,
+      "right": 366.625,
+      "centerOffset": 0,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 4
+    },
+    {
+      "route": "/how-to-order",
+      "width": 390,
+      "left": 17.015625,
+      "right": 373,
+      "centerOffset": 0.0078125,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 5
+    },
+    {
+      "route": "/portofolio",
+      "width": 390,
+      "left": 31.234375,
+      "right": 358.765625,
+      "centerOffset": 0,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 4
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "left": 75.90625,
+      "right": 692.09375,
+      "centerOffset": 0,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 4
+    },
+    {
+      "route": "/material",
+      "width": 768,
+      "left": 30.234375,
+      "right": 737.78125,
+      "centerOffset": 0.0078125,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 4
+    },
+    {
+      "route": "/how-to-order",
+      "width": 768,
+      "left": 57.140625,
+      "right": 710.859375,
+      "centerOffset": 0,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 5
+    },
+    {
+      "route": "/portofolio",
+      "width": 768,
+      "left": 46.0625,
+      "right": 721.921875,
+      "centerOffset": -0.0078125,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 4
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "left": 101.15625,
+      "right": 922.828125,
+      "centerOffset": -0.0078125,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 4
+    },
+    {
+      "route": "/material",
+      "width": 1024,
+      "left": 40.234375,
+      "right": 983.75,
+      "centerOffset": -0.0078125,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 4
+    },
+    {
+      "route": "/how-to-order",
+      "width": 1024,
+      "left": 76.40625,
+      "right": 947.5625,
+      "centerOffset": -0.015625,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 5
+    },
+    {
+      "route": "/portofolio",
+      "width": 1024,
+      "left": 61.359375,
+      "right": 962.625,
+      "centerOffset": -0.0078125,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 4
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "left": 142.765625,
+      "right": 1297.21875,
+      "centerOffset": -0.0078125,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 4
+    },
+    {
+      "route": "/material",
+      "width": 1440,
+      "left": 57.125,
+      "right": 1382.890625,
+      "centerOffset": 0.0078125,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 4
+    },
+    {
+      "route": "/how-to-order",
+      "width": 1440,
+      "left": 107.828125,
+      "right": 1332.171875,
+      "centerOffset": 0,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 5
+    },
+    {
+      "route": "/portofolio",
+      "width": 1440,
+      "left": 86.8125,
+      "right": 1353.171875,
+      "centerOffset": -0.0078125,
+      "clipped": false,
+      "fontStyle": "normal",
+      "wordCount": 4
+    }
+  ],
+  "noPhotoBadges": true,
+  "portfolioCounts": {
+    "all": 18,
+    "details": 13,
+    "jerseys": 5
+  }
+}

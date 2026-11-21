@@ -386,27 +386,36 @@ main[data-page="contact"] .page-hero h1 {
 }
 .marquee > .container {
   display: flex;
-  justify-content: space-between;
-  width: min(1380px, 94%);
-  gap: clamp(8px, 1vw, 14px);
+  justify-content: center;
+  align-items: center;
+  width: min(1280px, 88.8%);
+  gap: clamp(8px, 1.4vw, 20px);
   padding-block: clamp(10px, 1vw, 16px);
   font-family: var(--font-display);
-  font-size: clamp(17px, 2.6vw, 38px);
+  font-size: clamp(12px, 2.3vw, 34px);
+  font-style: normal;
   font-weight: 800;
-  line-height: 1;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
   white-space: nowrap;
 }
-.marquee i {
-  padding-right: clamp(5px, 0.8vw, 11px);
+.marquee-item {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: clamp(8px, 1.4vw, 20px);
+}
+.marquee .marquee-separator {
   color: var(--lime);
   font-style: normal;
+  -webkit-text-stroke: 0;
 }
-.marquee span:nth-child(even) {
+.marquee-item:nth-child(even) .marquee-word {
   color: transparent;
   -webkit-text-stroke: 1px #f0f3f2;
 }
-.marquee span:nth-child(even) i {
-  -webkit-text-stroke: 0;
+.marquee-compact > .container {
+  font-size: clamp(11px, 2vw, 29px);
 }
 .light-section {
   padding-block: clamp(32px, 4vw, 58px);
@@ -892,7 +901,7 @@ main[data-page="home"] .featured .section-head h2 {
   padding-block: clamp(35px, 4vw, 58px);
   background:
     linear-gradient(#0006, #0008),
-    url("/media/remake/team-banner.webp") center 47% / cover;
+    url("/media/remake/details/folded-kits.webp") center 47% / cover;
   color: #fff;
   text-align: center;
 }
@@ -1694,19 +1703,6 @@ main[data-page="katalog"] .page-hero + .light-section .section-head p {
 }
 .portfolio-height-2 {
   height: min(37vw, 530px);
-}
-.portfolio-item span {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  padding: 6px 12px;
-  border-radius: 30px;
-  background: #fff;
-  color: #111;
-  font-size: 10px;
-  font-weight: 700;
-  line-height: 1;
-  text-transform: uppercase;
 }
 .portfolio-note {
   margin-block: 24px 0;
@@ -2549,19 +2545,21 @@ main[data-page="about"] > .light-section > .container > .section-head h2 {
     font-size: 14px;
   }
   .marquee > .container {
-    justify-content: flex-start;
-    width: 100%;
-    overflow-x: auto;
-    gap: 14px;
-    padding: 13px 18px;
-    font-size: 22px;
-    scrollbar-width: none;
+    gap: 4px;
+    padding-block: 13px;
+    font-size: clamp(10px, 2.55vw, 17px);
   }
-  .marquee > .container::-webkit-scrollbar {
-    display: none;
+  .marquee-item {
+    gap: 4px;
   }
-  .marquee i {
-    padding-right: 14px;
+  .marquee-item:nth-child(even) .marquee-word {
+    -webkit-text-stroke-width: 0.6px;
+  }
+  .marquee-compact > .container {
+    font-size: clamp(9px, 2.25vw, 15px);
+  }
+  .marquee-long > .container {
+    font-size: clamp(8.5px, 2.25vw, 15px);
   }
   .light-section,
   .why,

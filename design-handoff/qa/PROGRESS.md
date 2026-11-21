@@ -1,5 +1,18 @@
 # Progress implementasi
 
+## Review foto produk dan alignment
+
+21 November 2026 — branch `fix/product-gallery-polish`, mengikuti koreksi terbaru user setelah PR #3.
+
+- Orang hanya tampil pada hero. Foto kategori Home, banner bawah, visi About Us, dan galeri diganti dengan jersey dan detail produk.
+- Galeri mempertahankan masonry dan memuat 18 foto unik: 13 detail jersey dan lima foto pakaian jadi. Dua foto detail existing dari repository dipakai kembali tanpa mengubah file aslinya.
+- Sepuluh aset standalone tambahan memakai tekstur kain, pencahayaan natural, bordir kecil, kerah, jahitan, dan baju jadi. Asal generatif tetap dicatat pada manifest.
+- Label putih di pojok foto dihapus. Nama gambar tetap tersedia untuk pembaca layar dan lightbox. Filter menjadi Semua, Terbaru, Jersey, dan Detail Jersey.
+- Baris kategori pada Home, Material, How to Order, dan Portofolio memakai satu komponen, posisi tengah, jarak slash seimbang, serta font tegak. Penyesuaian khusus layar kecil menjaga kata tetap terlihat.
+- Hasil pemeriksaan dan screenshot terbaru ada di [PRODUCT-PHOTO-REVIEW.md](PRODUCT-PHOTO-REVIEW.md).
+
+## Remake awal
+
 21 November 2026 — remake pada branch `feat/sharp-assets-remake`.
 
 - [x] Delapan halaman direkonstruksi mengikuti komposisi, urutan section, palet, dan proporsi PNG final.

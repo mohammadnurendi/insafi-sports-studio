@@ -1,5 +1,7 @@
 # Visual review remake
 
+Ini merupakan review baseline PR #3. Screenshot dan hasil pemeriksaan terbaru setelah koreksi foto produk serta alignment tersedia pada [PRODUCT-PHOTO-REVIEW.md](PRODUCT-PHOTO-REVIEW.md).
+
 21 November 2026. Delapan PNG final diperiksa bersama implementasi pada lebar referensi aslinya, desktop 1440 piksel, dan HP 390 piksel. Font Anton dan Syne ExtraBold merupakan padanan terdekat yang disetujui user. Semua teks, kontrol, diagram, tabel, dan layout adalah elemen web native. Foto dan motif memakai aset standalone baru.
 
 | Halaman      | Lebar PNG                                    | Desktop                        | HP                                           | Catatan review                                                                                                             |

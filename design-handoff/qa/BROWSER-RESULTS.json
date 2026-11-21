@@ -104,5 +104,6 @@
   "viewportWidths": [360, 390, 768, 1024, 1440],
   "viewportChecks": 40,
   "date": "2026-11-21",
-  "environment": "local Chromium / development server"
+  "environment": "local Chromium / development server",
+  "review": "product-photo and alignment polish"
 }
