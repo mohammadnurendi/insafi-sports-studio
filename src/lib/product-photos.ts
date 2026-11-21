@@ -106,11 +106,16 @@ export const extraJerseyDetails = [
 // The Home hero is excluded: people remain confined to the Home hero.
 export const heroJerseyDetails = [
   ["catalogue", pageHeroImages.katalog, "Detail kerah dan aksen jersey navy"],
-  ["material", pageHeroImages.material, "Detail tenunan jacquard dan motif kain"],
-  ["size", pageHeroImages.size, "Detail kelim dan jalur jahitan jersey"],
+  [
+    "material",
+    "/media/page-heroes/material-jacquard.webp",
+    "Detail tenunan jacquard dan motif kain",
+  ],
+  // Gallery IDs identify the original photographs even when page heroes are swapped.
+  ["size", "/media/page-heroes/size-hem.webp", "Detail kelim dan jalur jahitan jersey"],
   ["order", pageHeroImages.order, "Jersey terlipat dan detail finishing"],
-  ["portfolio", pageHeroImages.portfolio, "Bordir hitam pada jersey cream dan navy"],
-  ["about", pageHeroImages.about, "Detail bordir pada kain burgundy"],
+  ["portfolio", "/media/remake/fabric-hero.webp", "Bordir hitam pada jersey cream dan navy"],
+  ["about", "/media/page-heroes/about-embroidery.webp", "Detail bordir pada kain burgundy"],
   ["contact", pageHeroImages.contact, "Detail rib dan jahitan jersey hijau"],
   ["pricing", pageHeroImages.pricing, "Detail motif printing dan kain jersey biru"],
 ].map(([id, image, name]) => ({

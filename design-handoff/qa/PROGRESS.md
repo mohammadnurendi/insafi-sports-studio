@@ -1,5 +1,15 @@
 # Progress implementasi
 
+## Pertukaran empat gambar hero
+
+22 November 2026 — branch `fix/swap-detail-size-hero-images`.
+
+- Atas permintaan user, foto hero Detail Jersey ditukar dengan Size Chart, serta Material ditukar dengan About Us. Judul, teks, layout, font, dan file foto tetap utuh.
+- Pemetaan hero aktif diperbarui. Tautan foto galeri mempertahankan gambar/caption semula agar link yang sudah dibagikan tidak berubah isinya.
+- Enam belas audit hero pada empat viewport (320/390/768/1440 px) serta empat tautan galeri lulus, tanpa error JavaScript. Screenshot desktop dan mobile diperiksa.
+- Build produksi, TypeScript, dan lint lulus (enam peringatan Fast Refresh existing). Rincian di `docs/17-HERO-PHOTO-SWAPS.md` dan `qa/HERO-SWAP-REVIEW.md`.
+- Set INS-01–INS-16 dan carousel 28 baju satuan sudah tayang lewat PR16, dengan sembilan route produksi dan 28 hash file terverifikasi.
+
 ## INS-01–INS-16 dan Featured Designs baju satuan
 
 22 November 2026 — branch `feat/ins-16-complete-kits`.
