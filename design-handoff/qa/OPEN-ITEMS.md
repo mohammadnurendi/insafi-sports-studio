@@ -1,11 +1,11 @@
 # Isu dan data terbuka
 
-Diperbarui 21 November 2026.
+Diperbarui 22 November 2026.
 
 | Item                                              | Status implementasi dan dampak                                                                                                                                                                                                    |
 | ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Ukuran dewasa dan anak                            | User telah memberikan tabel produksi: enam ukuran dewasa dan enam ukuran anak, lebar/panjang dalam cm, toleransi ±1–2 cm. Sudah diisi pada halaman Size Chart. Ukuran di luar tabel tetap dikonsultasikan. Lihat docs/11-CONFIRMED-SIZE-CHART.md. |
-| Panduan kerah asli | User meminta gambar kerah asli dipakai utuh tanpa remake. Rancangan ulang telah dibatalkan dan tampilan sebelumnya dipertahankan. File PNG/JPG asli masih diperlukan karena pratinjau inline chat tidak tersedia di filesystem. |
+| Panduan kerah asli | User memberi acuan Classic 1–9 dan Normal 1–16 serta harga: Normal Gratis, Classic +Rp10.000, Kancing +Rp2.000. Ilustrasi 14 tipe generik telah dihapus. Thumbnail lingkaran/preview menunggu crop asli; array originalCollars kosong karena gambar inline belum tersedia sebagai berkas PNG/JPG di workspace. User diminta file/ZIP atau tautan unduh. Tidak boleh mengaktifkan gambar kerah remake yang dibatalkan. |
 | Material | Lima file ekspor tekstur memakai nama deskriptif, bukan nama dagang kain. Pasangan nama bahan untuk foto 05–09 belum ada pada sumber. Selection foto/nama sudah disatukan; bahan tanpa foto cocok meminta sampel, field fabricName disiapkan. Gramasi dan sampel produksi tetap dikonfirmasi admin. |
 | Foto portofolio dan editorial | Galeri memadukan sepuluh foto produk existing dengan empat konsep detail baru tanpa orang. Hero memakai gambar berbeda dan koleksi campuran tetap. Provenance setiap ekspor dicatat. |
 | Tanggal portofolio                                | Filter Terbaru memakai tanggal masuk ke galeri, bukan tanggal pengambilan foto atau pesanan pelanggan.                                                                                                                            |

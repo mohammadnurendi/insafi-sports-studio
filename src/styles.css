@@ -3,6 +3,8 @@
 @import "tw-animate-css";
 @import "./home-overview.css";
 @import "./experience.css";
+@import "./about-story.css";
+@import "./size-guide-refresh.css";
 
 @custom-variant dark (&:is(.dark *));
 
