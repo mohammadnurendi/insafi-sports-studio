@@ -1,0 +1,102 @@
+{
+  "checks": [
+    {
+      "route": "/portofolio",
+      "width": 320,
+      "image": "/media/page-heroes/size-hem.webp",
+      "pass": true
+    },
+    {
+      "route": "/size-chart",
+      "width": 320,
+      "image": "/media/remake/fabric-hero.webp",
+      "pass": true
+    },
+    {
+      "route": "/material",
+      "width": 320,
+      "image": "/media/page-heroes/about-embroidery.webp",
+      "pass": true
+    },
+    {
+      "route": "/about-us",
+      "width": 320,
+      "image": "/media/page-heroes/material-jacquard.webp",
+      "pass": true
+    },
+    {
+      "route": "/portofolio",
+      "width": 390,
+      "image": "/media/page-heroes/size-hem.webp",
+      "pass": true
+    },
+    {
+      "route": "/size-chart",
+      "width": 390,
+      "image": "/media/remake/fabric-hero.webp",
+      "pass": true
+    },
+    {
+      "route": "/material",
+      "width": 390,
+      "image": "/media/page-heroes/about-embroidery.webp",
+      "pass": true
+    },
+    {
+      "route": "/about-us",
+      "width": 390,
+      "image": "/media/page-heroes/material-jacquard.webp",
+      "pass": true
+    },
+    {
+      "route": "/portofolio",
+      "width": 768,
+      "image": "/media/page-heroes/size-hem.webp",
+      "pass": true
+    },
+    {
+      "route": "/size-chart",
+      "width": 768,
+      "image": "/media/remake/fabric-hero.webp",
+      "pass": true
+    },
+    {
+      "route": "/material",
+      "width": 768,
+      "image": "/media/page-heroes/about-embroidery.webp",
+      "pass": true
+    },
+    {
+      "route": "/about-us",
+      "width": 768,
+      "image": "/media/page-heroes/material-jacquard.webp",
+      "pass": true
+    },
+    {
+      "route": "/portofolio",
+      "width": 1440,
+      "image": "/media/page-heroes/size-hem.webp",
+      "pass": true
+    },
+    {
+      "route": "/size-chart",
+      "width": 1440,
+      "image": "/media/remake/fabric-hero.webp",
+      "pass": true
+    },
+    {
+      "route": "/material",
+      "width": 1440,
+      "image": "/media/page-heroes/about-embroidery.webp",
+      "pass": true
+    },
+    {
+      "route": "/about-us",
+      "width": 1440,
+      "image": "/media/page-heroes/material-jacquard.webp",
+      "pass": true
+    }
+  ],
+  "galleryLinksStable": 4,
+  "errors": []
+}
