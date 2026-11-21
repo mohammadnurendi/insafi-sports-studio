@@ -699,3 +699,36 @@ main h1[tabindex="-1"]:focus {
     font-size: 12px;
   }
 }
+
+.catalogue-design-types {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-block: 20px;
+}
+.catalogue-design-types button {
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid #b5beb8;
+  border-radius: 24px;
+  background: transparent;
+  color: #18221c;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.catalogue-design-types button[aria-pressed="true"] {
+  border-color: #18221c;
+  background: #e0e9df;
+}
+.catalogue-design-types span {
+  margin-left: 5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.featured-carousel-catalogue .featured-card img {
+  aspect-ratio: 1;
+  height: auto;
+  object-fit: contain;
+}

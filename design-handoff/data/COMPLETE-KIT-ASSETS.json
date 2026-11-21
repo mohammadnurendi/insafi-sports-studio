@@ -1,0 +1,339 @@
+{
+  "description": "INS-05–INS-16 show coordinated front/back shirt and shorts. The first four original kit photographs are preserved. Existing single-shirt designs are retained and used for the catalogue featured carousel.",
+  "assets": [
+    {
+      "code": "INS-05",
+      "name": "Cobalt Atlas",
+      "path": "public/media/complete-kits/ins-05.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-15bcf6e5-2ea0-41f9-920b-cf066f67b461",
+      "sha256": "ac50278b197feed255cd43d75fd83853a2cf29a221ad89ef7f9c5123b8444cd2",
+      "bytes": 276012,
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "code": "INS-05",
+      "name": "Cobalt Atlas",
+      "path": "public/media/complete-kits/ins-05.preview.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-15bcf6e5-2ea0-41f9-920b-cf066f67b461",
+      "sha256": "15cff65416269436486827ba748aa7ca5df4e4571a78fc884238568395b394ab",
+      "bytes": 59058,
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "code": "INS-06",
+      "name": "Ivory Racing",
+      "path": "public/media/complete-kits/ins-06.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-836fd1eb-6a78-493e-a4cf-10baa392990d",
+      "sha256": "3dcaecdbaf8dbc01398fd6b3840a6889cf732818b4771e1329c8b2a25cc80ed9",
+      "bytes": 191548,
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "code": "INS-06",
+      "name": "Ivory Racing",
+      "path": "public/media/complete-kits/ins-06.preview.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-836fd1eb-6a78-493e-a4cf-10baa392990d",
+      "sha256": "89195f2facdf2113dc0f4ecbace19f9031a6ee08804ca28f3ef86c2813f1413d",
+      "bytes": 42768,
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "code": "INS-07",
+      "name": "Burgundy Pulse",
+      "path": "public/media/complete-kits/ins-07.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-8e158563-2192-42a9-8261-d194a300db27",
+      "sha256": "11c7b37e6d90aaba03e50779fbc09a79609d8163c5b2df5e7f19a0e00cbd1c0d",
+      "bytes": 235990,
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "code": "INS-07",
+      "name": "Burgundy Pulse",
+      "path": "public/media/complete-kits/ins-07.preview.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-8e158563-2192-42a9-8261-d194a300db27",
+      "sha256": "82c351f080afe3de122f76bd922b4192c74e0faf6dee2999fe7f0a843d5ad726",
+      "bytes": 56556,
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "code": "INS-08",
+      "name": "Graphite Volt",
+      "path": "public/media/complete-kits/ins-08.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-084ea4e0-f6da-4d29-b86a-16ce48896fdb",
+      "sha256": "5e43c248c86a63cc17dccb755f48564e9416c96fdbebdd74550f376d2776e3f4",
+      "bytes": 215188,
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "code": "INS-08",
+      "name": "Graphite Volt",
+      "path": "public/media/complete-kits/ins-08.preview.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-084ea4e0-f6da-4d29-b86a-16ce48896fdb",
+      "sha256": "133dba7dc989bb5203a01e68a06a80fc2dc583b404ed82ec29760318e4dffd2d",
+      "bytes": 44814,
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "code": "INS-09",
+      "name": "Teal Current",
+      "path": "public/media/complete-kits/ins-09.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-34b52e71-289a-4d0e-b22e-df2f7dac7f09",
+      "sha256": "2e8e4a6baa780226000ae2265bbfd7806ce434667497f6196c75351af162fca5",
+      "bytes": 246466,
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "code": "INS-09",
+      "name": "Teal Current",
+      "path": "public/media/complete-kits/ins-09.preview.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-34b52e71-289a-4d0e-b22e-df2f7dac7f09",
+      "sha256": "f7c6866243d0e238599a7767ca02eaab374db31d882a6e98d21b5eecd2689c40",
+      "bytes": 54032,
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "code": "INS-10",
+      "name": "Sand Grid",
+      "path": "public/media/complete-kits/ins-10.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-bef1bc4a-6860-4bab-aa3c-2d22abe9d802",
+      "sha256": "02042113f355f3735dae088eb9c534b5110ffd76b9cbba343e06ab691d9ed801",
+      "bytes": 219662,
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "code": "INS-10",
+      "name": "Sand Grid",
+      "path": "public/media/complete-kits/ins-10.preview.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-bef1bc4a-6860-4bab-aa3c-2d22abe9d802",
+      "sha256": "cf08bd15f2328cc19efdfb5eacdf43803c33446a9a8aeeeca71af6f00260ff5d",
+      "bytes": 53586,
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "code": "INS-11",
+      "name": "Scarlet Chevron",
+      "path": "public/media/complete-kits/ins-11.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-85b587a4-91bf-4cee-b41b-ccaf3c889edf",
+      "sha256": "c8899788a0f538c4afde7c4e81382b4a38632960c563beaab0b3bb6ad6ceb54b",
+      "bytes": 248098,
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "code": "INS-11",
+      "name": "Scarlet Chevron",
+      "path": "public/media/complete-kits/ins-11.preview.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-85b587a4-91bf-4cee-b41b-ccaf3c889edf",
+      "sha256": "c0a17a55c830dc8ccc44dcde6017e440b2bb20657e684ecd081e6ba42d7af039",
+      "bytes": 56734,
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "code": "INS-12",
+      "name": "Indigo Pixel",
+      "path": "public/media/complete-kits/ins-12.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-49448b03-a5ad-4e59-8ef6-288bb2962b88",
+      "sha256": "2767add4b5d9f203067a7c97beb915d4586c8f6961276b5a88dd62b1ccdb499d",
+      "bytes": 214086,
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "code": "INS-12",
+      "name": "Indigo Pixel",
+      "path": "public/media/complete-kits/ins-12.preview.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-49448b03-a5ad-4e59-8ef6-288bb2962b88",
+      "sha256": "6ea71090f5a0bf22308552cdaf70ee36b50fd85e822264653eda7d500f757019",
+      "bytes": 51626,
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "code": "INS-13",
+      "name": "Forest Pinstripe",
+      "path": "public/media/complete-kits/ins-13.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-5375558f-8746-4cef-89e8-f48936d86d85",
+      "sha256": "e17a9956fde5fa813b4237a8c991c661cfcab3e6545790490f86d8d2917138f9",
+      "bytes": 267054,
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "code": "INS-13",
+      "name": "Forest Pinstripe",
+      "path": "public/media/complete-kits/ins-13.preview.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-5375558f-8746-4cef-89e8-f48936d86d85",
+      "sha256": "117c24d7c171dd67418eadc8eb5a6e3a7bc63bd345f102adb2dff738786646d4",
+      "bytes": 57528,
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "code": "INS-14",
+      "name": "Sky Halftone",
+      "path": "public/media/complete-kits/ins-14.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-593b9dcd-2e8b-40d3-b5bb-16e2ec09a59c",
+      "sha256": "7bc192d7b2001ff05077d078862389afa05c1ae5b9d85618665bf9e6d4ae7ca5",
+      "bytes": 355252,
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "code": "INS-14",
+      "name": "Sky Halftone",
+      "path": "public/media/complete-kits/ins-14.preview.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-593b9dcd-2e8b-40d3-b5bb-16e2ec09a59c",
+      "sha256": "2a5568cb7f348feb21e494a542e479631010a1b930a33354f6eceee63fade57b",
+      "bytes": 84798,
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "code": "INS-15",
+      "name": "Plum Geo",
+      "path": "public/media/complete-kits/ins-15.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-8a809ad3-8d6e-4133-b79f-19b97ca6ab78",
+      "sha256": "016b1a54d61fae35f34db1bd506db7a0f0a7f37a6a196f3e3643909808a12b02",
+      "bytes": 250352,
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "code": "INS-15",
+      "name": "Plum Geo",
+      "path": "public/media/complete-kits/ins-15.preview.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-8a809ad3-8d6e-4133-b79f-19b97ca6ab78",
+      "sha256": "5bd0704ca907b5a45cce743bb79478325b9f94b5cce940669f99e2acba2dd6ac",
+      "bytes": 51580,
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "code": "INS-16",
+      "name": "Copper Sash",
+      "path": "public/media/complete-kits/ins-16.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-5e6d9f93-333b-40b8-960e-8fdfbd8a3a5d",
+      "sha256": "653f60e5e120b54c4150499fa3e1d0056aff099e533a7877c04a43e56f62451a",
+      "bytes": 197564,
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "code": "INS-16",
+      "name": "Copper Sash",
+      "path": "public/media/complete-kits/ins-16.preview.webp",
+      "sourceType": "Original ImageGen complete-kit concept, not customer production documentation",
+      "generationId": "exec-5e6d9f93-333b-40b8-960e-8fdfbd8a3a5d",
+      "sha256": "0f1262c8eed200dfbade006efa02f93474c0ab611a06644d518756ed654c392c",
+      "bytes": 42224,
+      "dimensions": [
+        800,
+        800
+      ]
+    }
+  ],
+  "preservedAssets": [
+    {
+      "code": "INS-01",
+      "path": "public/media/remake/products/featured-1.webp",
+      "sha256": "c6a1e4236ab3bb3b96c8bd399e8b7a2f55744ba9223ed9976c1ef6ecf7abe20d"
+    },
+    {
+      "code": "INS-02",
+      "path": "public/media/remake/products/featured-2.webp",
+      "sha256": "c45da12e07e2a398de26119986100ed20311c787996d8215a17ed82d6de137c3"
+    },
+    {
+      "code": "INS-03",
+      "path": "public/media/remake/products/featured-3.webp",
+      "sha256": "a09454e608c03ba1efa6d4db10767137b1fa9b47e7d203458aa29a59e3bfaa5e"
+    },
+    {
+      "code": "INS-04",
+      "path": "public/media/remake/products/featured-4.webp",
+      "sha256": "0d3eec8c879e536c3b19997c95387b661f0f009ff51ce65103a6ec589ef0cc14"
+    }
+  ]
+}

@@ -1,5 +1,15 @@
 # Progress implementasi
 
+## INS-01–INS-16 dan Featured Designs baju satuan
+
+22 November 2026 — branch `feat/ins-16-complete-kits`.
+
+- Dua belas set baru INS-05–INS-16 melengkapi empat set existing. Setiap gambar menunjukkan baju dan celana dari depan serta belakang, dengan 24 ekspor WebP resolusi penuh/preview.
+- Foto INS-01–INS-04 tetap utuh. Seri INS tampil berurutan di awal katalog dan tersedia melalui filter Set baju + celana. Seluruh 44 desain, 18 motif, dan lima Produk Jadi tetap dapat dipilih.
+- Koreksi terbaru user untuk Featured Designs Katalog diterapkan: carousel kini berisi 28 baju satuan, empat pertama D-17–D-20, dan dapat digeser. Carousel Home tidak diubah.
+- Tautan langsung, preview, favorit, dan pesan admin mengikuti kode set. Nomor, warna, nama, serta logo contoh bisa disesuaikan.
+- Tujuh kelompok interaksi dan empat audit viewport lulus; 28 hash aset cocok dan nol error JavaScript. Arahan di `docs/16-COMPLETE-INS-KITS.md`, bukti di `qa/COMPLETE-KITS-REVIEW.md`.
+
 ## Tambahan desain, motif, dan detail jersey
 
 22 November 2026 — branch `feat/expanded-jersey-collection`.

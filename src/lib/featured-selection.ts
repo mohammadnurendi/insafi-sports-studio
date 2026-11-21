@@ -1,4 +1,4 @@
-import { featuredProducts } from "./catalogue";
+import { catalogue, featuredProducts } from "./catalogue";
 import { realFeaturedProducts } from "./product-photos";
 import { expandedDesigns } from "./expanded-collection";
 
@@ -11,3 +11,9 @@ export const mixedFeaturedProducts = [
   { ...featuredProducts[3], homeLabel: featuredProducts[3].name },
   ...expandedDesigns.slice(0, 4).map((product) => ({ ...product, homeLabel: product.name })),
 ];
+
+// The catalogue carousel shows one jersey per photograph, as requested.
+// Full shirt-and-shorts kits remain available in the design library.
+export const catalogueFeaturedProducts = catalogue
+  .filter((product) => product.kind === "Pilihan Desain" && !product.fullKit)
+  .map((product) => ({ ...product, homeLabel: product.name }));
