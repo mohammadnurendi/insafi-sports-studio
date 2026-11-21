@@ -1,0 +1,135 @@
+{
+  "checks": [
+    {
+      "route": "katalog",
+      "width": 360,
+      "documentWidth": 360,
+      "headlineInside": true,
+      "copyInside": true,
+      "overlay": "linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 78%)"
+    },
+    {
+      "route": "material",
+      "width": 360,
+      "documentWidth": 360,
+      "headlineInside": true,
+      "copyInside": true,
+      "overlay": "linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 78%)"
+    },
+    {
+      "route": "size-chart",
+      "width": 360,
+      "documentWidth": 360,
+      "headlineInside": true,
+      "copyInside": true,
+      "overlay": "linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 78%)",
+      "backgroundPosition": "90% 50%, 90% 50%"
+    },
+    {
+      "route": "how-to-order",
+      "width": 360,
+      "documentWidth": 360,
+      "headlineInside": true,
+      "copyInside": true,
+      "overlay": "linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 78%)"
+    },
+    {
+      "route": "portofolio",
+      "width": 360,
+      "documentWidth": 360,
+      "headlineInside": true,
+      "copyInside": true,
+      "overlay": "linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 78%)"
+    },
+    {
+      "route": "about-us",
+      "width": 360,
+      "documentWidth": 360,
+      "headlineInside": true,
+      "copyInside": true,
+      "overlay": "linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 78%)"
+    },
+    {
+      "route": "contact",
+      "width": 360,
+      "documentWidth": 360,
+      "headlineInside": true,
+      "copyInside": true,
+      "overlay": "linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 78%)"
+    },
+    {
+      "route": "harga",
+      "width": 360,
+      "documentWidth": 360,
+      "headlineInside": true,
+      "copyInside": true,
+      "overlay": "linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 78%)"
+    },
+    {
+      "route": "katalog",
+      "width": 390,
+      "documentWidth": 390,
+      "headlineInside": true,
+      "copyInside": true,
+      "overlay": "linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 78%)"
+    },
+    {
+      "route": "material",
+      "width": 390,
+      "documentWidth": 390,
+      "headlineInside": true,
+      "copyInside": true,
+      "overlay": "linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 78%)"
+    },
+    {
+      "route": "size-chart",
+      "width": 390,
+      "documentWidth": 390,
+      "headlineInside": true,
+      "copyInside": true,
+      "overlay": "linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 78%)",
+      "backgroundPosition": "90% 50%, 90% 50%"
+    },
+    {
+      "route": "how-to-order",
+      "width": 390,
+      "documentWidth": 390,
+      "headlineInside": true,
+      "copyInside": true,
+      "overlay": "linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 78%)"
+    },
+    {
+      "route": "portofolio",
+      "width": 390,
+      "documentWidth": 390,
+      "headlineInside": true,
+      "copyInside": true,
+      "overlay": "linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 78%)"
+    },
+    {
+      "route": "about-us",
+      "width": 390,
+      "documentWidth": 390,
+      "headlineInside": true,
+      "copyInside": true,
+      "overlay": "linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 78%)"
+    },
+    {
+      "route": "contact",
+      "width": 390,
+      "documentWidth": 390,
+      "headlineInside": true,
+      "copyInside": true,
+      "overlay": "linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 78%)"
+    },
+    {
+      "route": "harga",
+      "width": 390,
+      "documentWidth": 390,
+      "headlineInside": true,
+      "copyInside": true,
+      "overlay": "linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 78%)"
+    }
+  ],
+  "errors": []
+}

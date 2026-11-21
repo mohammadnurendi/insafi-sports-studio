@@ -14,6 +14,7 @@ import { PriceGuide } from "./PriceGuide";
 import { LogoGuide } from "./LogoGuide";
 import { productPhotos, productGallery } from "@/lib/product-photos";
 import { mixedFeaturedProducts } from "@/lib/featured-selection";
+import { pageHeroImages } from "@/lib/hero-images";
 import { startingJerseyPriceLabel } from "@/lib/quotation";
 import { Marquee } from "./Marquee";
 import {
@@ -371,7 +372,7 @@ function Katalog() {
         eyebrow="OUR CATALOGUE"
         title="KATALOG JERSEY"
         note="Desain jersey sepak bola, futsal, basket, dan e-sport untuk jadi titik awal jersey tim kamu."
-        image="/media/remake/custom-hanging.webp"
+        image={pageHeroImages.katalog}
       />
       <section className="light-section">
         <div className="container">
@@ -564,7 +565,7 @@ function Order() {
         eyebrow="CARA PESAN"
         title="HOW TO ORDER"
         note="Dari chat pertama sampai jersey tiba di tangan kamu. Begini alur pemesanan di Insafi Sports."
-        image="/media/remake/details/folded-kits.webp"
+        image={pageHeroImages.order}
       />
       <Marquee words={["KONSULTASI", "DESAIN", "DEAL", "PRODUKSI", "KIRIM"]} />
       <section className="light-section">
@@ -677,7 +678,7 @@ function Portfolio() {
         eyebrow="FOTO PRODUK & DETAIL"
         title={"DETAIL\nJERSEY"}
         note="Lihat foto produk Insafi, dari logo dan kerah sampai tekstur dan finishing."
-        image="/media/remake/fabric-hero.webp"
+        image={pageHeroImages.portfolio}
       />
       <Marquee words={["BORDIR", "DTF", "SUBLIM", "PATCH", "LOGO 3D"]} />
       <section className="light-section">
@@ -775,7 +776,7 @@ function About() {
         eyebrow="ABOUT INSAFI"
         title="TENTANG INSAFI"
         note="Custom jersey dari Bandung untuk tim, komunitas, sekolah, dan setiap cerita di lapangan."
-        image="/media/remake/stylish.webp"
+        image={pageHeroImages.about}
       />
       <section className="about-dark">
         <div className="container">
@@ -923,7 +924,7 @@ function Contact() {
         eyebrow="HUBUNGI KAMI"
         title="CONTACT US"
         note="Tanya harga, pilih bahan, atau diskusikan desain. Admin Insafi siap bantu."
-        image="/media/remake/fabric-hero.webp"
+        image={pageHeroImages.contact}
       />
       <section className="light-section">
         <div className="container contact-grid">

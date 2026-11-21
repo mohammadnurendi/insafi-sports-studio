@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { buildQuotation, quotationMaterials, startingJerseyPriceLabel } from "@/lib/quotation";
-import { productPhotos } from "@/lib/product-photos";
+import { pageHeroImages } from "@/lib/hero-images";
 
 export function PriceGuide() {
   const [quantity, setQuantity] = useState("24");
@@ -13,7 +13,7 @@ export function PriceGuide() {
       <section
         className="page-hero"
         style={{
-          backgroundImage: `linear-gradient(90deg, #000c, #0004), url('${productPhotos.creamFront}')`,
+          backgroundImage: `linear-gradient(90deg, #000c, #0004), url('${pageHeroImages.pricing}')`,
         }}
       >
         <div className="container">

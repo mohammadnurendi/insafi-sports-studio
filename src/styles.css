@@ -4234,6 +4234,22 @@ main[data-page="about"] > .light-section > .container > .section-head h2 {
     font-family: var(--font-display);
     font-size: clamp(20px, 5.6vw, 24px);
   }
+  main[data-page] .page-hero {
+    position: relative;
+    isolation: isolate;
+    background-position: 64% center;
+  }
+  main[data-page] .page-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: linear-gradient(0deg, #0009, transparent 78%);
+  }
+  main[data-page="size"] .page-hero {
+    background-position: 90% center;
+  }
 }
 .collar-poster {
   background-blend-mode: multiply;

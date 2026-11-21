@@ -1,0 +1,170 @@
+{
+  "createdDate": "2026-11-21",
+  "count": 7,
+  "notes": [
+    "Seven original panoramic person-free hero photographs generated in the approved textile-detail style.",
+    "The approved cream/navy fabric image remains exclusive to Detail Jersey. Original Home model is retained.",
+    "No screenshots were used as page images; no UI text was baked into the photographs.",
+    "Editorial concept imagery does not establish physical fabric specifications or document customer work.",
+    "Original generated PNGs remain in the generation workspace; production exports contain only format/quality encoding changes."
+  ],
+  "styleReference": "public/media/remake/fabric-hero.webp",
+  "brandReference": "Official user Insafi logo, colors adapted with permission",
+  "assets": [
+    {
+      "id": "catalogue-collar",
+      "page": "katalog",
+      "brief": "Close and tactile still life of a finished burgundy football jersey collar, cream narrow rib trim, navy shoulder panel. The softly curving V-collar construction is the main feature on the right, with a tiny clean cream Insafi symbol embroidered on the burgundy chest below it. Diagonal fabric fold at lower right, all garment no hanger or background. Left side is deep burgundy/navy cloth in shadow. Distinct from the cream-and-black original reference.",
+      "path": "public/media/page-heroes/catalogue-collar.webp",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "bytes": 301444,
+      "sha256": "e1334d3e1aa29b9e4fb42f3e21d53c0d4bfa0164c5e291916a606c97b3086df7",
+      "sourceType": "Original ImageGen editorial concept; not customer documentation",
+      "generationId": "exec-0cf3456c-2ed6-49a3-8299-80f2b2fe0315",
+      "sourceSha256": "80d851d4a6a2928bc8a722fb4e669f077d8f607122bdb0ee641cda63ad95e7d0",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      }
+    },
+    {
+      "id": "material-jacquard",
+      "page": "material",
+      "brief": "Extreme detail of premium ivory-white geometric jacquard sports jersey fabric over a darker charcoal knit. Gentle actual folds expose a restrained angular embossed pattern in the ivory weave and fine real breathability pores. A narrow dark green binding lies diagonally near the far right. NO logos, lettering or embroidered marks in this photograph: this image is about the fabric construction. Natural soft side light, believable fine textile scale; the left 40 percent is the charcoal fold in shadow. This must look like a fabric sample photographed with a macro lens, not a computer pattern.",
+      "path": "public/media/page-heroes/material-jacquard.webp",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "bytes": 477904,
+      "sha256": "3d59fa70340a3d1c5a4913a7cce3fe62e28eb95012deee172694d7f45caae79f",
+      "sourceType": "Original ImageGen editorial concept; not customer documentation",
+      "generationId": "exec-bd98fe17-6d5a-4520-aac9-ffbdb70ac161",
+      "sourceSha256": "e2a6760b3aaddc3e5905b28aafe416b8de842d8321eacc17aa141d68827dc487",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      }
+    },
+    {
+      "id": "size-hem",
+      "page": "size",
+      "brief": "Tactile close-up photograph of the lower hem and side seam of a finished black athletic jersey laid flat. At center-right a straight double-needle hem seam meets one careful vertical side seam, with a tiny neatly sewn ivory rectangular side tab bearing ONLY the exact three-stroke Insafi symbol in dark ink. No words, size letters or numbers and NO ruler or tape measure. Finely textured matte black knit forms broad quiet folds on left; edge seam and tiny tab are sharply photographed on right, off-white underside barely visible. True garment construction, premium understated finish.",
+      "path": "public/media/page-heroes/size-hem.webp",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "bytes": 335264,
+      "sha256": "410cb13cf9c4ff383dc49b896a44195270173a7301e562f79f45ea2ff6452679",
+      "sourceType": "Original ImageGen editorial concept; not customer documentation",
+      "generationId": "exec-61cd1867-b583-41d3-bfd0-c90a032f4e23",
+      "sourceSha256": "140a0085df6aa11ea818aeb2c0b0dc1c03cb11319c01b5273033802a50f584b2",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      }
+    },
+    {
+      "id": "order-folded",
+      "page": "order",
+      "brief": "A tight editorial still life of three genuinely folded completed sports jerseys, navy above burgundy above muted cream, with the folded fabric edges extending diagonally across the right two thirds. A small cream satin-stitch Insafi symbol is embroidered on the navy upper garment at x=65 percent. Fine cloth detail and neat folded sleeve edges, soft window light; this is a close view of the cloth, not a pile of boxes, shipping packages or a shop scene. The left side is dark navy fabric in natural shadow, with no objects. Restrained, physical, high-end sportswear product photography.",
+      "path": "public/media/page-heroes/order-folded.webp",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "bytes": 269138,
+      "sha256": "b489c4da80d38447bd6893fccda88e1448c22e0a5d34e8e19331cd4357acfc39",
+      "sourceType": "Original ImageGen editorial concept; not customer documentation",
+      "generationId": "exec-944e18d1-3abf-447c-b29c-82b67b3d0d3d",
+      "sourceSha256": "2e06141578f6b8b19f780b04167834fa3fdbb0ab1801df2fba913b11a001522d",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      }
+    },
+    {
+      "id": "about-embroidery",
+      "page": "about",
+      "brief": "Macro editorial photograph of the precise Insafi three-stroke symbol stitched in fresh lime satin thread into a deep midnight navy sports jersey. The small physical embroidery is at x=67 percent, not huge, with individual stitch direction and a tiny natural shadow visible. Navy fabric softly folds toward the bottom-right, a subtle stitched panel seam passes along the upper-right. The left side remains deep navy cloth in shadow. NO wordmark, lettering, extra emblem or tag. Natural matte material with fine technical knit and extremely convincing small-scale real embroidery.",
+      "path": "public/media/page-heroes/about-embroidery.webp",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "bytes": 303134,
+      "sha256": "135b9ed81e57f4dec9d0bdc03ce4839f92d7ff95dee04eef731f950a628d35c5",
+      "sourceType": "Original ImageGen editorial concept; not customer documentation",
+      "generationId": "exec-9ca8da95-3e9e-4b0d-a20d-4ab35b4aed80",
+      "sourceSha256": "40f83bbbc6a315f36b48f4c0c54d7dacc949b64855c288930375100f7cba4d0e",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      }
+    },
+    {
+      "id": "contact-green-rib",
+      "page": "contact",
+      "brief": "Close editorial photograph of a finished deep forest-green jersey's cream ribbed crew-neck binding and a little inside-neck woven label, arranged diagonally on the right side. The woven label is dark green with ONLY the exact cream three-stroke Insafi symbol, no letters or extra text. The cream ribbing is the main long clean curve at x=65 percent, with tidy stitch lines and the richly textured green knit. Left 40 percent is green material in quiet deep shadow. Premium camera-real garment detail; no people, hangers, mannequin, human form, hands or face.",
+      "path": "public/media/page-heroes/contact-green-rib.webp",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "bytes": 320464,
+      "sha256": "242f4ca56a01a0faa20c09e2d0319c1f8cd4c39d197e56f2b6358b09220ad92c",
+      "sourceType": "Original ImageGen editorial concept; not customer documentation",
+      "generationId": "exec-ae143055-0a69-4b94-b879-83096e92da27",
+      "sourceSha256": "955759ba0e4f950664146692af583ba0e40b7b3b4367c97afb20484156f97429",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      }
+    },
+    {
+      "id": "price-blue-print",
+      "page": "pricing",
+      "brief": "Macro sportswear product photograph of a royal/cobalt-blue finished jersey with a small neatly applied matte ivory Insafi three-stroke symbol printed onto its upper-right area. The symbol looks like a thin real heat-transfer film bonded flush to the fabric, with crisp edges and subtle natural fold distortion, NOT embroidery and not a thick rubber object. A dark blue and slightly brighter blue sublimated diagonal design fades quietly beneath the fabric on the right. No words, numerals, price tags, labels or extra icons. Broad deep blue fabric in shadow across the left; camera-real fine knit and practical finished-shirt detail in the right two thirds.",
+      "path": "public/media/page-heroes/price-blue-print.webp",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "bytes": 371348,
+      "sha256": "d3ee66856ffafe0f3080a728280f04668e457247ff4f1e090524789d9dbddb6b",
+      "sourceType": "Original ImageGen editorial concept; not customer documentation",
+      "generationId": "exec-c541a23e-375e-4658-a9bd-ca5eb51f8023",
+      "sourceSha256": "f8d8624be7d4dff003e5294f3ecd6a7257b0b851081d2129009d1b5be2e29aed",
+      "export": {
+        "format": "WebP",
+        "quality": 91
+      }
+    }
+  ],
+  "retainedHeroAssets": [
+    {
+      "page": "home",
+      "path": "public/assets/heroes/insafi-hero-model.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "8cd123d2868c96dacd09be06ccb4fc7f240f53dd48e6f13304e86ab0221e10d8",
+      "status": "Retained byte-for-byte"
+    },
+    {
+      "page": "portfolio",
+      "path": "public/media/remake/fabric-hero.webp",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "a033f4dcaa7c1909dd851df1630183265312ff35089205d42f2378472e9d1bb1",
+      "status": "Retained byte-for-byte"
+    }
+  ]
+}
