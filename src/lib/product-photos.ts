@@ -1,3 +1,5 @@
+import { pageHeroImages } from "./hero-images";
+
 const creamFront = "/media/insafi-originals/basket-vintage-cream-1.preview.webp";
 const creamDetail = "/media/insafi-originals/basket-vintage-cream-2.preview.webp";
 const blueFront = "/media/insafi-originals/football-blue-prospect-1.preview.webp";
@@ -85,7 +87,42 @@ export const editorialDetails = [
   },
 ];
 
+export const extraJerseyDetails = [
+  ["raised-silicone", "Contoh logo 3D ivory pada jersey hitam"],
+  ["dtf-ivory", "Contoh logo DTF hijau pada jersey ivory"],
+  ["sublimation-contour", "Detail motif kontur sublimasi pada kain biru"],
+  ["embroidered-gold", "Contoh bordir emas pada jersey hijau tua"],
+  ["woven-label", "Detail label woven pada jahitan jersey burgundy"],
+  ["flatlock-panel", "Detail sambungan jahit dan panel ventilasi jersey"],
+].map(([id, name]) => ({
+  id: `detail-${id}`,
+  image: `/media/jersey-details/${id}.preview.webp`,
+  name,
+  tag: "Detail Jersey",
+  ratio: 0.8,
+}));
+
+// Reuse the approved inner-page hero photographs without text or gradients.
+// The Home hero is excluded: people remain confined to the Home hero.
+export const heroJerseyDetails = [
+  ["catalogue", pageHeroImages.katalog, "Detail kerah dan aksen jersey navy"],
+  ["material", pageHeroImages.material, "Detail tenunan jacquard dan motif kain"],
+  ["size", pageHeroImages.size, "Detail kelim dan jalur jahitan jersey"],
+  ["order", pageHeroImages.order, "Jersey terlipat dan detail finishing"],
+  ["portfolio", pageHeroImages.portfolio, "Bordir hitam pada jersey cream dan navy"],
+  ["about", pageHeroImages.about, "Detail bordir pada kain burgundy"],
+  ["contact", pageHeroImages.contact, "Detail rib dan jahitan jersey hijau"],
+  ["pricing", pageHeroImages.pricing, "Detail motif printing dan kain jersey biru"],
+].map(([id, image, name]) => ({
+  id: `hero-detail-${id}`,
+  image,
+  name,
+  tag: "Detail Jersey",
+  ratio: 1.65,
+}));
+
 export const productGallery = [
+  ...extraJerseyDetails,
   ...editorialDetails,
   {
     id: "cream-detail",
@@ -157,6 +194,7 @@ export const productGallery = [
     tag: "Jersey",
     ratio: 206 / 260,
   },
+  ...heroJerseyDetails,
 ].map((photo) => ({
   ...photo,
   addedAt: "2026-11-21",

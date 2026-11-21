@@ -1,6 +1,11 @@
 import { FeaturedCarousel } from "./FeaturedCarousel";
 import { OrderCardStack } from "./OrderCardStack";
-import { productPhotos, editorialDetails } from "@/lib/product-photos";
+import {
+  productPhotos,
+  editorialDetails,
+  extraJerseyDetails,
+  heroJerseyDetails,
+} from "@/lib/product-photos";
 import { mixedFeaturedProducts } from "@/lib/featured-selection";
 import { startingJerseyPriceLabel } from "@/lib/quotation";
 import { materialTextures } from "@/lib/material-textures";
@@ -38,6 +43,24 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
       image: editorialDetails[3].image,
       title: "Kain & finishing",
       text: "Intip referensi rib, tepi lengan, dan jalur jahitan.",
+    },
+    {
+      id: extraJerseyDetails[0].id,
+      image: extraJerseyDetails[0].image,
+      title: "Logo 3D",
+      text: "Lihat permukaan timbul dan tepi logo dari dekat.",
+    },
+    {
+      id: extraJerseyDetails[1].id,
+      image: extraJerseyDetails[1].image,
+      title: "DTF & aplikasi logo",
+      text: "Contoh logo dengan hasil matte pada kain ivory.",
+    },
+    {
+      id: heroJerseyDetails[6].id,
+      image: heroJerseyDetails[6].image,
+      title: "Rib & jahitan",
+      text: "Aksen hijau, susunan rib, dan pertemuan jahitan.",
     },
   ];
   return (
@@ -86,7 +109,8 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
           </div>
           <FeaturedCarousel products={mixedFeaturedProducts} />
           <div className="overview-section-end">
-            <p>Sudah punya referensi sendiri? Bawa idemu saat konsultasi.</p>
+            <p>Mulai dari desain jersey atau jelajahi motif untuk dikembangkan bersama admin.</p>
+            <MoreLink href="/katalog?jenis=motif#pilihan-desain">Jelajahi pilihan motif</MoreLink>
             <MoreLink href="/katalog">Lihat semua desain</MoreLink>
           </div>
         </div>

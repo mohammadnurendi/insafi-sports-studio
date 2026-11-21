@@ -1,5 +1,16 @@
 # Progress implementasi
 
+## Tambahan desain, motif, dan detail jersey
+
+22 November 2026 — branch `feat/expanded-jersey-collection`.
+
+- Dua belas konsep jersey standalone baru dan dua belas motif SVG original ditambahkan. Katalog berisi 32 desain, 18 motif, serta produk jadi existing.
+- Setiap pasangan desain/motif dapat diperbesar, disimpan, dibawa ke admin dengan kode dan tautan, dan motif baru dapat diunduh sebagai SVG. Nama dan jumlah pilihan terlihat di katalog.
+- Enam macro baru dan delapan foto hero halaman dalam ditambahkan ke Detail Jersey; total galeri 28 gambar, termasuk 24 detail. Hero tetap utuh dan orang hanya berada pada hero Home.
+- Home menampilkan enam preview detail dan tautan langsung ke tab motif. Koleksi unggulan mencampur pilihan sebelumnya dan empat desain baru.
+- Tautan foto setelah batas pagination menyiapkan thumbnail sebelum dialog dibuka, agar fokus dapat kembali saat ditutup.
+- Delapan kelompok interaksi, 12 audit route/viewport, dan 48 file aset lulus; nol error JavaScript. Panduan di `docs/15-EXPANDED-JERSEY-COLLECTION.md`; bukti di `qa/EXPANDED-COLLECTION-REVIEW.md`.
+
 ## Animasi halaman dan footer responsif
 
 21 November 2026 — branch `feat/animated-navigation-responsive-footer`.

@@ -1,0 +1,473 @@
+{
+  "note": "Generated standalone jersey concepts and macro details, not customer production photographs. Hero files and originals remain unchanged. The exploratory contact sheet is unused.",
+  "assets": [
+    {
+      "path": "public/media/collection-2026/cobalt-atlas.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "83cca52f1cd54a7fc9533f77acafc404300c642718aef65108b4c4241523899b",
+      "bytes": 380848,
+      "generationId": "exec-5910c72e-fcc1-40bc-977c-34899df0f2e6",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/cobalt-atlas.preview.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "7e191a67ef79f93791cf9c8ba211406d22f4cebc91bdc542cc4a59ff736a6f3c",
+      "bytes": 58980,
+      "generationId": "exec-5910c72e-fcc1-40bc-977c-34899df0f2e6",
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/ivory-racing.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "589bd567918408626c26e6cd5e1cf962ed3e38c0aebe51ca03071512a410e87b",
+      "bytes": 236802,
+      "generationId": "exec-773023b9-659a-4a57-8d4a-f8436b8b54ab",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/ivory-racing.preview.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "459c50658307434b41429f4576874172d87984bc8d4e0c5334457276cc6f6f6e",
+      "bytes": 26760,
+      "generationId": "exec-773023b9-659a-4a57-8d4a-f8436b8b54ab",
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/burgundy-pulse.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "124cfe754f24d9afb848847bd4a5c74ee9e16516494310b86dc669d34dc9f23d",
+      "bytes": 286050,
+      "generationId": "exec-eacabaf0-7bf4-4b9e-84f1-497f598c8fc8",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/burgundy-pulse.preview.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "9510752cbd79192c55734083cfd795e050c348c3775452f9f0c9e0880a3aaa30",
+      "bytes": 42122,
+      "generationId": "exec-eacabaf0-7bf4-4b9e-84f1-497f598c8fc8",
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/graphite-volt.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "2f13d74c4267a045d9786324004e3f920a08bac61a634fa71f4380e6a3056096",
+      "bytes": 274988,
+      "generationId": "exec-aa6b8041-1954-4dc4-a7a7-f56e7f0b401e",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/graphite-volt.preview.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "cb978deabb19a6fed23da9f481f5da6436bbf5e4befea2e8638a48ed1d1f5069",
+      "bytes": 37902,
+      "generationId": "exec-aa6b8041-1954-4dc4-a7a7-f56e7f0b401e",
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/teal-current.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "7950b109b3b266f173bf5f9403d704c1d02552e189b460ead1248dc351ddddde",
+      "bytes": 339446,
+      "generationId": "exec-5acf9ff9-9a6e-499a-8f8d-87089c330e68",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/teal-current.preview.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "b05ee19b55795acf34b37100369ba6106324f93f59ef41b9c2065af3e242c909",
+      "bytes": 59390,
+      "generationId": "exec-5acf9ff9-9a6e-499a-8f8d-87089c330e68",
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/sand-grid.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "b9a931198dde03d9ef1114cf5db25b6acba484f941d8b9d186a70d6fbdb4400b",
+      "bytes": 341054,
+      "generationId": "exec-28fbcf53-e35e-49d1-8486-9ed063e124f7",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/sand-grid.preview.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "a76be83cbbf00a40c0058a5b0ce2d5fa27c0ca609060c74c3fef6360e986d2f6",
+      "bytes": 47034,
+      "generationId": "exec-28fbcf53-e35e-49d1-8486-9ed063e124f7",
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/scarlet-chevron.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "5f13c2d96f30fd115683df699927e738a5fa2e3f0198a0118e50f27c992c7dee",
+      "bytes": 274448,
+      "generationId": "exec-0911c436-5c8c-4b93-809a-60d23ced80b8",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/scarlet-chevron.preview.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "5fdb49f824a324229965ae6e2d704e42efe0cf14ad4cc0b4fdc52da307edaa1a",
+      "bytes": 50846,
+      "generationId": "exec-0911c436-5c8c-4b93-809a-60d23ced80b8",
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/indigo-pixel.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "dc44f5a87f96e041d7c99caf31cf380b7e89d5a8e21c999f66fd8c7b5cd85e47",
+      "bytes": 253094,
+      "generationId": "exec-6fd501a8-0b10-4634-bf32-70ae271b59da",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/indigo-pixel.preview.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "39f354633c8cb9faa981fff1661b3238364d9d8eeb91793b7703cd8749398db5",
+      "bytes": 34332,
+      "generationId": "exec-6fd501a8-0b10-4634-bf32-70ae271b59da",
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/forest-pinstripe.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "3942fc5913f8778011217b896ae556732743caa724f037799dafa6a8bbd7a3bd",
+      "bytes": 277356,
+      "generationId": "exec-d59c4479-60d6-4853-b19e-04e0bd8c37da",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/forest-pinstripe.preview.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "634640a94b027bf181fd670ce7c9260a8923bac2b747c4e2a355aee37a15e585",
+      "bytes": 44560,
+      "generationId": "exec-d59c4479-60d6-4853-b19e-04e0bd8c37da",
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/sky-halftone.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "a0857a3529efa840fd79523c45068c2fd668839822cd4665af9ceca7d39d5f69",
+      "bytes": 409608,
+      "generationId": "exec-4b7702a1-5129-4a22-8909-f794d4777080",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/sky-halftone.preview.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "26c8064f3efaa2e0b618203f53a2a795c49f93c8135f7488fc6dae8a61857a7a",
+      "bytes": 101710,
+      "generationId": "exec-4b7702a1-5129-4a22-8909-f794d4777080",
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/plum-geo.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "3d4a182bdb6a51cb99692889d074e742627ee3f00edfc236b22b1d35ea1ab390",
+      "bytes": 346588,
+      "generationId": "exec-39c3f829-1710-4fa8-b7ee-883751c0a38f",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/plum-geo.preview.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "da4d9af37c0db6f6d88ee43aeb6af80023af00cc187cd475dd40ae2bf542e9ea",
+      "bytes": 64666,
+      "generationId": "exec-39c3f829-1710-4fa8-b7ee-883751c0a38f",
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/copper-sash.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "d9f2a22e78d8ecc33b9124aab5a5fda679c83250d587808df95b2f68e2bbed53",
+      "bytes": 298256,
+      "generationId": "exec-1a609f20-1ac1-462f-a1fe-9acb4dceacf2",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/copper-sash.preview.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "57cbecf1a4acbb39bfc1bcee03813bfb0bc301293f1e6975607756841043151e",
+      "bytes": 41152,
+      "generationId": "exec-1a609f20-1ac1-462f-a1fe-9acb4dceacf2",
+      "dimensions": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "public/media/jersey-details/raised-silicone.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "d16959e96157abfd06907961e336c45ea2e22f6709c372539a2430b855cec6f1",
+      "bytes": 451808,
+      "generationId": "exec-539ab355-17fd-4a5e-8523-ea37815c0bfc",
+      "dimensions": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "path": "public/media/jersey-details/raised-silicone.preview.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "9243ee991e39720b30a36f98d6ec909ea0ce7073b7a3f1c6fd656866e6028950",
+      "bytes": 169346,
+      "generationId": "exec-539ab355-17fd-4a5e-8523-ea37815c0bfc",
+      "dimensions": [
+        800,
+        1000
+      ]
+    },
+    {
+      "path": "public/media/jersey-details/dtf-ivory.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "d6030a94ec3167ebf44bb37996af1f253301a6a214114df267db264665e37951",
+      "bytes": 548684,
+      "generationId": "exec-8c13ff2d-07b5-4823-a839-d058cab1ad08",
+      "dimensions": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "path": "public/media/jersey-details/dtf-ivory.preview.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "7306707add65a341cf523102f5dcf02a0e6cc88774429b983504ceef3661fe80",
+      "bytes": 202418,
+      "generationId": "exec-8c13ff2d-07b5-4823-a839-d058cab1ad08",
+      "dimensions": [
+        800,
+        1000
+      ]
+    },
+    {
+      "path": "public/media/jersey-details/sublimation-contour.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "016509f78e16612156e9237726f68928d4f3255a14720e82135df9471e99d1e3",
+      "bytes": 873934,
+      "generationId": "exec-2f6769e6-ff4c-47dc-b4b6-63686cd51d2e",
+      "dimensions": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "path": "public/media/jersey-details/sublimation-contour.preview.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "5be68017205b14e780457009a6b456649e712da5f63cfca56a2f10fa580f1a7c",
+      "bytes": 349502,
+      "generationId": "exec-2f6769e6-ff4c-47dc-b4b6-63686cd51d2e",
+      "dimensions": [
+        800,
+        1000
+      ]
+    },
+    {
+      "path": "public/media/jersey-details/embroidered-gold.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "78c857d42b9b695bcca7fa507326b1462f9fe1f0a3916c7849cf3001adc7135b",
+      "bytes": 622926,
+      "generationId": "exec-54129ca8-5f3f-48b3-9bcd-45428c24d817",
+      "dimensions": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "path": "public/media/jersey-details/embroidered-gold.preview.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "2c9240348b5827072dc52f9236fadc0e76494462419a4689eb0a8d14d02ec9fb",
+      "bytes": 243992,
+      "generationId": "exec-54129ca8-5f3f-48b3-9bcd-45428c24d817",
+      "dimensions": [
+        800,
+        1000
+      ]
+    },
+    {
+      "path": "public/media/jersey-details/woven-label.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "28a378993f3f766c45ef46cb07068fed29f6241a363e033dd66c86327e55407b",
+      "bytes": 699620,
+      "generationId": "exec-1c3f811e-2dbf-435d-a68d-48e1a7c4b566",
+      "dimensions": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "path": "public/media/jersey-details/woven-label.preview.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "54a5f41955dc9989ea4734315fc699988a2815120de892250eb05194513176db",
+      "bytes": 285270,
+      "generationId": "exec-1c3f811e-2dbf-435d-a68d-48e1a7c4b566",
+      "dimensions": [
+        800,
+        1000
+      ]
+    },
+    {
+      "path": "public/media/jersey-details/flatlock-panel.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "e7aabd54e590088007315b41c27e52c0f8560ab3481d92340ed4d4b50aa7eac5",
+      "bytes": 668424,
+      "generationId": "exec-995e2836-0959-4df7-a06b-a6e36ae3e150",
+      "dimensions": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "path": "public/media/jersey-details/flatlock-panel.preview.webp",
+      "sourceType": "Original ImageGen concept; not customer order documentation",
+      "sha256": "c4347509aca320bafb1f16757bd320271ad202f22c280c1ca121f10dd5c42717",
+      "bytes": 267112,
+      "generationId": "exec-995e2836-0959-4df7-a06b-a6e36ae3e150",
+      "dimensions": [
+        800,
+        1000
+      ]
+    },
+    {
+      "path": "public/media/collection-2026/motifs/cobalt-atlas.svg",
+      "sourceType": "Original editable vector motif authored for Insafi Sports",
+      "sha256": "bb1b224bc685604bf1cce7019957f33a96cc11e570ea1005c7e54d14b43c9684",
+      "bytes": 85829
+    },
+    {
+      "path": "public/media/collection-2026/motifs/ivory-racing.svg",
+      "sourceType": "Original editable vector motif authored for Insafi Sports",
+      "sha256": "8a47d6cb56ea1c830e3cc2e68366773352c549489d95aaa1cd08237489aaa495",
+      "bytes": 334
+    },
+    {
+      "path": "public/media/collection-2026/motifs/burgundy-pulse.svg",
+      "sourceType": "Original editable vector motif authored for Insafi Sports",
+      "sha256": "9aac0a9516c35dc7d179eb2f315f5e1fe841acb6faab148d1b0d624e01e76e37",
+      "bytes": 2380
+    },
+    {
+      "path": "public/media/collection-2026/motifs/graphite-volt.svg",
+      "sourceType": "Original editable vector motif authored for Insafi Sports",
+      "sha256": "d6414794796734bda8ba75d587932d24e59f65f1f901a0d138bffc5086106d22",
+      "bytes": 346
+    },
+    {
+      "path": "public/media/collection-2026/motifs/teal-current.svg",
+      "sourceType": "Original editable vector motif authored for Insafi Sports",
+      "sha256": "89f64d6063e01e090103f2422946855c3dedb314e4b99c1be12c8d0aec040a88",
+      "bytes": 923
+    },
+    {
+      "path": "public/media/collection-2026/motifs/sand-grid.svg",
+      "sourceType": "Original editable vector motif authored for Insafi Sports",
+      "sha256": "9210b38908778fea2e341ec079a9af1dcef2e3df2a08294b0b11ba176872803e",
+      "bytes": 454
+    },
+    {
+      "path": "public/media/collection-2026/motifs/scarlet-chevron.svg",
+      "sourceType": "Original editable vector motif authored for Insafi Sports",
+      "sha256": "c706ccd62bb15c60c5309fa51216acf571090ef52709577e8a2e5a79de677cbd",
+      "bytes": 362
+    },
+    {
+      "path": "public/media/collection-2026/motifs/indigo-pixel.svg",
+      "sourceType": "Original editable vector motif authored for Insafi Sports",
+      "sha256": "a8e3edd708a940c0c7ffb8d6910a68b7348ec86fd703ce8c2e4a26c2c908227e",
+      "bytes": 6397
+    },
+    {
+      "path": "public/media/collection-2026/motifs/forest-pinstripe.svg",
+      "sourceType": "Original editable vector motif authored for Insafi Sports",
+      "sha256": "c8f7d2a0fac8b3d441bbb36f378467909b31836c89e24932f863919e8add2659",
+      "bytes": 565
+    },
+    {
+      "path": "public/media/collection-2026/motifs/sky-halftone.svg",
+      "sourceType": "Original editable vector motif authored for Insafi Sports",
+      "sha256": "cc8f616d9168f2063e238af9c7dd2c7959bd8e65a835aac223559021679ccd28",
+      "bytes": 35264
+    },
+    {
+      "path": "public/media/collection-2026/motifs/plum-geo.svg",
+      "sourceType": "Original editable vector motif authored for Insafi Sports",
+      "sha256": "37cdb6b6a2f7307deec08b867593b96dc04410a4dd34cf1e0afe579a6a4e5e6e",
+      "bytes": 411
+    },
+    {
+      "path": "public/media/collection-2026/motifs/copper-sash.svg",
+      "sourceType": "Original editable vector motif authored for Insafi Sports",
+      "sha256": "1df9429f1842141470c5b0a406d0bcfdb44cc106d8706ea66a7ded31a326adeb",
+      "bytes": 350
+    }
+  ]
+}
