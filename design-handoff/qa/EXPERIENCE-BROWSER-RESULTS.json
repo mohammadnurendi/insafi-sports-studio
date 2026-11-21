@@ -1,0 +1,363 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "status": 200
+    },
+    {
+      "route": "/katalog",
+      "status": 200
+    },
+    {
+      "route": "/material",
+      "status": 200
+    },
+    {
+      "route": "/size-chart",
+      "status": 200
+    },
+    {
+      "route": "/how-to-order",
+      "status": 200
+    },
+    {
+      "route": "/portofolio",
+      "status": 200
+    },
+    {
+      "route": "/about-us",
+      "status": 200
+    },
+    {
+      "route": "/contact",
+      "status": 200
+    },
+    {
+      "route": "/harga",
+      "status": 200
+    }
+  ],
+  "responsive": [
+    {
+      "route": "/",
+      "width": 320,
+      "content": 320
+    },
+    {
+      "route": "/katalog",
+      "width": 320,
+      "content": 320
+    },
+    {
+      "route": "/material",
+      "width": 320,
+      "content": 320
+    },
+    {
+      "route": "/size-chart",
+      "width": 320,
+      "content": 320
+    },
+    {
+      "route": "/how-to-order",
+      "width": 320,
+      "content": 320
+    },
+    {
+      "route": "/portofolio",
+      "width": 320,
+      "content": 320
+    },
+    {
+      "route": "/about-us",
+      "width": 320,
+      "content": 320
+    },
+    {
+      "route": "/contact",
+      "width": 320,
+      "content": 320
+    },
+    {
+      "route": "/harga",
+      "width": 320,
+      "content": 320
+    },
+    {
+      "route": "/",
+      "width": 360,
+      "content": 360
+    },
+    {
+      "route": "/katalog",
+      "width": 360,
+      "content": 360
+    },
+    {
+      "route": "/material",
+      "width": 360,
+      "content": 360
+    },
+    {
+      "route": "/size-chart",
+      "width": 360,
+      "content": 360
+    },
+    {
+      "route": "/how-to-order",
+      "width": 360,
+      "content": 360
+    },
+    {
+      "route": "/portofolio",
+      "width": 360,
+      "content": 360
+    },
+    {
+      "route": "/about-us",
+      "width": 360,
+      "content": 360
+    },
+    {
+      "route": "/contact",
+      "width": 360,
+      "content": 360
+    },
+    {
+      "route": "/harga",
+      "width": 360,
+      "content": 360
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "content": 390
+    },
+    {
+      "route": "/katalog",
+      "width": 390,
+      "content": 390
+    },
+    {
+      "route": "/material",
+      "width": 390,
+      "content": 390
+    },
+    {
+      "route": "/size-chart",
+      "width": 390,
+      "content": 390
+    },
+    {
+      "route": "/how-to-order",
+      "width": 390,
+      "content": 390
+    },
+    {
+      "route": "/portofolio",
+      "width": 390,
+      "content": 390
+    },
+    {
+      "route": "/about-us",
+      "width": 390,
+      "content": 390
+    },
+    {
+      "route": "/contact",
+      "width": 390,
+      "content": 390
+    },
+    {
+      "route": "/harga",
+      "width": 390,
+      "content": 390
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "content": 768
+    },
+    {
+      "route": "/katalog",
+      "width": 768,
+      "content": 768
+    },
+    {
+      "route": "/material",
+      "width": 768,
+      "content": 768
+    },
+    {
+      "route": "/size-chart",
+      "width": 768,
+      "content": 768
+    },
+    {
+      "route": "/how-to-order",
+      "width": 768,
+      "content": 768
+    },
+    {
+      "route": "/portofolio",
+      "width": 768,
+      "content": 768
+    },
+    {
+      "route": "/about-us",
+      "width": 768,
+      "content": 768
+    },
+    {
+      "route": "/contact",
+      "width": 768,
+      "content": 768
+    },
+    {
+      "route": "/harga",
+      "width": 768,
+      "content": 768
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "route": "/katalog",
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "route": "/material",
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "route": "/size-chart",
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "route": "/how-to-order",
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "route": "/portofolio",
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "route": "/about-us",
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "route": "/contact",
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "route": "/harga",
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "route": "/katalog",
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "route": "/material",
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "route": "/size-chart",
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "route": "/how-to-order",
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "route": "/portofolio",
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "route": "/about-us",
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "route": "/contact",
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "route": "/harga",
+      "width": 1440,
+      "content": 1440
+    }
+  ],
+  "tests": [
+    {
+      "name": "SPA navigation retains document, preloads hero, supports history and query lightboxes",
+      "pass": true
+    },
+    {
+      "name": "Material photo/name form one selection and named fabrics never retain an unrelated photo",
+      "pass": true
+    },
+    {
+      "name": "Gallery retains ten originals and adds four person-free details; Home mixes both",
+      "pass": true
+    },
+    {
+      "name": "Mobile and landscape menu remain reachable, dismiss with Escape and outside tap",
+      "pass": true
+    },
+    {
+      "name": "Reduced motion has visible content and no route animation",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "noJavaScriptContentVisible": true,
+  "finalCollarReference": {
+    "viewports": [
+      {
+        "width": 320,
+        "pass": true
+      },
+      {
+        "width": 390,
+        "pass": true
+      },
+      {
+        "width": 768,
+        "pass": true
+      },
+      {
+        "width": 1024,
+        "pass": true
+      },
+      {
+        "width": 1440,
+        "pass": true
+      }
+    ],
+    "classicCount": 9,
+    "normalCount": 16,
+    "selectionZoomAndMessage": true
+  }
+}

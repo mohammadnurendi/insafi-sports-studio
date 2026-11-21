@@ -1,5 +1,16 @@
 # Progress implementasi
 
+## Transisi, mobile, mockup kerah, dan detail baru
+
+21 November 2026 — branch `feat/smooth-responsive-jersey-guide`.
+
+- Navigasi internal kini berjalan tanpa reload dokumen, dengan persiapan gambar hero, transisi singkat, reveal section, serta dukungan reduced motion dan konten tanpa JavaScript.
+- Layout layar 320 px dan menu landscape diperbaiki; ukuran tap/input mobile disesuaikan.
+- 25 mockup vektor kerah memiliki nama, filter bentuk, preview besar, zoom, dan pesan WhatsApp yang mengikuti pilihan.
+- Empat konsep foto detail tanpa orang ditambahkan. Galeri mempertahankan sepuluh foto existing; Home memakai dua detail baru dan satu existing.
+- Material menggunakan satu selection sehingga foto dan judul tidak berbeda. Audit nama file tidak menemukan pasangan nama dagang Milano/Brazil pada lima foto; bahan tanpa pasangan meminta sampel, bukan memakai foto acak. Field pemetaan disiapkan untuk pasangan yang terkonfirmasi.
+- Sumber dan batasan data dijelaskan di `docs/13-EXPERIENCE-COLLAR-DETAIL-UPDATE.md`.
+
 ## Hero berbeda untuk setiap halaman
 
 21 November 2026 — branch `feat/distinct-page-heroes`.
