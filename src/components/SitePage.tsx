@@ -9,7 +9,11 @@ import {
 import { MaterialGuide } from "./MaterialGuide";
 import { SizeGuide } from "./SizeGuide";
 import { FeaturedCarousel } from "./FeaturedCarousel";
-import { OrderCardStack } from "./OrderCardStack";
+import { HomeOverview } from "./HomeOverview";
+import { PriceGuide } from "./PriceGuide";
+import { LogoGuide } from "./LogoGuide";
+import { productPhotos, productGallery, realFeaturedProducts } from "@/lib/product-photos";
+import { startingJerseyPriceLabel } from "@/lib/quotation";
 import { Marquee } from "./Marquee";
 import {
   MessageCircle,
@@ -23,21 +27,29 @@ import {
 } from "lucide-react";
 import logo from "@/assets/logo.png";
 import logoWhite from "@/assets/logo-white.png";
-import vintageCollar from "@/assets/instagram/basket-vintage-cream-2.jpg";
-import printedDetail from "@/assets/instagram/football-instagram-slide-1.jpg";
 
 const phone = "6289654269940";
 const instagram = "https://www.instagram.com/insafisports/";
 const wa = (message: string) => `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
 const consult = wa("Halo Insafi Sports, saya ingin konsultasi jersey custom.");
-type Page = "home" | "katalog" | "material" | "size" | "order" | "portfolio" | "about" | "contact";
+type Page =
+  | "home"
+  | "katalog"
+  | "material"
+  | "size"
+  | "order"
+  | "portfolio"
+  | "about"
+  | "contact"
+  | "pricing";
 const nav: { page: Page; href: string; label: string }[] = [
   { page: "home", href: "/", label: "Home" },
   { page: "katalog", href: "/katalog", label: "Katalog" },
+  { page: "pricing", href: "/harga", label: "Harga" },
   { page: "material", href: "/material", label: "Material" },
   { page: "size", href: "/size-chart", label: "Size Chart" },
   { page: "order", href: "/how-to-order", label: "How to Order" },
-  { page: "portfolio", href: "/portofolio", label: "Portofolio" },
+  { page: "portfolio", href: "/portofolio", label: "Detail Jersey" },
   { page: "about", href: "/about-us", label: "About Us" },
   { page: "contact", href: "/contact", label: "Contact" },
 ];
@@ -270,14 +282,6 @@ function SectionHeader({
   );
 }
 function Home() {
-  const categories = [
-    ["SPORT", "/media/remake/details/jersey-hanging.webp", "/katalog"],
-    ["APPAREL", "/media/remake/details/polo-black.webp", "/katalog"],
-    ["CUSTOM", "/media/remake/custom-hanging.webp", "/katalog"],
-    ["DAILY", "/media/remake/details/polo-blue.webp", "/katalog"],
-    ["TIMELESS", "/media/remake/timeless.webp", "/katalog"],
-    ["STYLISH", "/media/remake/stylish.webp", "/katalog"],
-  ];
   return (
     <>
       <section className="home-hero">
@@ -296,6 +300,10 @@ function Home() {
                 Lihat Katalog
               </ButtonLink>
             </div>
+            <a className="hero-price-note" href="#harga">
+              Jersey custom mulai <b>{startingJerseyPriceLabel}/pcs</b>{" "}
+              <span aria-hidden="true">↘</span>
+            </a>
           </div>
           <img
             className="hero-model"
@@ -308,128 +316,12 @@ function Home() {
         </div>
       </section>
       <Marquee words={["FUTSAL", "FOOTBALL", "BASKET", "E-SPORT"]} />
-      <section className="light-section">
-        <div className="container">
-          <SectionHeader
-            eyebrow="OUR COLLECTION"
-            title={"PILIH\nGAYANYA,\nKAMI YANG\nJAHIT."}
-            note="Berbagai pilihan jersey dan apparel custom yang bisa disesuaikan dengan kebutuhan tim kamu."
-          />
-          <div className="category-grid">
-            {categories.map(([name, image, href], i) => (
-              <a
-                className={`category-tile tile-${i}`}
-                key={name}
-                href={href}
-                style={{
-                  backgroundImage: `linear-gradient(0deg, rgba(0,0,0,.55), transparent 55%), url('${image}')`,
-                }}
-              >
-                <strong>{name}</strong>
-              </a>
-            ))}
-          </div>
-        </div>
-      </section>
-      <section className="light-section featured">
-        <div className="container">
-          <SectionHeader
-            eyebrow="PRODUK UNGGULAN"
-            title={"JERSEY CUSTOM,\nUNTUK SATU TIM.\nMULAI 12 PCS."}
-            note="Pilih desain, tentukan bahan, dan wujudkan jersey tim kamu bersama Insafi Sports."
-          />
-          <FeaturedCarousel />
-          <h3 className="details-tag">
-            CLEAR DETAILS.
-            <br />
-            FROM THE FIRST CHAT.
-          </h3>
-          <div className="facts">
-            {facts.map(([n, l]) => (
-              <div key={n}>
-                <strong>{n}</strong>
-                <span>{l}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-      <section className="why">
-        <div className="container">
-          <SectionHeader
-            eyebrow="WHY INSAFI"
-            title="Why Insafi?"
-            note="Alasan kenapa banyak tim dan komunitas mempercayakan jersey custom-nya ke Insafi Sports."
-          />
-          <div className="why-grid">
-            <img
-              src="/media/remake/why-detail.webp"
-              alt="Detail tekstur jersey bermotif kontur"
-              width="1122"
-              height="1402"
-              loading="lazy"
-            />
-            <div>
-              {[
-                "Desain sesuai identitas tim",
-                "Pilihan bahan sesuai kebutuhan",
-                "Pilihan bahan beragam",
-                "Jahitan rapi, lolos QC",
-                "Detail sesuai kebutuhan",
-                "Konsultasi sampai siap produksi",
-              ].map((x, i) => (
-                <details key={x} open={i === 0}>
-                  <summary>
-                    <span>0{i + 1}</span>
-                    {x}
-                  </summary>
-                  <p>
-                    Konsultasikan detail {x.toLowerCase()} bersama admin untuk menyesuaikan
-                    kebutuhan tim.
-                  </p>
-                </details>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-      <section className="light-section home-order">
-        <div className="container home-order-grid">
-          <div>
-            <h2>
-              HOW TO
-              <br />
-              ORDER
-            </h2>
-            <p>Ikuti panduan pemesanan jersey custom di Insafi Sports dengan mudah.</p>
-            <ButtonLink href="/how-to-order">Lihat panduan lengkap</ButtonLink>
-          </div>
-          <OrderCardStack steps={orderSteps} />
-        </div>
-      </section>
-      <section className="home-banner">
-        <div className="container">
-          <h2>
-            SIAP BIKIN JERSEY
-            <br />
-            TIM KAMU?
-          </h2>
-          <p>
-            Wujudkan jersey custom untuk tim, komunitas, atau organisasi kamu bersama Insafi Sports.
-          </p>
-          <div className="actions">
-            <ButtonLink href={consult}>Konsultasi sekarang</ButtonLink>
-            <ButtonLink href="/katalog" outline>
-              Lihat katalog
-            </ButtonLink>
-          </div>
-        </div>
-      </section>
+      <HomeOverview steps={orderSteps} />
     </>
   );
 }
 function Katalog() {
-  const [tab, setTab] = useState("Pilihan Desain");
+  const [tab, setTab] = useState("Produk Jadi");
   const [limit, setLimit] = useState(16);
   const [favorites, setFavorites] = useState<string[]>([]);
   const [detail, setDetail] = useState<string | null>(null);
@@ -478,7 +370,7 @@ function Katalog() {
         eyebrow="OUR CATALOGUE"
         title="KATALOG JERSEY"
         note="Desain jersey sepak bola, futsal, basket, dan e-sport untuk jadi titik awal jersey tim kamu."
-        image="/media/remake/team-hero.webp"
+        image={productPhotos.blackFront}
       />
       <section className="light-section">
         <div className="container">
@@ -487,7 +379,7 @@ function Katalog() {
             title={"PILIH DESAINNYA.\nBUAT JADI\nMILIK TIMMU."}
             note="Pilih referensi, sesuaikan warna, nama, nomor, dan logo tim. Konsultasikan detailnya bersama admin."
           />
-          <FeaturedCarousel variant="catalogue" />
+          <FeaturedCarousel variant="catalogue" products={realFeaturedProducts} />
         </div>
       </section>
       <section className="light-section library">
@@ -498,7 +390,7 @@ function Katalog() {
             note="Tekan ikon hati untuk menyimpan pilihan. Kirim semua desain favoritmu ke admin dalam satu pesan WhatsApp."
           />
           <div className="tabs" role="group" aria-label="Jenis katalog">
-            {["Pilihan Desain", "Pilihan Motif", "Set Lengkap"].map((t) => (
+            {["Pilihan Desain", "Pilihan Motif", "Produk Jadi"].map((t) => (
               <button
                 key={t}
                 className={tab === t ? "active" : ""}
@@ -671,7 +563,7 @@ function Order() {
         eyebrow="CARA PESAN"
         title="HOW TO ORDER"
         note="Dari chat pertama sampai jersey tiba di tangan kamu. Begini alur pemesanan di Insafi Sports."
-        image="/media/remake/order-hero.webp"
+        image={productPhotos.maroonFront}
       />
       <Marquee words={["KONSULTASI", "DESAIN", "DEAL", "PRODUKSI", "KIRIM"]} />
       <section className="light-section">
@@ -757,33 +649,17 @@ function Portfolio() {
   const [filter, setFilter] = useState("Semua");
   const [limit, setLimit] = useState(18);
   const [active, setActive] = useState<number | null>(null);
-  const items = [
-    ["details/embroidery-cream", "Bordir benang ivory", "Detail Jersey", 209 / 276],
-    ["details/hem-stitch", "Jahitan tepi jersey", "Detail Jersey", 209 / 134],
-    ["detail-embroidery", "Bordir Insafi pada jersey navy", "Detail Jersey", 209 / 222],
-    [vintageCollar, "Detail kerah dan printing jersey cream", "Detail Jersey", 209 / 129],
-    ["details/cuff-black", "Finishing rib pada lengan", "Detail Jersey", 209 / 204],
-    ["custom-hanging", "Pilihan jersey custom", "Jersey", 209 / 120],
-    ["details/collar-burgundy", "Kerah dan label jersey burgundy", "Detail Jersey", 198 / 242],
-    ["details/folded-kits", "Set jersey navy, burgundy dan cream", "Jersey", 198 / 126],
-    ["timeless", "Detail kerah klasik", "Detail Jersey", 198 / 264],
-    ["details/sublimation-blue", "Detail sublimasi biru", "Detail Jersey", 198 / 120],
-    ["detail-collar", "Detail kerah dan label", "Detail Jersey", 198 / 215],
-    [printedDetail, "Detail printing jersey motif gelap", "Detail Jersey", 198 / 118],
-    ["why-detail", "Motif kontur dan jahitan", "Detail Jersey", 206 / 260],
-    ["details/jersey-hanging", "Jersey burgundy dan navy", "Jersey", 206 / 134],
-    ["stylish", "Tekstur dan finishing", "Detail Jersey", 206 / 240],
-    ["details/jersey-flatlay", "Set jersey hijau dan cream", "Jersey", 206 / 132],
-    ["fabric-hero", "Tekstur rajut dan bordir", "Detail Jersey", 206 / 177],
-    ["size-hero", "Potongan jersey hitam", "Jersey", 206 / 142],
-  ].map(([asset, name, tag, ratio], i) => ({
-    id: `concept-${i + 1}`,
-    image: String(asset).startsWith("/") ? String(asset) : `/media/remake/${asset}.webp`,
-    name: String(name),
-    tag: String(tag),
-    ratio: Number(ratio),
-    addedAt: "2026-11-21",
-  }));
+  const items = productGallery;
+  useEffect(() => {
+    const photoId = new URLSearchParams(window.location.search).get("foto");
+    const index = productGallery.findIndex((photo) => photo.id === photoId);
+    if (index >= 0) {
+      document
+        .querySelector<HTMLButtonElement>(`[data-photo-id="${productGallery[index].id}"]`)
+        ?.focus();
+      setActive(index);
+    }
+  }, []);
   const filtered =
     filter === "Detail Jersey"
       ? items.filter((x) => x.tag === "Detail Jersey")
@@ -793,22 +669,22 @@ function Portfolio() {
           ? [...items].sort((a, b) => b.addedAt.localeCompare(a.addedAt))
           : items;
   const visible = filtered.slice(0, limit);
-  const columnSize = Math.ceil(visible.length / 3);
+
   return (
     <>
       <Hero
-        eyebrow="OUR PORTFOLIO"
-        title={"DIPAKAI DI\nLAPANGAN"}
-        note="Pilihan jersey, bordir, dan finishing untuk identitas tim kamu."
-        image="/media/remake/fabric-hero.webp"
+        eyebrow="FOTO PRODUK & DETAIL"
+        title={"DETAIL\nJERSEY"}
+        note="Lihat foto produk Insafi, dari logo dan kerah sampai tekstur dan finishing."
+        image={productPhotos.blackDetail}
       />
-      <Marquee words={["FOOTBALL", "FUTSAL", "BASKET", "COMMUNITY"]} />
+      <Marquee words={["BORDIR", "DTF", "SUBLIM", "PATCH", "LOGO 3D"]} />
       <section className="light-section">
         <div className="container">
           <SectionHeader
             eyebrow="JERSEY & DETAILS"
-            title={"INSPIRASI\nUNTUK\nIDENTITAS\nTIMMU."}
-            note="Jelajahi pilihan desain dan detail bahan sebagai inspirasi untuk jersey tim kamu."
+            title={"LIHAT SAMPAI\nDETAILNYA."}
+            note="Klik foto untuk memperbesar. Jelajahi produk dan detail yang ingin kamu lihat lebih dekat."
           />
           <div className="tabs portfolio-tabs">
             {["Semua", "Terbaru", "Jersey", "Detail Jersey"].map((x) => (
@@ -827,17 +703,21 @@ function Portfolio() {
           <div className="portfolio-grid">
             {Array.from({ length: 3 }, (_, column) => (
               <div className="portfolio-column" key={column}>
-                {visible.slice(column * columnSize, (column + 1) * columnSize).map((item, i) => (
-                  <button
-                    className="portfolio-item"
-                    style={{ aspectRatio: item.ratio }}
-                    key={item.id}
-                    aria-label={`Lihat ${item.name}`}
-                    onClick={() => setActive(column * columnSize + i)}
-                  >
-                    <img src={item.image} alt={`Referensi ${item.name}`} loading="eager" />
-                  </button>
-                ))}
+                {visible
+                  .map((item, index) => ({ item, index }))
+                  .filter(({ index }) => index % 3 === column)
+                  .map(({ item, index }) => (
+                    <button
+                      className="portfolio-item"
+                      style={{ aspectRatio: item.ratio }}
+                      key={item.id}
+                      data-photo-id={item.id}
+                      aria-label={`Lihat ${item.name}`}
+                      onClick={() => setActive(index)}
+                    >
+                      <img src={item.image} alt={`Referensi ${item.name}`} loading="eager" />
+                    </button>
+                  ))}
               </div>
             ))}
           </div>
@@ -847,8 +727,8 @@ function Portfolio() {
             </button>
           )}
           <p className="portfolio-note">
-            Pilihan foto produk dan konsep detail jersey untuk referensi desain. Tanyakan
-            dokumentasi pesanan lainnya kepada admin.
+            Foto produk dari koleksi Insafi Sports. Konsultasikan desain dan spesifikasi pilihanmu
+            dengan admin.
           </p>
           <a className="instagram-link" href={instagram} target="_blank" rel="noopener noreferrer">
             Lihat karya terbaru di Instagram →<br />
@@ -856,6 +736,7 @@ function Portfolio() {
           </a>
         </div>
       </section>
+      <LogoGuide />
       <Cta
         title="TIM KAMU BERIKUTNYA?"
         note="Kirim referensi desain atau ide tim kamu. Kami bantu wujudkan."
@@ -872,7 +753,7 @@ function Portfolio() {
             >
               ←
             </button>
-            <img src={filtered[active].image} alt={filtered[active].name} />
+            <img src={filtered[active].fullImage} alt={filtered[active].name} />
             <button
               aria-label="Foto berikutnya"
               onClick={() => setActive((active + 1) % filtered.length)}
@@ -893,7 +774,7 @@ function About() {
         eyebrow="ABOUT INSAFI"
         title="TENTANG INSAFI"
         note="Custom jersey dari Bandung untuk tim, komunitas, sekolah, dan setiap cerita di lapangan."
-        image="/media/remake/about-hands.webp"
+        image={productPhotos.creamFront}
       />
       <section className="about-dark">
         <div className="container">
@@ -922,16 +803,16 @@ function About() {
             <div className="story-photos">
               <img
                 className="story-primary"
-                src="/media/remake/detail-embroidery.webp"
-                alt="Detail bordir pada bahan jersey navy"
+                src={productPhotos.scarletLabel}
+                alt="Detail label dan identitas pada jersey Insafi"
                 width="1086"
                 height="1448"
                 loading="lazy"
               />
               <img
                 className="story-secondary"
-                src="/media/remake/detail-collar.webp"
-                alt="Detail kerah jersey burgundy"
+                src={productPhotos.creamDetail}
+                alt="Detail kerah jersey cream"
                 width="1086"
                 height="1448"
                 loading="lazy"
@@ -1005,8 +886,8 @@ function About() {
               </h2>
             </div>
             <img
-              src="/media/remake/details/folded-kits.webp"
-              alt="Detail set jersey navy, burgundy dan cream"
+              src={productPhotos.blackFront}
+              alt="Jersey Arcade Raisey dari koleksi produk Insafi"
             />
           </div>
           <span className="eyebrow">OUR VALUES</span>
@@ -1041,7 +922,7 @@ function Contact() {
         eyebrow="HUBUNGI KAMI"
         title="CONTACT US"
         note="Tanya harga, pilih bahan, atau diskusikan desain. Admin Insafi siap bantu."
-        image="/media/remake/fabric-hero.webp"
+        image={productPhotos.creamDetail}
       />
       <section className="light-section">
         <div className="container contact-grid">
@@ -1173,6 +1054,8 @@ export function SitePage({ page }: { page: Page }) {
           <Home />
         ) : page === "katalog" ? (
           <Katalog />
+        ) : page === "pricing" ? (
+          <PriceGuide />
         ) : page === "material" ? (
           <MaterialGuide />
         ) : page === "size" ? (

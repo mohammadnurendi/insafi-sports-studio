@@ -1,13 +1,16 @@
-import basketVintageCream1 from "@/assets/instagram/basket-vintage-cream-1.jpg";
-import basketVintageCream2 from "@/assets/instagram/basket-vintage-cream-2.jpg";
-import footballBlueProspect1 from "@/assets/instagram/football-blue-prospect-1.jpg";
-import footballBlueProspect2 from "@/assets/instagram/football-blue-prospect-2.jpg";
-import footballInstagramSlide1 from "@/assets/instagram/football-instagram-slide-1.jpg";
-import footballInstagramSlide2 from "@/assets/instagram/football-instagram-slide-2.jpg";
-import futsalMaroonMotion1 from "@/assets/instagram/futsal-maroon-motion-1.jpg";
-import futsalMaroonMotion2 from "@/assets/instagram/futsal-maroon-motion-2.jpg";
-import futsalScarletDetail1 from "@/assets/instagram/futsal-scarlet-detail-1.jpg";
-import futsalScarletDetail2 from "@/assets/instagram/futsal-scarlet-detail-2.jpg";
+import { productPhotos } from "./product-photos";
+const {
+  creamFront: basketVintageCream1,
+  creamDetail: basketVintageCream2,
+  blueFront: footballBlueProspect1,
+  blueDetail: footballBlueProspect2,
+  blackDetail: footballInstagramSlide1,
+  blackFront: footballInstagramSlide2,
+  maroonFront: futsalMaroonMotion1,
+  maroonDetail: futsalMaroonMotion2,
+  scarletLabel: futsalScarletDetail1,
+  scarletFront: futsalScarletDetail2,
+} = productPhotos;
 
 export type Product = {
   id: string;

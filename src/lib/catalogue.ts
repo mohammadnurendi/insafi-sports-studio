@@ -1,6 +1,6 @@
 import { products as existingProducts } from "./insafi-data";
 
-export type CatalogueKind = "Pilihan Desain" | "Pilihan Motif" | "Set Lengkap";
+export type CatalogueKind = "Pilihan Desain" | "Pilihan Motif" | "Produk Jadi";
 
 export type CatalogueProduct = {
   id: string;
@@ -84,14 +84,14 @@ export const catalogue: CatalogueProduct[] = [
     kind: "Pilihan Motif",
     image: `/media/remake/motifs/motif-${String(index + 1).padStart(2, "0")}.webp`,
   })),
-  ...featuredProducts.map((product): CatalogueProduct => ({ ...product, kind: "Set Lengkap" })),
+  ...featuredProducts.map((product): CatalogueProduct => ({ ...product, kind: "Pilihan Desain" })),
   ...existingProducts
     .filter((product) => product.gallery?.length)
     .map((product, index): CatalogueProduct => ({
       id: product.id,
       code: `REF-${String(index + 1).padStart(2, "0")}`,
       name: product.name,
-      kind: "Set Lengkap",
+      kind: "Produk Jadi",
       image: product.image,
     })),
 ];

@@ -1,0 +1,294 @@
+{
+  "photos": [
+    {
+      "route": "/",
+      "viewport": 1440,
+      "generatedPhotos": [],
+      "generatedBackgrounds": [],
+      "height": 3591,
+      "width": 1440
+    },
+    {
+      "route": "/",
+      "viewport": 390,
+      "generatedPhotos": [],
+      "generatedBackgrounds": [],
+      "height": 4563,
+      "width": 390
+    },
+    {
+      "route": "/katalog",
+      "viewport": 1440,
+      "generatedPhotos": [],
+      "generatedBackgrounds": [],
+      "height": 3109,
+      "width": 1440
+    },
+    {
+      "route": "/katalog",
+      "viewport": 390,
+      "generatedPhotos": [],
+      "generatedBackgrounds": [],
+      "height": 2976,
+      "width": 390
+    },
+    {
+      "route": "/material",
+      "viewport": 1440,
+      "generatedPhotos": [],
+      "generatedBackgrounds": [],
+      "height": 2344,
+      "width": 1440
+    },
+    {
+      "route": "/material",
+      "viewport": 390,
+      "generatedPhotos": [],
+      "generatedBackgrounds": [],
+      "height": 2642,
+      "width": 390
+    },
+    {
+      "route": "/size-chart",
+      "viewport": 1440,
+      "generatedPhotos": [],
+      "generatedBackgrounds": [],
+      "height": 2962,
+      "width": 1440
+    },
+    {
+      "route": "/size-chart",
+      "viewport": 390,
+      "generatedPhotos": [],
+      "generatedBackgrounds": [],
+      "height": 3915,
+      "width": 390
+    },
+    {
+      "route": "/how-to-order",
+      "viewport": 1440,
+      "generatedPhotos": [],
+      "generatedBackgrounds": [],
+      "height": 3192,
+      "width": 1440
+    },
+    {
+      "route": "/how-to-order",
+      "viewport": 390,
+      "generatedPhotos": [],
+      "generatedBackgrounds": [],
+      "height": 3423,
+      "width": 390
+    },
+    {
+      "route": "/portofolio",
+      "viewport": 1440,
+      "generatedPhotos": [],
+      "generatedBackgrounds": [],
+      "height": 4598,
+      "width": 1440
+    },
+    {
+      "route": "/portofolio",
+      "viewport": 390,
+      "generatedPhotos": [],
+      "generatedBackgrounds": [],
+      "height": 7488,
+      "width": 390
+    },
+    {
+      "route": "/about-us",
+      "viewport": 1440,
+      "generatedPhotos": [],
+      "generatedBackgrounds": [],
+      "height": 3733,
+      "width": 1440
+    },
+    {
+      "route": "/about-us",
+      "viewport": 390,
+      "generatedPhotos": [],
+      "generatedBackgrounds": [],
+      "height": 4529,
+      "width": 390
+    },
+    {
+      "route": "/contact",
+      "viewport": 1440,
+      "generatedPhotos": [],
+      "generatedBackgrounds": [],
+      "height": 2162,
+      "width": 1440
+    },
+    {
+      "route": "/contact",
+      "viewport": 390,
+      "generatedPhotos": [],
+      "generatedBackgrounds": [],
+      "height": 2882,
+      "width": 390
+    },
+    {
+      "route": "/harga",
+      "viewport": 1440,
+      "generatedPhotos": [],
+      "generatedBackgrounds": [],
+      "height": 1848,
+      "width": 1440
+    },
+    {
+      "route": "/harga",
+      "viewport": 390,
+      "generatedPhotos": [],
+      "generatedBackgrounds": [],
+      "height": 2413,
+      "width": 390
+    }
+  ],
+  "links": [],
+  "tests": [
+    {
+      "name": "Home overview links, original photos and starting price CTA",
+      "pass": true
+    },
+    {
+      "name": "Home preview opens matching original photo at full resolution and restores focus",
+      "pass": true
+    },
+    {
+      "name": "Default catalogue uses original product photos and real product links retain IDs",
+      "pass": true
+    },
+    {
+      "name": "Quote validates quantity and exactly matches WhatsApp payload without sending",
+      "pass": true
+    },
+    {
+      "name": "All original gallery photos are unique, badges absent, techniques listed",
+      "pass": true
+    }
+  ],
+  "marquees": [
+    {
+      "route": "/",
+      "width": 360,
+      "centerOffset": -0.0078125,
+      "clipped": false
+    },
+    {
+      "route": "/material",
+      "width": 360,
+      "centerOffset": 0,
+      "clipped": false
+    },
+    {
+      "route": "/how-to-order",
+      "width": 360,
+      "centerOffset": 0,
+      "clipped": false
+    },
+    {
+      "route": "/portofolio",
+      "width": 360,
+      "centerOffset": -0.015625,
+      "clipped": false
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "centerOffset": -0.0078125,
+      "clipped": false
+    },
+    {
+      "route": "/material",
+      "width": 390,
+      "centerOffset": 0,
+      "clipped": false
+    },
+    {
+      "route": "/how-to-order",
+      "width": 390,
+      "centerOffset": 0.0078125,
+      "clipped": false
+    },
+    {
+      "route": "/portofolio",
+      "width": 390,
+      "centerOffset": 0,
+      "clipped": false
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "centerOffset": 0,
+      "clipped": false
+    },
+    {
+      "route": "/material",
+      "width": 768,
+      "centerOffset": 0.0078125,
+      "clipped": false
+    },
+    {
+      "route": "/how-to-order",
+      "width": 768,
+      "centerOffset": 0,
+      "clipped": false
+    },
+    {
+      "route": "/portofolio",
+      "width": 768,
+      "centerOffset": 0,
+      "clipped": false
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "centerOffset": -0.0078125,
+      "clipped": false
+    },
+    {
+      "route": "/material",
+      "width": 1024,
+      "centerOffset": -0.0078125,
+      "clipped": false
+    },
+    {
+      "route": "/how-to-order",
+      "width": 1024,
+      "centerOffset": -0.015625,
+      "clipped": false
+    },
+    {
+      "route": "/portofolio",
+      "width": 1024,
+      "centerOffset": -0.0078125,
+      "clipped": false
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "centerOffset": -0.0078125,
+      "clipped": false
+    },
+    {
+      "route": "/material",
+      "width": 1440,
+      "centerOffset": 0.0078125,
+      "clipped": false
+    },
+    {
+      "route": "/how-to-order",
+      "width": 1440,
+      "centerOffset": 0,
+      "clipped": false
+    },
+    {
+      "route": "/portofolio",
+      "width": 1440,
+      "centerOffset": -0.0078125,
+      "clipped": false
+    }
+  ],
+  "errors": []
+}

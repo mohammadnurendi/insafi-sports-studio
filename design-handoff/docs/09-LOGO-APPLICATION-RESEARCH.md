@@ -1,0 +1,13 @@
+# Referensi aplikasi logo
+
+Diperiksa 21 November 2026. Sumber berikut menjelaskan proses teknis secara umum. Ketersediaan lima teknik di Insafi berasal dari konfirmasi user, bukan disimpulkan dari website pihak ketiga atau dari foto produk.
+
+| Teknik         | Penjelasan untuk pengunjung                                                                                       | Referensi                                                                                                                                             |
+| -------------- | ----------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Bordir         | Benang membentuk logo bertekstur. Kain olahraga memerlukan pemilihan benang dan stabilisasi yang sesuai.          | [Madeira, Sports and performance wear](https://www.madeira.com/en-in/applications/sports-and-performance-wear)                                        |
+| DTF            | Desain dicetak pada film, diberi perekat, lalu dipindahkan ke kain dengan panas dan tekanan.                      | [Epson, Guide to printing on garments](https://www.epson.co.uk/en_GB/buying-guides/guide-to-printing-on-garments)                                     |
+| Sublimasi      | Tinta mewarnai serat polyester. Berbeda dari lapisan logo yang ditempel di permukaan.                             | [Epson, Dye sublimation printers](https://www.epson.eu/en_EU/verticals/business-solutions-for-professional-graphics/textile/dye-sublimation-printers) |
+| Patch / emblem | Lencana dibuat terpisah. Penerapan bergantung pada jenis patch, misalnya dijahit atau diaplikasikan dengan panas. | [STAHLS, Embroidered Patches](https://www.stahls.com/embroidered-patches)                                                                             |
+| Logo 3D        | Efek timbul merupakan pilihan tampilan. Material dan cara aplikasi perlu disesuaikan dengan logo dan jersey.      | [STAHLS, 3D Embroidered Patches](https://www.stahls.com/3d-embroidered-patches), [Emblems & Patches](https://www.stahls.com/stahls-flexstyle-emblems) |
+
+Istilah tempel tidak otomatis berarti satu proses yang sama. DTF, transfer lain, dan patch dapat menghasilkan logo pada permukaan kain dengan bahan serta metode berbeda. Website menjelaskan bentuk hasil dan mekanisme umum, lalu mengarahkan pemilihan spesifik ke admin. Tidak ada klaim suhu press, ketahanan absolut, gramasi, biaya teknik, atau identifikasi teknik suatu foto yang belum diverifikasi.

@@ -8,7 +8,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Vendor custom jersey, celana, dan apparel. Desain, jahit, packaging rapi. Pricelist transparan, min. order 12 pcs.",
+          "Custom jersey mulai Rp70.000/pcs. Lihat foto produk, detail logo, bahan, ukuran, dan konsultasikan kebutuhan tim. Minimum order 12 pcs.",
       },
       { property: "og:title", content: "Insafi Sports — Custom Jersey & Apparel" },
       {
