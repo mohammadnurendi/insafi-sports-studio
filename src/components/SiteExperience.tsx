@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useRouter, useRouterState } from "@tanstack/react-router";
 import { pageHeroImages } from "@/lib/hero-images";
 
@@ -29,7 +29,26 @@ function prepareImage(path: string) {
 export function SiteExperience() {
   const router = useRouter();
   const href = useRouterState({ select: (state) => state.location.href });
+  const resolvedPath = useRouterState({
+    select: (state) => state.resolvedLocation?.pathname ?? state.location.pathname,
+  });
+  const previousPath = useRef(resolvedPath);
   const [pending, setPending] = useState(false);
+  useLayoutEffect(() => {
+    if (previousPath.current === resolvedPath) return;
+    previousPath.current = resolvedPath;
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const main = document.querySelector("main");
+    if (!main?.animate) return;
+    const animation = main.animate(
+      [
+        { opacity: 0.12, transform: "translateY(20px)" },
+        { opacity: 1, transform: "translateY(0)" },
+      ],
+      { duration: 420, easing: "cubic-bezier(.2,.75,.2,1)" },
+    );
+    return () => animation.cancel();
+  }, [resolvedPath]);
   useEffect(() => {
     let navigation = 0;
     const internalLink = (event: Event) => {
@@ -71,10 +90,25 @@ export function SiteExperience() {
         new Promise((resolve) => setTimeout(resolve, 800)),
       ]);
       if (ticket !== navigation) return;
+      let departure: Animation | undefined;
       try {
+        if (
+          url.pathname !== location.pathname &&
+          !matchMedia("(prefers-reduced-motion: reduce)").matches
+        ) {
+          departure = document.querySelector("main")?.animate?.(
+            [
+              { opacity: 1, transform: "translateY(0)" },
+              { opacity: 0.12, transform: "translateY(-8px)" },
+            ],
+            { duration: 120, easing: "ease-out", fill: "forwards" },
+          );
+          await departure?.finished.catch(() => undefined);
+        }
+        if (ticket !== navigation) return;
         await router.navigate({
           href: url.pathname + url.search + url.hash,
-          viewTransition: !matchMedia("(prefers-reduced-motion: reduce)").matches,
+          viewTransition: false,
         });
         requestAnimationFrame(() => {
           if (ticket !== navigation) return;
@@ -89,6 +123,7 @@ export function SiteExperience() {
       } catch {
         if (ticket === navigation) window.location.assign(url.href);
       } finally {
+        departure?.cancel();
         if (ticket === navigation) setPending(false);
       }
     };

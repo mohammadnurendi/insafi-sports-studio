@@ -1,5 +1,15 @@
 # Progress implementasi
 
+## Animasi halaman dan footer responsif
+
+21 November 2026 — branch `feat/animated-navigation-responsive-footer`.
+
+- Animasi keluar 120 ms dan masuk 420 ms berjalan melalui Web Animations API, termasuk history; reduced motion dan browser tanpa API tetap berfungsi.
+- Pemulihan scroll instan mencegah perpindahan dari footer bercampur dengan gulir panjang di halaman tujuan.
+- 47 aturan footer yang tumpang tindih disatukan; desktop empat kolom, tablet logo + tiga kolom, mobile dua kolom dan kontak terpisah.
+- 63 audit route/viewport serta enam kelompok interaksi lulus. Bukti di `qa/FOOTER-MOTION-REVIEW.md`, arahan di `docs/14-NAVIGATION-AND-FOOTER.md`.
+- Status kerah terbaru: user melarang remake; bagian kerah sudah dikembalikan ke versi sebelumnya pada PR12 sambil menunggu file asli PNG/JPG. Jangan aktifkan ulang vektor Classic/Normal dari pekerjaan yang dibatalkan.
+
 ## Transisi, mobile, mockup kerah, dan detail baru
 
 21 November 2026 — branch `feat/smooth-responsive-jersey-guide`.
