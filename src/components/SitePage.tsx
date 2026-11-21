@@ -12,7 +12,8 @@ import { FeaturedCarousel } from "./FeaturedCarousel";
 import { HomeOverview } from "./HomeOverview";
 import { PriceGuide } from "./PriceGuide";
 import { LogoGuide } from "./LogoGuide";
-import { productPhotos, productGallery, realFeaturedProducts } from "@/lib/product-photos";
+import { productPhotos, productGallery } from "@/lib/product-photos";
+import { mixedFeaturedProducts } from "@/lib/featured-selection";
 import { startingJerseyPriceLabel } from "@/lib/quotation";
 import { Marquee } from "./Marquee";
 import {
@@ -370,7 +371,7 @@ function Katalog() {
         eyebrow="OUR CATALOGUE"
         title="KATALOG JERSEY"
         note="Desain jersey sepak bola, futsal, basket, dan e-sport untuk jadi titik awal jersey tim kamu."
-        image={productPhotos.blackFront}
+        image="/media/remake/custom-hanging.webp"
       />
       <section className="light-section">
         <div className="container">
@@ -379,7 +380,7 @@ function Katalog() {
             title={"PILIH DESAINNYA.\nBUAT JADI\nMILIK TIMMU."}
             note="Pilih referensi, sesuaikan warna, nama, nomor, dan logo tim. Konsultasikan detailnya bersama admin."
           />
-          <FeaturedCarousel variant="catalogue" products={realFeaturedProducts} />
+          <FeaturedCarousel variant="catalogue" products={mixedFeaturedProducts} />
         </div>
       </section>
       <section className="light-section library">
@@ -563,7 +564,7 @@ function Order() {
         eyebrow="CARA PESAN"
         title="HOW TO ORDER"
         note="Dari chat pertama sampai jersey tiba di tangan kamu. Begini alur pemesanan di Insafi Sports."
-        image={productPhotos.maroonFront}
+        image="/media/remake/details/folded-kits.webp"
       />
       <Marquee words={["KONSULTASI", "DESAIN", "DEAL", "PRODUKSI", "KIRIM"]} />
       <section className="light-section">
@@ -676,7 +677,7 @@ function Portfolio() {
         eyebrow="FOTO PRODUK & DETAIL"
         title={"DETAIL\nJERSEY"}
         note="Lihat foto produk Insafi, dari logo dan kerah sampai tekstur dan finishing."
-        image={productPhotos.blackDetail}
+        image="/media/remake/fabric-hero.webp"
       />
       <Marquee words={["BORDIR", "DTF", "SUBLIM", "PATCH", "LOGO 3D"]} />
       <section className="light-section">
@@ -774,7 +775,7 @@ function About() {
         eyebrow="ABOUT INSAFI"
         title="TENTANG INSAFI"
         note="Custom jersey dari Bandung untuk tim, komunitas, sekolah, dan setiap cerita di lapangan."
-        image={productPhotos.creamFront}
+        image="/media/remake/stylish.webp"
       />
       <section className="about-dark">
         <div className="container">
@@ -922,7 +923,7 @@ function Contact() {
         eyebrow="HUBUNGI KAMI"
         title="CONTACT US"
         note="Tanya harga, pilih bahan, atau diskusikan desain. Admin Insafi siap bantu."
-        image={productPhotos.creamDetail}
+        image="/media/remake/fabric-hero.webp"
       />
       <section className="light-section">
         <div className="container contact-grid">

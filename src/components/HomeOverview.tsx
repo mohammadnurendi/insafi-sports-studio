@@ -1,7 +1,9 @@
 import { FeaturedCarousel } from "./FeaturedCarousel";
 import { OrderCardStack } from "./OrderCardStack";
-import { productPhotos, realFeaturedProducts } from "@/lib/product-photos";
+import { productPhotos } from "@/lib/product-photos";
+import { mixedFeaturedProducts } from "@/lib/featured-selection";
 import { startingJerseyPriceLabel } from "@/lib/quotation";
+import { materialTextures } from "@/lib/material-textures";
 
 function MoreLink({ href, children }: { href: string; children: React.ReactNode }) {
   return (
@@ -82,7 +84,7 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
               </a>
             ))}
           </div>
-          <FeaturedCarousel products={realFeaturedProducts} />
+          <FeaturedCarousel products={mixedFeaturedProducts} />
           <div className="overview-section-end">
             <p>Sudah punya referensi sendiri? Bawa idemu saat konsultasi.</p>
             <MoreLink href="/katalog">Lihat semua desain</MoreLink>
@@ -140,15 +142,19 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
 
       <section className="overview-section overview-material" id="bahan">
         <div className="container overview-material-grid">
-          <div className="overview-material-photo">
+          <a
+            className="overview-material-photo"
+            href="/material?tekstur=texture-07"
+            aria-label="Lihat detail tekstur bahan"
+          >
             <img
-              src={productPhotos.maroonDetail}
-              alt="Tekstur kain dan finishing lengan pada produk Insafi"
-              width="1080"
-              height="1350"
+              src={materialTextures[2].image}
+              alt="Detail garis rajutan pada contoh tekstur bahan"
+              width="1750"
+              height="899"
               loading="lazy"
             />
-          </div>
+          </a>
           <div className="overview-material-copy">
             <span className="eyebrow">BAHAN & UKURAN</span>
             <h2>

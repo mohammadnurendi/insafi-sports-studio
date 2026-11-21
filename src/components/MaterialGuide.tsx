@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Search } from "lucide-react";
 import {
   Dialog,
@@ -9,7 +9,7 @@ import {
 } from "@/components/ui/dialog";
 import { materials } from "@/lib/insafi-data";
 import { Marquee } from "./Marquee";
-import { productPhotos } from "@/lib/product-photos";
+import { materialTextures } from "@/lib/material-textures";
 
 const materialSummaries = [
   "Pilihan ekonomis",
@@ -18,25 +18,20 @@ const materialSummaries = [
   "Microcool / Ultracool",
 ];
 
-function materialPhoto(tierIndex: number, fabricIndex: number) {
-  const photographs = [
-    productPhotos.maroonDetail,
-    productPhotos.blueDetail,
-    productPhotos.creamDetail,
-    productPhotos.scarletLabel,
-    productPhotos.blackDetail,
-    productPhotos.scarletFront,
-  ];
-  return photographs[(tierIndex * 2 + fabricIndex) % photographs.length];
-}
-
 export function MaterialGuide() {
   const [selection, setSelection] = useState({ tierIndex: 0, fabricIndex: 0 });
   const [zoomOpen, setZoomOpen] = useState(false);
+  const [textureIndex, setTextureIndex] = useState(0);
+  const selectedTexture = materialTextures[textureIndex];
+  useEffect(() => {
+    const id = new URLSearchParams(window.location.search).get("tekstur");
+    const index = materialTextures.findIndex((texture) => texture.id === id);
+    if (index >= 0) setTextureIndex(index);
+  }, []);
   const selectedTier = materials[selection.tierIndex];
   const selectedFabric = selectedTier.items[selection.fabricIndex];
-  const selectedPhoto = materialPhoto(selection.tierIndex, selection.fabricIndex);
-  const message = `Halo Insafi Sports, saya ingin tanya bahan ${selectedFabric} pada kelas ${selectedTier.name}. Bisa dibantu?`;
+  const selectedPhoto = selectedTexture.image;
+  const message = `Halo Insafi Sports, saya ingin konsultasi bahan ${selectedFabric} pada kelas ${selectedTier.name} dan foto referensi ${selectedTexture.name}. Mohon dibantu mencocokkan sampelnya.\n\nhttps://insafisports.vercel.app/material?tekstur=${selectedTexture.id}`;
   const whatsappUrl = `https://wa.me/6289654269940?text=${encodeURIComponent(message)}`;
 
   return (
@@ -44,7 +39,8 @@ export function MaterialGuide() {
       <section
         className="page-hero material-hero"
         style={{
-          backgroundImage: `linear-gradient(90deg, rgba(0,0,0,.48), rgba(0,0,0,.04)), url('${productPhotos.blueDetail}')`,
+          backgroundImage:
+            "linear-gradient(90deg, rgba(0,0,0,.48), rgba(0,0,0,.04)), url('/media/remake/fabric-hero.webp')",
         }}
       >
         <div className="container">
@@ -74,8 +70,8 @@ export function MaterialGuide() {
               </h2>
             </div>
             <p>
-              Pilih kelas bahan, lalu lihat teksturnya. Temukan pilihan yang sesuai dengan kebutuhan
-              tim kamu.
+              Jelajahi contoh tekstur dan pilihan kelas bahan. Admin bantu mencocokkan sampel untuk
+              kebutuhan tim kamu.
             </p>
           </div>
           <div className="tier-grid" role="group" aria-label="Kelas bahan">
@@ -101,40 +97,85 @@ export function MaterialGuide() {
                 <DialogTrigger asChild>
                   <button
                     type="button"
-                    className="fabric-image"
-                    aria-label="Perbesar detail produk Insafi"
+                    className="fabric-image material-texture-image"
+                    aria-label={`Perbesar ${selectedTexture.name}`}
                   >
                     <img
                       src={selectedPhoto}
-                      alt="Detail tekstur dan finishing produk Insafi"
-                      width="1024"
-                      height="1024"
+                      alt={selectedTexture.description}
+                      width={selectedTexture.width}
+                      height={selectedTexture.height}
                     />
                     <span className="fabric-zoom-icon" aria-hidden="true">
                       <Search size={21} strokeWidth={1.8} />
                     </span>
-                    <div className="fabric-photo-caption">
-                      <b>DETAIL PRODUK</b>
-                      <small>Insafi Sports</small>
-                    </div>
                   </button>
                 </DialogTrigger>
                 <DialogContent className="material-zoom-dialog">
-                  <DialogTitle>Detail produk Insafi</DialogTitle>
+                  <DialogTitle>{selectedTexture.name}</DialogTitle>
                   <DialogDescription>
-                    Foto detail produk. Untuk mencocokkan jenis kain pilihanmu, mintalah sampel
-                    terbaru kepada admin.
+                    {selectedTexture.description} Konfirmasikan jenis kain dan sampel pilihanmu
+                    kepada admin.
                   </DialogDescription>
                   <img
                     className="dialog-image"
                     src={selectedPhoto}
-                    alt="Detail produk Insafi diperbesar"
-                    width="1024"
-                    height="1024"
+                    alt={selectedTexture.description}
+                    width={selectedTexture.width}
+                    height={selectedTexture.height}
                   />
+                  <div className="texture-dialog-controls">
+                    <button
+                      type="button"
+                      aria-label="Tekstur sebelumnya"
+                      onClick={() =>
+                        setTextureIndex(
+                          (textureIndex + materialTextures.length - 1) % materialTextures.length,
+                        )
+                      }
+                    >
+                      ←
+                    </button>
+                    <a href={selectedPhoto} target="_blank" rel="noopener noreferrer">
+                      Buka resolusi penuh ↗
+                    </a>
+                    <button
+                      type="button"
+                      aria-label="Tekstur berikutnya"
+                      onClick={() => setTextureIndex((textureIndex + 1) % materialTextures.length)}
+                    >
+                      →
+                    </button>
+                  </div>
                 </DialogContent>
               </Dialog>
-              <div className="fabric-thumbs" role="group" aria-label="Pilihan kain">
+              <div className="texture-caption">
+                <b>{selectedTexture.name}</b>
+                <p>{selectedTexture.description}</p>
+              </div>
+              <div
+                className="fabric-thumbs material-texture-thumbs"
+                role="group"
+                aria-label="Pilihan foto tekstur"
+              >
+                {materialTextures.map((texture, index) => (
+                  <button
+                    key={texture.id}
+                    type="button"
+                    className={textureIndex === index ? "active" : ""}
+                    aria-pressed={textureIndex === index}
+                    onClick={() => setTextureIndex(index)}
+                  >
+                    <img src={texture.thumbnail} alt="" width="320" height="200" loading="lazy" />
+                    <small>{texture.name}</small>
+                  </button>
+                ))}
+              </div>
+            </div>
+            <div className="fabric-copy" aria-live="polite">
+              <span className="eyebrow">BAHAN {selectedTier.name.toUpperCase()}</span>
+              <h2>{selectedFabric.toUpperCase()}</h2>
+              <div className="fabric-options" role="group" aria-label="Pilihan kain">
                 {selectedTier.items.map((fabric, fabricIndex) => (
                   <button
                     key={fabric}
@@ -143,17 +184,13 @@ export function MaterialGuide() {
                     aria-pressed={selection.fabricIndex === fabricIndex}
                     onClick={() => setSelection({ tierIndex: selection.tierIndex, fabricIndex })}
                   >
-                    <small>{fabric}</small>
+                    {fabric}
                   </button>
                 ))}
               </div>
-            </div>
-            <div className="fabric-copy" aria-live="polite">
-              <span className="eyebrow">BAHAN {selectedTier.name.toUpperCase()}</span>
-              <h2>{selectedFabric.toUpperCase()}</h2>
               <p>
-                Salah satu pilihan bahan untuk jersey tim. Foto menunjukkan detail produk Insafi.
-                Untuk memastikan tekstur kain yang kamu pilih, konsultasikan sampelnya dengan admin.
+                Pilih kain untuk kebutuhan timmu. Foto di samping adalah referensi tekstur;
+                konfirmasikan kecocokan jenis kain dan sampelnya bersama admin.
               </p>
               <div className="tags">
                 <span>{selectedTier.name}</span>
