@@ -1,0 +1,83 @@
+{
+  "tests": [
+    {
+      "name": "Adult and child approved dimensions remain intact",
+      "pass": true
+    },
+    {
+      "name": "Measurement photograph loads with separate accessible L/P overlays",
+      "pass": true
+    },
+    {
+      "name": "Decimal input, invalid input, collar group and confirmed prices affect consultation",
+      "pass": true
+    },
+    {
+      "name": "About story keeps approved hero and uses working contextual links",
+      "pass": true
+    }
+  ],
+  "responsive": [
+    {
+      "width": 320,
+      "route": "/size-chart",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "route": "/size-chart",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/size-chart",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/size-chart",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "route": "/size-chart",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/size-chart",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/about-us",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

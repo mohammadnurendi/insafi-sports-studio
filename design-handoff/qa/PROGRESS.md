@@ -1,5 +1,15 @@
 # Progress implementasi
 
+## Revisi About Us, gambar pengukuran, dan harga kerah
+
+22 November 2026 — branch `feat/size-chart-original-collars`.
+
+- About Us memakai cerita Insafi dari Bandung, ringkasan empat fakta, foto jersey/detail yang terarah, tautan desain/bahan/finishing, empat langkah diskusi, dan tiga accordion. Hero dipertahankan, tanpa sejarah atau metrik yang dikarang.
+- Ilustrasi pengukuran diganti foto konsep jersey navy dengan panah L/P native SVG. Data tabel dewasa/anak dan toleransi tetap utuh; font tabel/input diperbaiki.
+- Harga dari acuan user diterapkan: Normal/Reguler Gratis, Classic +Rp10.000, Kancing +Rp2.000. Kelompok dan pesan admin mengikuti pilihan.
+- Ilustrasi generik 14 kerah dihapus. Bentuk kerah asli tidak diremake. **25 crop asli masih terblokir:** gambar inline dapat dilihat tetapi tidak tersedia sebagai berkas di workspace. User diminta PNG/JPG/ZIP atau tautan unduh. Komponen circle/preview siap, array originalCollars tetap kosong sampai sumber asli diterima; UI sementara menawarkan konsultasi model.
+- Empat kelompok interaksi dan 12 audit viewport lulus, tanpa error JavaScript; build/TypeScript/lint lulus. Rincian di `docs/18-SIZE-GUIDE-AND-ABOUT-REFRESH.md` dan `qa/SIZE-ABOUT-REVIEW.md`.
+
 ## Pertukaran empat gambar hero
 
 22 November 2026 — branch `fix/swap-detail-size-hero-images`.

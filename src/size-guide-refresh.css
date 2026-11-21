@@ -1,0 +1,273 @@
+.size-section .size-grid {
+  align-items: start;
+}
+.size-section .size-panel {
+  padding: clamp(22px, 2.6vw, 36px);
+}
+.size-section .production-size-table caption {
+  font-size: 13px;
+}
+.size-section .production-size-table th {
+  font-size: 13px;
+  padding-block: 13px;
+}
+.size-section .production-size-table td {
+  font-size: 16px;
+  height: 45px;
+}
+.size-section .size-panel label {
+  font-size: 14px;
+  line-height: 1.6;
+}
+.size-section .size-data-note {
+  font-size: 13px;
+  line-height: 1.6;
+}
+.size-section .size-panel > p:last-child {
+  font-size: 14px;
+  line-height: 1.65;
+}
+.size-section .measure-visual-photo {
+  display: block;
+  min-height: 0;
+  background: #f5eee5;
+}
+.size-section .measurement-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  font-family: var(--font-sans);
+}
+.size-section .measure-panel {
+  padding-bottom: 28px;
+}
+.size-section .measure-panel h3 {
+  margin-block: 26px 18px;
+  font-size: clamp(24px, 2.4vw, 34px);
+  line-height: 1.1;
+}
+.size-section .measure-panel p,
+.size-section .measure-panel small {
+  font-size: 14px;
+  line-height: 1.6;
+}
+.size-section .measure-panel p b {
+  display: inline-grid;
+  place-items: center;
+  min-width: 25px;
+  height: 25px;
+  background: #c4ef00;
+  color: #111613;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+.original-collar-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(28px, 6vw, 85px);
+  align-items: center;
+}
+.original-collar-sheet {
+  padding: clamp(24px, 3vw, 40px);
+  border-radius: 16px;
+  background: #111713;
+  color: #fff;
+  min-width: 0;
+}
+.original-collar-sheet > .eyebrow {
+  font-size: 11px;
+  line-height: 1.5;
+}
+.original-collar-sheet h3 {
+  margin: 16px 0 24px;
+  font: 800 clamp(24px, 2.6vw, 36px)/1.12 var(--font-display);
+  letter-spacing: -0.04em;
+}
+.original-collar-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.original-collar-tabs button {
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: 24px;
+  border: 1px solid #6d7a70;
+  background: transparent;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.original-collar-tabs button[aria-pressed="true"] {
+  background: #c4ef00;
+  color: #111713;
+  border-color: #c4ef00;
+}
+.original-collar-consult {
+  margin-top: 30px;
+  border-top: 1px solid #425047;
+  padding-top: 24px;
+}
+.original-collar-consult .original-collar-consult-title {
+  font-size: 24px;
+  line-height: 1.4;
+  color: #fff;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+.original-collar-consult p {
+  font-size: 14px;
+  line-height: 1.75;
+  color: #becbc1;
+}
+.original-collar-text-link {
+  display: inline-flex;
+  align-items: center;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  min-height: 44px;
+  text-underline-offset: 5px;
+}
+.original-collar-copy h2 {
+  font: 800 clamp(29px, 3.5vw, 50px)/1.02 var(--font-display);
+  letter-spacing: -0.04em;
+  margin: 20px 0 26px;
+}
+.original-collar-copy > p {
+  font-size: 15px;
+  line-height: 1.75;
+  color: #4e5c52;
+}
+.original-collar-prices {
+  display: grid;
+  gap: 12px;
+  margin-block: 24px;
+}
+.original-collar-prices > button,
+.original-collar-prices > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  gap: 18px;
+  width: 100%;
+  border: 1px solid #c6d1c9;
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px;
+  color: #111713;
+  min-height: 84px;
+}
+.original-collar-prices > button {
+  cursor: pointer;
+}
+.original-collar-prices > button[aria-pressed="true"] {
+  border-color: #283f28;
+  box-shadow: inset 3px 0 #bde000;
+}
+.original-collar-prices b {
+  display: block;
+  font: 600 15px/1.4 var(--font-sans);
+}
+.original-collar-prices small {
+  display: block;
+  font-size: 12px;
+  color: #5c6b60;
+  line-height: 1.5;
+  margin-top: 4px;
+}
+.original-collar-prices strong {
+  font: 700 17px/1.3 var(--font-sans);
+  white-space: nowrap;
+}
+.original-collar-copy .original-collar-price-note {
+  font-size: 12px;
+  margin-bottom: 24px;
+}
+.original-collar-copy > .pill {
+  min-height: 46px;
+  font-size: 13px;
+  padding: 13px 20px;
+}
+.original-collar-circles {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px 14px;
+  margin-top: 30px;
+}
+.original-collar-option {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #fff;
+  cursor: zoom-in;
+  min-width: 0;
+}
+.original-collar-option > span {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  width: 100%;
+  border-radius: 50%;
+  background: #fff;
+  padding: 14%;
+  outline: 2px solid transparent;
+  outline-offset: 5px;
+}
+.original-collar-option[aria-pressed="true"] > span {
+  outline-color: #c4ef00;
+}
+.original-collar-option img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.original-collar-option b {
+  display: block;
+  font: 600 11px/1.4 var(--font-sans);
+  margin-top: 13px;
+}
+.original-collar-dialog .dialog-image {
+  width: min(100%, 600px);
+  background: #fff;
+}
+@media (max-width: 800px) {
+  .original-collar-layout {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+@media (max-width: 680px) {
+  .size-section .size-panel {
+    padding: 22px 18px;
+  }
+  .size-section .production-size-table th {
+    font-size: 12px;
+  }
+  .size-section .production-size-table td {
+    font-size: 15px;
+  }
+  .size-section .size-grid {
+    gap: 24px;
+  }
+  .size-section .measure-panel p,
+  .size-section .measure-panel small {
+    font-size: 13px;
+  }
+  .original-collar-prices > button,
+  .original-collar-prices > div {
+    padding: 16px 14px;
+    gap: 12px;
+  }
+  .original-collar-prices strong {
+    font-size: 15px;
+  }
+  .original-collar-circles {
+    gap: 22px 12px;
+  }
+  .original-collar-sheet {
+    padding: 24px 20px;
+  }
+}
