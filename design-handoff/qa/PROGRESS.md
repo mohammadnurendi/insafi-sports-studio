@@ -1,5 +1,14 @@
 # Progress implementasi
 
+## Hero berbeda untuk setiap halaman
+
+21 November 2026 — branch `feat/distinct-page-heroes`.
+
+- Tujuh aset panorama baru mengikuti gaya detail kain/bordir yang diminta user. Delapan halaman dalam sekarang memakai delapan gambar dan hash berbeda.
+- Foto cream/navy yang telah disukai tetap pada Detail Jersey; model navy Home tetap utuh. Tidak ada orang pada aset baru.
+- Semua layout, font, CTA, koleksi campuran, galeri asli, tekstur bahan, dan tabel ukuran dipertahankan. Posisi foto dan gradien mobile disesuaikan untuk keterbacaan.
+- Sumber dan dimensi ada di `data/PAGE-HERO-ASSETS.json`, arahan di `docs/12-DISTINCT-PAGE-HEROES.md`, hasil verifikasi di `qa/DISTINCT-HERO-REVIEW.md`.
+
 ## Tabel ukuran terkonfirmasi
 
 21 November 2026 — branch `feat/confirmed-size-chart`.

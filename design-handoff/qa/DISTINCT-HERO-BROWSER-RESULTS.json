@@ -1,0 +1,515 @@
+{
+  "routes": [
+    {
+      "route": "/katalog",
+      "status": 200,
+      "hero": "http://127.0.0.1:3200/media/page-heroes/catalogue-collar.webp",
+      "hash": "e1334d3e1aa29b9e4fb42f3e21d53c0d4bfa0164c5e291916a606c97b3086df7",
+      "h1": "KATALOG JERSEY"
+    },
+    {
+      "route": "/material",
+      "status": 200,
+      "hero": "http://127.0.0.1:3200/media/page-heroes/material-jacquard.webp",
+      "hash": "3d59fa70340a3d1c5a4913a7cce3fe62e28eb95012deee172694d7f45caae79f",
+      "h1": "BAHAN YANG KAMI\nPAKAI"
+    },
+    {
+      "route": "/size-chart",
+      "status": 200,
+      "hero": "http://127.0.0.1:3200/media/page-heroes/size-hem.webp",
+      "hash": "410cb13cf9c4ff383dc49b896a44195270173a7301e562f79f45ea2ff6452679",
+      "h1": "PANDUAN UKURAN"
+    },
+    {
+      "route": "/how-to-order",
+      "status": 200,
+      "hero": "http://127.0.0.1:3200/media/page-heroes/order-folded.webp",
+      "hash": "b489c4da80d38447bd6893fccda88e1448c22e0a5d34e8e19331cd4357acfc39",
+      "h1": "HOW TO ORDER"
+    },
+    {
+      "route": "/portofolio",
+      "status": 200,
+      "hero": "http://127.0.0.1:3200/media/remake/fabric-hero.webp",
+      "hash": "a033f4dcaa7c1909dd851df1630183265312ff35089205d42f2378472e9d1bb1",
+      "h1": "DETAIL\nJERSEY"
+    },
+    {
+      "route": "/about-us",
+      "status": 200,
+      "hero": "http://127.0.0.1:3200/media/page-heroes/about-embroidery.webp",
+      "hash": "135b9ed81e57f4dec9d0bdc03ce4839f92d7ff95dee04eef731f950a628d35c5",
+      "h1": "TENTANG INSAFI"
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "hero": "http://127.0.0.1:3200/media/page-heroes/contact-green-rib.webp",
+      "hash": "242f4ca56a01a0faa20c09e2d0319c1f8cd4c39d197e56f2b6358b09220ad92c",
+      "h1": "CONTACT US"
+    },
+    {
+      "route": "/harga",
+      "status": 200,
+      "hero": "http://127.0.0.1:3200/media/page-heroes/price-blue-print.webp",
+      "hash": "d3ee66856ffafe0f3080a728280f04668e457247ff4f1e090524789d9dbddb6b",
+      "h1": "BUAT JERSEY.\nSESUAI KEBUTUHAN."
+    }
+  ],
+  "responsive": [
+    {
+      "route": "/katalog",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "heroHeight": 350,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "64% 50%, 64% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/material",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "heroHeight": 350,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "64% 50%, 64% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/size-chart",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "heroHeight": 350,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "64% 50%, 64% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/how-to-order",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "heroHeight": 350,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "64% 50%, 64% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/portofolio",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "heroHeight": 350,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "64% 50%, 64% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/about-us",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "heroHeight": 350,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "64% 50%, 64% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/contact",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "heroHeight": 350,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "64% 50%, 64% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/harga",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "heroHeight": 300,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "64% 50%, 64% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/katalog",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "heroHeight": 350,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "64% 50%, 64% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/material",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "heroHeight": 350,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "64% 50%, 64% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/size-chart",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "heroHeight": 350,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "64% 50%, 64% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/how-to-order",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "heroHeight": 350,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "64% 50%, 64% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/portofolio",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "heroHeight": 350,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "64% 50%, 64% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/about-us",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "heroHeight": 350,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "64% 50%, 64% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/contact",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "heroHeight": 350,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "64% 50%, 64% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/harga",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "heroHeight": 300,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "64% 50%, 64% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/katalog",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "heroHeight": 268.796875,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/material",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "heroHeight": 250,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/size-chart",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "heroHeight": 253.4375,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/how-to-order",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "heroHeight": 268.796875,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/portofolio",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "heroHeight": 278.015625,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/about-us",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "heroHeight": 250,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/contact",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "heroHeight": 250,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/harga",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "heroHeight": 300,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 55%, 50% 55%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/katalog",
+      "width": 1024,
+      "viewport": 1024,
+      "documentWidth": 1024,
+      "heroHeight": 358.390625,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/material",
+      "width": 1024,
+      "viewport": 1024,
+      "documentWidth": 1024,
+      "heroHeight": 326.640625,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/size-chart",
+      "width": 1024,
+      "viewport": 1024,
+      "documentWidth": 1024,
+      "heroHeight": 337.90625,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/how-to-order",
+      "width": 1024,
+      "viewport": 1024,
+      "documentWidth": 1024,
+      "heroHeight": 358.390625,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/portofolio",
+      "width": 1024,
+      "viewport": 1024,
+      "documentWidth": 1024,
+      "heroHeight": 370.6875,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/about-us",
+      "width": 1024,
+      "viewport": 1024,
+      "documentWidth": 1024,
+      "heroHeight": 313.34375,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/contact",
+      "width": 1024,
+      "viewport": 1024,
+      "documentWidth": 1024,
+      "heroHeight": 292.859375,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/harga",
+      "width": 1024,
+      "viewport": 1024,
+      "documentWidth": 1024,
+      "heroHeight": 317.4375,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 55%, 50% 55%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/katalog",
+      "width": 1440,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "heroHeight": 504,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/material",
+      "width": 1440,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "heroHeight": 459.359375,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/size-chart",
+      "width": 1440,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "heroHeight": 475.1875,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/how-to-order",
+      "width": 1440,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "heroHeight": 504,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/portofolio",
+      "width": 1440,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "heroHeight": 521.265625,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/about-us",
+      "width": 1440,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "heroHeight": 440.625,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/contact",
+      "width": 1440,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "heroHeight": 411.828125,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 50%, 50% 50%",
+      "headlineInside": true,
+      "paragraphInside": true
+    },
+    {
+      "route": "/harga",
+      "width": 1440,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "heroHeight": 440,
+      "headlineFont": "Syne, Arial, sans-serif",
+      "backgroundPosition": "50% 55%, 50% 55%",
+      "headlineInside": true,
+      "paragraphInside": true
+    }
+  ],
+  "errors": [],
+  "regressions": {
+    "homeModelHash": "8cd123d2868c96dacd09be06ccb4fc7f240f53dd48e6f13304e86ab0221e10d8",
+    "mixedCollection": [
+      "/media/insafi-originals/basket-vintage-cream-1.preview.webp",
+      "/media/remake/products/featured-2.webp",
+      "/media/insafi-originals/futsal-maroon-motion-1.preview.webp",
+      "/media/remake/products/featured-4.webp"
+    ],
+    "confirmedChild2XL": "2XL\t47 cm\t64 cm",
+    "startingPriceUnchanged": true,
+    "textureLinkPreserved": true
+  }
+}

@@ -10,6 +10,7 @@ import {
 import { materials } from "@/lib/insafi-data";
 import { Marquee } from "./Marquee";
 import { materialTextures } from "@/lib/material-textures";
+import { pageHeroImages } from "@/lib/hero-images";
 
 const materialSummaries = [
   "Pilihan ekonomis",
@@ -39,8 +40,7 @@ export function MaterialGuide() {
       <section
         className="page-hero material-hero"
         style={{
-          backgroundImage:
-            "linear-gradient(90deg, rgba(0,0,0,.48), rgba(0,0,0,.04)), url('/media/remake/fabric-hero.webp')",
+          backgroundImage: `linear-gradient(90deg, rgba(0,0,0,.48), rgba(0,0,0,.04)), url('${pageHeroImages.material}')`,
         }}
       >
         <div className="container">

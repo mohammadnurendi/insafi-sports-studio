@@ -1,6 +1,7 @@
 import { useId, useState } from "react";
 import logoIcon from "@/assets/logo-icon.png";
 import { sizeCharts, type SizeGroup } from "@/lib/size-chart";
+import { pageHeroImages } from "@/lib/hero-images";
 
 const collarReferences = [
   { number: 1, category: "Kompetitif", style: "round" },
@@ -216,8 +217,7 @@ export function SizeGuide() {
       <section
         className="page-hero size-hero"
         style={{
-          backgroundImage:
-            "linear-gradient(90deg, rgba(0,0,0,.58), rgba(0,0,0,.06)), url('/media/remake/size-hero.webp')",
+          backgroundImage: `linear-gradient(90deg, rgba(0,0,0,.58), rgba(0,0,0,.06)), url('${pageHeroImages.size}')`,
         }}
       >
         <div className="container">
