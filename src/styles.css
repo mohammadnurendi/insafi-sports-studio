@@ -466,74 +466,10 @@ main[data-page="contact"] .page-hero h1 {
   font-size: clamp(12px, 1.45vw, 19px);
   line-height: 1.45;
 }
-.footer {
-  padding: 0 0 25px;
-  background: #080909;
-  color: #fff;
-}
-.footer-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 35px;
-  padding-block: 24px;
-  border-block: 1px solid #666d69;
-}
-.footer-top h2 {
-  margin: 0;
-  font-size: clamp(28px, 3.65vw, 53px);
-  line-height: 0.84;
-}
-.footer-top em,
+
 .home-hero h1 em {
   color: var(--lime);
   font-style: normal;
-}
-.footer-top p {
-  width: 43%;
-  max-width: 500px;
-  margin: 0;
-  padding-left: 45px;
-  border-left: 1px solid #696f6c;
-  font-size: clamp(12px, 1.35vw, 18px);
-  line-height: 1.45;
-}
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1.55fr 1fr 1fr 1.3fr;
-  gap: 30px;
-  padding-block: 28px;
-}
-.footer-grid img {
-  display: block;
-  width: clamp(110px, 13vw, 180px);
-  height: auto;
-}
-.footer-grid div {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 3px;
-}
-.footer-grid b {
-  margin-bottom: 4px;
-  font-size: clamp(10px, 1.15vw, 16px);
-}
-.footer-grid a {
-  color: #fff;
-  font-size: clamp(10px, 1.1vw, 15px);
-  line-height: 1.4;
-  text-decoration: none;
-}
-.footer-grid a:hover {
-  color: var(--lime);
-}
-.footer small {
-  display: block;
-  padding-top: 14px;
-  border-top: 1px solid #606662;
-  color: #d6dbd7;
-  font-size: clamp(10px, 1vw, 14px);
 }
 .floating-wa {
   position: fixed;
@@ -3244,44 +3180,6 @@ main[data-page="about"] > .light-section > .container > .section-head h2 {
     font-size: 13px;
     line-height: 1.5;
   }
-  .footer {
-    padding-bottom: 24px;
-  }
-  .footer-top {
-    gap: 25px;
-    padding-block: 25px;
-  }
-  .footer-top h2 {
-    width: 48%;
-    font-size: clamp(26px, 7vw, 38px);
-    line-height: 0.9;
-  }
-  .footer-top p {
-    width: 46%;
-    padding-left: 18px;
-    font-size: 11px;
-  }
-  .footer-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 25px 15px;
-    padding-block: 28px;
-  }
-  .footer-grid > a {
-    grid-column: 1 / -1;
-  }
-  .footer-grid img {
-    width: 140px;
-  }
-  .footer-grid b {
-    font-size: 12px;
-  }
-  .footer-grid a {
-    font-size: 11px;
-    overflow-wrap: anywhere;
-  }
-  .footer small {
-    font-size: 11px;
-  }
   .floating-wa {
     right: 15px;
     bottom: max(16px, env(safe-area-inset-bottom));
@@ -3642,67 +3540,6 @@ main[data-page="about"] > .light-section > .container > .section-head h2 {
   .cta p {
     margin-bottom: 2vw;
     font-size: clamp(10px, 1.45vw, 19px);
-  }
-  .footer {
-    padding-bottom: clamp(10px, 1.7vw, 25px);
-  }
-  .footer-top {
-    gap: 2.4vw;
-    padding-block: 1.5vw;
-  }
-  .footer-top h2 {
-    font-size: clamp(18px, 3.65vw, 53px);
-  }
-  .footer-top p {
-    padding-left: 3vw;
-    font-size: clamp(9px, 1.35vw, 18px);
-  }
-  .footer-grid {
-    gap: 2vw;
-    padding-block: 1.5vw;
-  }
-  .footer-grid img {
-    width: clamp(75px, 13vw, 180px);
-  }
-  .footer-grid b {
-    font-size: clamp(8px, 1.15vw, 16px);
-  }
-  .footer-grid a {
-    font-size: clamp(7px, 1.1vw, 15px);
-  }
-  .footer small {
-    padding-top: 1vw;
-    font-size: clamp(8px, 1vw, 14px);
-  }
-  main[data-page="home"] + .footer {
-    padding-bottom: 0.55vw;
-  }
-  main[data-page="home"] + .footer .footer-top {
-    padding-block: 0.55vw;
-  }
-  main[data-page="home"] + .footer .footer-top h2 {
-    font-size: 3.4vw;
-  }
-  main[data-page="home"] + .footer .footer-top p {
-    font-size: clamp(7px, 0.95vw, 14px);
-  }
-  main[data-page="home"] + .footer .footer-grid {
-    padding-block: 0.55vw;
-  }
-  main[data-page="home"] + .footer .footer-grid img {
-    width: 8.5vw;
-  }
-  main[data-page="home"] + .footer .footer-grid a {
-    font-size: clamp(7px, 0.78vw, 12px);
-    line-height: 1.2;
-  }
-  main[data-page="home"] + .footer .footer-grid b {
-    margin-bottom: 1px;
-    font-size: clamp(7px, 0.85vw, 13px);
-  }
-  main[data-page="home"] + .footer small {
-    padding-top: 0.4vw;
-    font-size: clamp(6px, 0.75vw, 11px);
   }
   .facts strong {
     font-family: "Inter", Arial, sans-serif;
@@ -4157,28 +3994,6 @@ main[data-page="about"] > .light-section > .container > .section-head h2 {
   }
   .home-banner p {
     margin-bottom: 1vw;
-  }
-  .footer-grid {
-    padding-block: 1.2vw;
-  }
-  .footer-grid div {
-    gap: 2px;
-  }
-  .footer-grid a {
-    font-size: clamp(7px, 0.95vw, 14px);
-    line-height: 1.25;
-  }
-  .footer small {
-    padding-top: 0.6vw;
-  }
-  main[data-page="home"] + .footer .footer-top h2 {
-    font-size: 2.9vw;
-  }
-  main[data-page="home"] + .footer .footer-grid div {
-    gap: 1px;
-  }
-  main[data-page="home"] + .footer .footer-grid a {
-    font-size: clamp(6px, 0.78vw, 12px);
   }
   .library .section-head h2 {
     font-size: 3.65vw;

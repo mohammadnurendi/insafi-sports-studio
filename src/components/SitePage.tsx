@@ -197,7 +197,7 @@ function Footer() {
           <p>Custom jersey untuk tim, sekolah, komunitas, dan setiap cerita di lapangan.</p>
         </div>
         <div className="footer-grid">
-          <a href="/">
+          <a className="footer-brand" href="/" aria-label="Insafi Sports, Home">
             <img src={logoWhite} alt="Insafi Sports" />
           </a>
           <div>
