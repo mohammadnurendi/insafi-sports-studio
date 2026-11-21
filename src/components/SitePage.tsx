@@ -1,5 +1,25 @@
 import { useEffect, useRef, useState } from "react";
-import { products, materials } from "@/lib/insafi-data";
+import { catalogue } from "@/lib/catalogue";
+import {
+  Dialog as AccessibleDialog,
+  DialogContent,
+  DialogTitle,
+  DialogDescription,
+} from "@/components/ui/dialog";
+import { MaterialGuide } from "./MaterialGuide";
+import { SizeGuide } from "./SizeGuide";
+import { FeaturedCarousel } from "./FeaturedCarousel";
+import { OrderCardStack } from "./OrderCardStack";
+import {
+  MessageCircle,
+  SlidersHorizontal,
+  ClipboardCheck,
+  PenTool,
+  CreditCard,
+  Scissors,
+  CheckCheck,
+  Truck,
+} from "lucide-react";
 import logo from "@/assets/logo.png";
 import logoWhite from "@/assets/logo-white.png";
 
@@ -18,49 +38,13 @@ const nav: { page: Page; href: string; label: string }[] = [
   { page: "about", href: "/about-us", label: "About Us" },
   { page: "contact", href: "/contact", label: "Contact" },
 ];
-const designNames = [
-  "Emerald Motion",
-  "Blue Line",
-  "Pink Rush",
-  "Purple Night",
-  "Heritage Cream",
-  "Orange Tempo",
-  "Navy Stripe",
-  "Forest Gold",
-  "Yellow Strike",
-  "Sky Away",
-  "Red Fade",
-  "Scarlet",
-  "Olive Check",
-  "Yellow Edge",
-  "Teal Line",
-  "Cream Away",
-];
-const catalogue = [
-  ...designNames.map((name, index) => ({
-    id: `d-${String(index + 1).padStart(2, "0")}`,
-    code: `D-${String(index + 1).padStart(2, "0")}`,
-    name,
-    kind: "Pilihan Desain",
-    image: `/media/design-${String(index + 1).padStart(2, "0")}.png`,
-  })),
-  ...products
-    .filter((product) => product.gallery?.length)
-    .map((product, index) => ({
-      id: product.id,
-      code: `INS-${String(index + 1).padStart(2, "0")}`,
-      name: product.name,
-      kind: "Set Lengkap",
-      image: product.image,
-    })),
-];
 const facts = [
   ["12 pcs", "Minimum order"],
   ["4 kelas", "Pilihan bahan"],
   ["Full print", "Jersey custom"],
   ["Bandung", "Insafi Sports"],
 ];
-const orderSteps = [
+const orderSteps: [string, string][] = [
   ["Hubungi Admin", "Chat WhatsApp atau DM Instagram. Ceritakan kebutuhan tim kamu."],
   ["Tentukan Spesifikasi", "Pilih model, bahan, kerah, jumlah, dan target pemakaian."],
   ["Konfirmasi Penawaran", "Admin merangkum harga, spesifikasi, dan estimasi pesanan."],
@@ -119,20 +103,32 @@ function ButtonLink({
 }
 function Header({ page }: { page: Page }) {
   const [open, setOpen] = useState(false);
+  const menuButton = useRef<HTMLButtonElement>(null);
+  const navigation = useRef<HTMLElement>(null);
   useEffect(() => {
+    if (!open) return;
+    navigation.current?.querySelector<HTMLAnchorElement>("a")?.focus();
     const close = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setOpen(false);
+      if (event.key === "Escape") {
+        setOpen(false);
+        menuButton.current?.focus();
+      }
     };
     window.addEventListener("keydown", close);
     return () => window.removeEventListener("keydown", close);
-  }, []);
+  }, [open]);
   return (
     <header className="site-header">
       <div className="container header-inner">
         <a href="/" aria-label="Insafi Sports, Home">
           <img src={logo} alt="Insafi Sports" />
         </a>
-        <nav aria-label="Navigasi utama" className={open ? "nav-links open" : "nav-links"}>
+        <nav
+          id="primary-navigation"
+          ref={navigation}
+          aria-label="Navigasi utama"
+          className={open ? "nav-links open" : "nav-links"}
+        >
           {nav.map((item) => (
             <a
               key={item.page}
@@ -148,8 +144,10 @@ function Header({ page }: { page: Page }) {
           Let's Talk →
         </a>
         <button
+          ref={menuButton}
           className="menu-toggle"
           aria-label="Buka navigasi"
+          aria-controls="primary-navigation"
           aria-expanded={open}
           onClick={() => setOpen(!open)}
         >
@@ -283,14 +281,13 @@ function SectionHeader({
   );
 }
 function Home() {
-  const [slide, setSlide] = useState(0);
   const categories = [
-    ["SPORT", "/media/order-hero.png", "/katalog"],
-    ["APPAREL", "/media/detail.png", "/katalog"],
-    ["CUSTOM", "/media/featured-2.png", "/katalog"],
-    ["DAILY", "/media/featured-4.png", "/katalog"],
-    ["TIMELESS", "/media/featured-3.png", "/katalog"],
-    ["STYLISH", "/media/fabric.png", "/katalog"],
+    ["SPORT", "/media/remake/sport-action.webp", "/katalog"],
+    ["APPAREL", "/media/remake/apparel.webp", "/katalog"],
+    ["CUSTOM", "/media/remake/custom-hanging.webp", "/katalog"],
+    ["DAILY", "/media/remake/daily.webp", "/katalog"],
+    ["TIMELESS", "/media/remake/timeless.webp", "/katalog"],
+    ["STYLISH", "/media/remake/stylish.webp", "/katalog"],
   ];
   return (
     <>
@@ -326,7 +323,7 @@ function Home() {
         <div className="container">
           <SectionHeader
             eyebrow="OUR COLLECTION"
-            title="PILIH GAYANYA, KAMI YANG JAHIT."
+            title={"PILIH\nGAYANYA,\nKAMI YANG\nJAHIT."}
             note="Berbagai pilihan jersey dan apparel custom yang bisa disesuaikan dengan kebutuhan tim kamu."
           />
           <div className="category-grid">
@@ -349,40 +346,10 @@ function Home() {
         <div className="container">
           <SectionHeader
             eyebrow="PRODUK UNGGULAN"
-            title="JERSEY CUSTOM, UNTUK SATU TIM. MULAI 12 PCS."
+            title={"JERSEY CUSTOM,\nUNTUK SATU TIM.\nMULAI 12 PCS."}
             note="Pilih desain, tentukan bahan, dan wujudkan jersey tim kamu bersama Insafi Sports."
           />
-          <div className="carousel-controls">
-            <button aria-label="Produk sebelumnya" onClick={() => setSlide((slide + 3) % 4)}>
-              ←
-            </button>
-            <button aria-label="Produk berikutnya" onClick={() => setSlide((slide + 1) % 4)}>
-              →
-            </button>
-          </div>
-          <div className="featured-grid">
-            {[0, 1, 2, 3].map((_, i) => {
-              const n = (slide + i) % 4;
-              return (
-                <a href="/katalog" key={n}>
-                  <img
-                    src={`/media/featured-${n + 1}.png`}
-                    alt={`Referensi desain jersey ${n + 1}`}
-                  />
-                  <b>
-                    {
-                      [
-                        "Jersey Full Print Tim Esport",
-                        "Jersey Custom Sublim Tim Futsal",
-                        "Jersey Custom Printing Tim Sepak Bola",
-                        "Jersey Custom Wanita Tim Voli",
-                      ][n]
-                    }
-                  </b>
-                </a>
-              );
-            })}
-          </div>
+          <FeaturedCarousel />
           <h3 className="details-tag">
             CLEAR DETAILS.
             <br />
@@ -406,7 +373,13 @@ function Home() {
             note="Alasan kenapa banyak tim dan komunitas mempercayakan jersey custom-nya ke Insafi Sports."
           />
           <div className="why-grid">
-            <img src="/media/detail.png" alt="Detail jersey Insafi Sports" />
+            <img
+              src="/media/remake/why-detail.webp"
+              alt="Detail tekstur jersey bermotif kontur"
+              width="1122"
+              height="1402"
+              loading="lazy"
+            />
             <div>
               {[
                 "Desain sesuai identitas tim",
@@ -442,22 +415,7 @@ function Home() {
             <p>Ikuti panduan pemesanan jersey custom di Insafi Sports dengan mudah.</p>
             <ButtonLink href="/how-to-order">Lihat panduan lengkap</ButtonLink>
           </div>
-          <div className="card-stack">
-            {orderSteps.slice(0, 4).map(([name, desc], i) => (
-              <a
-                href="/how-to-order"
-                key={name}
-                style={{
-                  transform: `translate(${i * 13}px, ${i * 12}px) rotate(${i * 2}deg)`,
-                  zIndex: 4 - i,
-                }}
-              >
-                <small>0{i + 1}</small>
-                <b>{name}</b>
-                <span>{desc}</span>
-              </a>
-            ))}
-          </div>
+          <OrderCardStack steps={orderSteps} />
         </div>
       </section>
       <section className="home-banner">
@@ -483,9 +441,18 @@ function Home() {
 }
 function Katalog() {
   const [tab, setTab] = useState("Pilihan Desain");
-  const [limit, setLimit] = useState(8);
+  const [limit, setLimit] = useState(16);
   const [favorites, setFavorites] = useState<string[]>([]);
   const [detail, setDetail] = useState<string | null>(null);
+  const [selectionOpen, setSelectionOpen] = useState(false);
+  useEffect(() => {
+    const selectedId = new URLSearchParams(window.location.search).get("desain");
+    const selectedProduct = catalogue.find((product) => product.id === selectedId);
+    if (selectedProduct) {
+      setTab(selectedProduct.kind);
+      setDetail(selectedProduct.id);
+    }
+  }, []);
   useEffect(() => {
     try {
       const saved = JSON.parse(localStorage.getItem("insafi:favorites:v1") || "[]");
@@ -522,40 +489,23 @@ function Katalog() {
         eyebrow="OUR CATALOGUE"
         title="KATALOG JERSEY"
         note="Desain jersey sepak bola, futsal, basket, dan e-sport untuk jadi titik awal jersey tim kamu."
-        image="/media/catalogue-hero.png"
+        image="/media/remake/team-hero.webp"
       />
       <section className="light-section">
         <div className="container">
           <SectionHeader
             eyebrow="FEATURED DESIGNS"
-            title="PILIH DESAINNYA. BUAT JADI MILIK TIMMU."
+            title={"PILIH DESAINNYA.\nBUAT JADI\nMILIK TIMMU."}
             note="Pilih referensi, sesuaikan warna, nama, nomor, dan logo tim. Konsultasikan detailnya bersama admin."
           />
-          <div className="featured-grid">
-            {["Pink Rush", "Red Tempo", "Heritage", "Blue Motion"].map((n, i) => (
-              <div key={n}>
-                <img src={`/media/featured-${i + 1}.png`} alt={`Konsep jersey ${n}`} />
-                <b>
-                  INS-0{i + 1} / {n}
-                </b>
-                <a
-                  className="text-link"
-                  href={wa(`Halo Insafi Sports, saya ingin tanya desain ${n}.`)}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Tanya desain →
-                </a>
-              </div>
-            ))}
-          </div>
+          <FeaturedCarousel variant="catalogue" />
         </div>
       </section>
       <section className="light-section library">
         <div className="container">
           <SectionHeader
             eyebrow="DESIGN LIBRARY"
-            title="KUMPULKAN YANG KAMU SUKA, KIRIM SEKALIGUS."
+            title={"KUMPULKAN\nYANG KAMU\nSUKA,\nKIRIM\nSEKALIGUS."}
             note="Tekan ikon hati untuk menyimpan pilihan. Kirim semua desain favoritmu ke admin dalam satu pesan WhatsApp."
           />
           <div className="tabs" role="group" aria-label="Jenis katalog">
@@ -565,7 +515,7 @@ function Katalog() {
                 className={tab === t ? "active" : ""}
                 onClick={() => {
                   setTab(t);
-                  setLimit(8);
+                  setLimit(16);
                 }}
               >
                 {t}
@@ -604,7 +554,13 @@ function Katalog() {
             </button>
           )}
           <div className="selection-bar">
-            <strong>♥ {saved.length} desain dipilih</strong>
+            <button
+              className="selection-count"
+              disabled={!saved.length}
+              onClick={() => setSelectionOpen(true)}
+            >
+              ♥ {saved.length} desain dipilih
+            </button>
             <div>
               {saved.length > 0 && (
                 <button
@@ -635,6 +591,29 @@ function Katalog() {
         title="ADA DESAIN YANG COCOK?"
         note="Kirim pilihan desain, bahan, dan jumlah pesananmu. Admin bantu hitungkan."
       />
+      {selectionOpen && (
+        <Dialog title="Pilihan desain kamu" onClose={() => setSelectionOpen(false)}>
+          <div className="saved-designs">
+            {saved.map((product) => (
+              <div className="saved-design" key={product.id}>
+                <img src={product.image} width="64" height="64" alt="" />
+                <div>
+                  <strong>{product.code}</strong>
+                  <span>{product.name}</span>
+                </div>
+                <button
+                  onClick={() => toggle(product.id)}
+                  aria-label={`Hapus pilihan ${product.name}`}
+                >
+                  Hapus
+                </button>
+              </div>
+            ))}
+          </div>
+          {!saved.length && <p>Pilihan desain sudah kosong.</p>}
+          <ButtonLink href={wa(message)}>Kirim pilihan ke WhatsApp</ButtonLink>
+        </Dialog>
+      )}
       {detail && (
         <Dialog
           title={catalogue.find((p) => p.id === detail)?.name || "Detail desain"}
@@ -670,313 +649,30 @@ function Dialog({
   children: React.ReactNode;
   onClose: () => void;
 }) {
-  const ref = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    const previous = document.activeElement as HTMLElement;
-    ref.current?.focus();
-    const key = (e: KeyboardEvent) => {
-      if (e.key === "Escape") onClose();
-      if (e.key === "Tab" && ref.current) {
-        const items = Array.from(ref.current.querySelectorAll<HTMLElement>("button,a,input"));
-        if (!items.length) return;
-        const first = items[0],
-          last = items[items.length - 1];
-        if (e.shiftKey && document.activeElement === first) {
-          e.preventDefault();
-          last.focus();
-        } else if (!e.shiftKey && document.activeElement === last) {
-          e.preventDefault();
-          first.focus();
-        }
-      }
-    };
-    document.addEventListener("keydown", key);
-    return () => {
-      document.removeEventListener("keydown", key);
-      previous?.focus();
-    };
-  }, [onClose]);
+  const previousFocus = useRef(
+    typeof document === "undefined" ? null : (document.activeElement as HTMLElement),
+  );
   return (
-    <div
-      className="dialog-backdrop"
-      onMouseDown={(e) => {
-        if (e.target === e.currentTarget) onClose();
+    <AccessibleDialog
+      open
+      onOpenChange={(open) => {
+        if (!open) onClose();
       }}
     >
-      <div
-        className="dialog"
-        role="dialog"
-        aria-modal="true"
-        aria-label={title}
-        tabIndex={-1}
-        ref={ref}
+      <DialogContent
+        className="dialog site-dialog"
+        onCloseAutoFocus={(event) => {
+          event.preventDefault();
+          previousFocus.current?.focus();
+        }}
       >
-        <button className="dialog-close" aria-label="Tutup" onClick={onClose}>
-          ×
-        </button>
-        <h2>{title}</h2>
+        <DialogTitle>{title}</DialogTitle>
+        <DialogDescription className="sr-only">
+          Detail pilihan dan gambar Insafi Sports.
+        </DialogDescription>
         {children}
-      </div>
-    </div>
-  );
-}
-function Material() {
-  const [tier, setTier] = useState(0);
-  const [fabric, setFabric] = useState(0);
-  const [zoom, setZoom] = useState(false);
-  const selected = materials[tier];
-  const name = selected.items[fabric];
-  return (
-    <>
-      <Hero
-        eyebrow="MATERIAL GUIDE"
-        title="BAHAN YANG KAMI PAKAI"
-        note="Kenali tekstur dan pilihan bahan sebelum menentukan jersey tim kamu."
-        image="/media/material-hero.png"
-      />
-      <Marquee words={["REGULER", "PREMIUM", "TOP TIER", "MICROCOOL"]} />
-      <section className="light-section">
-        <div className="container">
-          <SectionHeader
-            eyebrow="EXPLORE OUR FABRICS"
-            title="PILIH BAHAN, RASAKAN BEDANYA."
-            note="Pilih kelas bahan, lalu lihat pilihan yang sesuai dengan kebutuhan tim kamu."
-          />
-          <div className="tier-grid">
-            {materials.map((m, i) => (
-              <button
-                key={m.name}
-                className={tier === i ? "active" : ""}
-                onClick={() => {
-                  setTier(i);
-                  setFabric(0);
-                }}
-              >
-                <small>0{i + 1}</small>
-                <b>{m.name}</b>
-                <span>{m.desc}</span>
-              </button>
-            ))}
-          </div>
-          <div className="material-detail">
-            <div>
-              <button
-                className="fabric-image"
-                onClick={() => setZoom(true)}
-                aria-label="Perbesar foto referensi tekstur bahan"
-              >
-                <img src="/media/fabric.png" alt="Referensi visual tekstur bahan" />
-                <span>⌕</span>
-              </button>
-              <div className="fabric-thumbs">
-                {selected.items.map((item, i) => (
-                  <button
-                    key={item}
-                    className={fabric === i ? "active" : ""}
-                    onClick={() => setFabric(i)}
-                  >
-                    <img src="/media/fabric.png" alt="" />
-                    <small>{item}</small>
-                  </button>
-                ))}
-              </div>
-            </div>
-            <div className="fabric-copy">
-              <span className="eyebrow">BAHAN {selected.name.toUpperCase()}</span>
-              <h2>{name.toUpperCase()}</h2>
-              <p>
-                Salah satu pilihan bahan untuk jersey tim. Bandingkan teksturnya dan konsultasikan
-                kebutuhanmu dengan admin.
-              </p>
-              <div className="tags">
-                <span>{selected.name}</span>
-                <span>Jersey custom</span>
-                <span>Pilihan tim</span>
-              </div>
-              <dl>
-                <div>
-                  <dt>Kelas bahan</dt>
-                  <dd>{selected.name}</dd>
-                </div>
-                <div>
-                  <dt>Pilihan aktif</dt>
-                  <dd>{name}</dd>
-                </div>
-                <div>
-                  <dt>Harga</dt>
-                  <dd>Konfirmasi admin</dd>
-                </div>
-              </dl>
-              <ButtonLink
-                href={wa(
-                  `Halo Insafi Sports, saya ingin tanya bahan ${name} pada kelas ${selected.name}. Bisa dibantu?`,
-                )}
-              >
-                Tanya bahan via WhatsApp
-              </ButtonLink>
-            </div>
-          </div>
-        </div>
-      </section>
-      <Cta title="MASIH BINGUNG PILIH BAHAN?" />
-      {zoom && (
-        <Dialog title={`Tekstur ${name}`} onClose={() => setZoom(false)}>
-          <img
-            className="dialog-image"
-            src="/media/fabric.png"
-            alt="Referensi visual tekstur bahan diperbesar"
-          />
-        </Dialog>
-      )}
-    </>
-  );
-}
-function Size() {
-  const [group, setGroup] = useState("Dewasa");
-  const [width, setWidth] = useState("");
-  const [collar, setCollar] = useState(1);
-  const [filter, setFilter] = useState("Semua");
-  const normalized = width.trim().replace(",", ".");
-  const valid = normalized === "" || (/^\d+(?:\.\d+)?$/.test(normalized) && Number(normalized) > 0);
-  return (
-    <>
-      <Hero
-        eyebrow="SIZE GUIDE"
-        title="PANDUAN UKURAN"
-        note="Cara mengukur dan pilih model kerah. Cek dulu sebelum kirim data ukuran tim."
-        image="/media/size-hero.png"
-      />
-      <section className="size-section">
-        <div className="container">
-          <SectionHeader
-            eyebrow="FIND YOUR FIT"
-            title="CARI UKURAN YANG PAS."
-            note="Ukur jersey yang paling nyaman kamu pakai, lalu cocokkan dengan panduan ukuran."
-          />
-          <div className="size-grid">
-            <div className="size-panel">
-              <div className="tabs">
-                {["Dewasa", "Anak"].map((x) => (
-                  <button
-                    className={x === group ? "active" : ""}
-                    onClick={() => setGroup(x)}
-                    key={x}
-                  >
-                    {x}
-                  </button>
-                ))}
-              </div>
-              <div className="size-table">
-                <div>
-                  <b>SIZE</b>
-                  <b>LEBAR</b>
-                  <b>PANJANG</b>
-                  <b>LINGKAR DADA</b>
-                </div>
-                <p>
-                  Tabel ukuran {group.toLowerCase()} sedang dikonfirmasi. Minta ukuran terkini
-                  kepada admin sebelum memesan.
-                </p>
-              </div>
-              <label htmlFor="width">Lebar jersey favoritmu (ketiak ke ketiak)</label>
-              <div className="width-input">
-                <input
-                  id="width"
-                  inputMode="decimal"
-                  value={width}
-                  onChange={(e) => setWidth(e.target.value)}
-                  placeholder="mis. 51"
-                  aria-invalid={!valid}
-                />
-                <span>cm</span>
-              </div>
-              <p aria-live="polite">
-                {!valid
-                  ? "Masukkan angka lebar yang valid."
-                  : width
-                    ? "Kirim hasil ukur ke admin agar ukuran dapat dicocokkan dengan tabel terbaru."
-                    : "Masukkan lebar untuk menyiapkan konsultasi ukuran."}
-              </p>
-            </div>
-            <div className="measure-panel">
-              <div className="shirt-diagram">
-                <span>←──── L ────→</span>
-                <strong>INSAFI</strong>
-                <i>P ↕</i>
-              </div>
-              <h3>CARA MENGUKUR</h3>
-              <p>
-                <b>L</b> · Lebar dari ketiak kiri ke ketiak kanan.
-              </p>
-              <p>
-                <b>P</b> · Panjang dari bahu tertinggi ke ujung bawah jersey.
-              </p>
-              <small>Gunakan jersey yang nyaman dipakai sebagai acuan.</small>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section className="light-section">
-        <div className="container collar-grid">
-          <div>
-            <img
-              className="collar-reference"
-              src="/media/collars.png"
-              alt="Referensi konsep ragam tipe kerah"
-            />
-          </div>
-          <div>
-            <SectionHeader eyebrow="COLLAR OPTIONS" title="KERAHNYA MAU DIPAKAI BUAT APA?" />
-            <p>
-              Pilih model kerah sebagai referensi. Ketersediaan dan detailnya dikonfirmasi admin.
-            </p>
-            <div className="tabs collar-tabs">
-              {["Semua", "Kompetitif", "Kasual", "Formal", "Outdoor", "E-sport"].map((x) => (
-                <button
-                  key={x}
-                  className={filter === x ? "active" : ""}
-                  onClick={() => {
-                    setFilter(x);
-                    setCollar(0);
-                  }}
-                >
-                  {x}
-                </button>
-              ))}
-            </div>
-            {filter === "Semua" ? (
-              <div className="collar-options">
-                {Array.from({ length: 14 }, (_, i) => (
-                  <button
-                    key={i}
-                    className={collar === i + 1 ? "active" : ""}
-                    onClick={() => setCollar(i + 1)}
-                  >
-                    Tipe {i + 1}
-                  </button>
-                ))}
-              </div>
-            ) : (
-              <p className="empty-catalogue">
-                Kategori {filter.toLowerCase()} untuk kerah belum tersedia. Tanya admin untuk
-                pilihan yang sesuai.
-              </p>
-            )}
-            <ButtonLink
-              href={wa(
-                `Halo Insafi Sports, saya ingin konsultasi ukuran${valid && width ? ` (lebar jersey ${width} cm)` : ""}${collar ? ` dan kerah tipe ${collar}` : ` serta kerah untuk ${filter.toLowerCase()}`}.`,
-              )}
-            >
-              Tanya ukuran & kerah ke admin
-            </ButtonLink>
-          </div>
-        </div>
-      </section>
-      <Cta
-        title="BUTUH BANTUAN SOAL UKURAN?"
-        note="Kirim ukuran jersey acuanmu. Admin bantu cek pilihan ukuran tim satu per satu."
-      />
-    </>
+      </DialogContent>
+    </AccessibleDialog>
   );
 }
 function Order() {
@@ -986,14 +682,22 @@ function Order() {
         eyebrow="CARA PESAN"
         title="HOW TO ORDER"
         note="Dari chat pertama sampai jersey tiba di tangan kamu. Begini alur pemesanan di Insafi Sports."
-        image="/media/order-hero.png"
+        image="/media/remake/order-hero.webp"
       />
       <Marquee words={["KONSULTASI", "DESAIN", "DEAL", "PRODUKSI", "KIRIM"]} />
       <section className="light-section">
         <div className="container order-grid">
           <div>
             <span className="eyebrow">8 LANGKAH</span>
-            <h2>DARI CHAT PERTAMA SAMPAI PAKET DI TANGAN.</h2>
+            <h2>
+              DARI CHAT
+              <br />
+              PERTAMA
+              <br />
+              SAMPAI PAKET
+              <br />
+              DI TANGAN.
+            </h2>
             <p>
               Proses jelas dari awal. Mulai dari kebutuhan tim, persetujuan desain, sampai
               pengiriman.
@@ -1017,8 +721,23 @@ function Order() {
           <div className="timeline">
             {orderSteps.map(([name, desc], i) => (
               <article key={name}>
-                <span>{String(i + 1).padStart(2, "0")}</span>
+                <span className="step-icon" aria-hidden="true">
+                  {(() => {
+                    const Icon = [
+                      MessageCircle,
+                      SlidersHorizontal,
+                      ClipboardCheck,
+                      PenTool,
+                      CreditCard,
+                      Scissors,
+                      CheckCheck,
+                      Truck,
+                    ][i];
+                    return <Icon size={18} />;
+                  })()}
+                </span>
                 <div>
+                  <small className="step-number">{String(i + 1).padStart(2, "0")}</small>
                   <h3>{name.toUpperCase()}</h3>
                   <p>{desc}</p>
                 </div>
@@ -1049,11 +768,32 @@ function Portfolio() {
   const [filter, setFilter] = useState("Semua");
   const [limit, setLimit] = useState(18);
   const [active, setActive] = useState<number | null>(null);
-  const items = Array.from({ length: 18 }, (_, i) => ({
+  const items = [
+    ["portfolio-field-01", "Tim burgundy di lapangan", "Di Lapangan", 209 / 276],
+    ["team-hero", "Identitas tim burgundy dan navy", "Di Lapangan", 209 / 134],
+    ["sport-action", "Aksi futsal biru", "Di Lapangan", 209 / 222],
+    ["portfolio-field-03", "Penjaga gawang", "Di Lapangan", 209 / 129],
+    ["portfolio-field-04", "Kebersamaan tim komunitas", "Di Lapangan", 209 / 204],
+    ["portfolio-field-06", "Momen di depan gawang", "Di Lapangan", 209 / 120],
+    ["sport-action", "Gerak di lapangan futsal", "Di Lapangan", 198 / 242],
+    ["portfolio-field-02", "Satu identitas tim", "Di Lapangan", 198 / 126],
+    ["custom-hanging", "Desain jersey custom", "Detail Jersey", 198 / 264],
+    ["team-banner", "Bersama sebagai satu tim", "Di Lapangan", 198 / 120],
+    ["why-detail", "Motif kontur dan jahitan", "Detail Jersey", 198 / 215],
+    ["detail-collar", "Detail kerah dan label", "Detail Jersey", 198 / 118],
+    ["detail-embroidery", "Bordir identitas Insafi", "Detail Jersey", 206 / 260],
+    ["portfolio-field-01", "Komposisi jersey satu tim", "Di Lapangan", 206 / 134],
+    ["timeless", "Kerah klasik", "Detail Jersey", 206 / 240],
+    ["daily", "Warna biru khas tim", "Detail Jersey", 206 / 132],
+    ["portfolio-field-05", "Cerita di lapangan", "Di Lapangan", 206 / 177],
+    ["stylish", "Tekstur dan finishing", "Detail Jersey", 206 / 142],
+  ].map(([asset, name, tag, ratio], i) => ({
     id: `concept-${i + 1}`,
-    image: `/media/portfolio-${String(i + 1).padStart(2, "0")}.png`,
-    name: `Referensi visual ${i + 1}`,
-    tag: [9, 11, 12, 13, 15, 16, 18].includes(i + 1) ? "Detail Jersey" : "Di Lapangan",
+    image: `/media/remake/${asset}.webp`,
+    name: String(name),
+    tag: String(tag),
+    ratio: Number(ratio),
+    createdAt: "2026-11-21",
   }));
   const filtered =
     filter === "Detail Jersey"
@@ -1061,7 +801,7 @@ function Portfolio() {
       : filter === "Di Lapangan"
         ? items.filter((x) => x.tag === "Di Lapangan")
         : filter === "Terbaru"
-          ? []
+          ? [...items].sort((a, b) => b.createdAt.localeCompare(a.createdAt))
           : items;
   const visible = filtered.slice(0, limit);
   const columnSize = Math.ceil(visible.length / 3);
@@ -1069,16 +809,16 @@ function Portfolio() {
     <>
       <Hero
         eyebrow="OUR PORTFOLIO"
-        title="DIPAKAI DI LAPANGAN"
+        title={"DIPAKAI DI\nLAPANGAN"}
         note="Jersey untuk tim dan komunitas. Detail yang dirancang, momen yang dikenang."
-        image="/media/portfolio-hero.png"
+        image="/media/remake/fabric-hero.webp"
       />
       <Marquee words={["FOOTBALL", "FUTSAL", "BASKET", "COMMUNITY"]} />
       <section className="light-section">
         <div className="container">
           <SectionHeader
             eyebrow="ON AND OFF THE FIELD"
-            title="REFERENSI VISUAL INSAFI."
+            title={"INSPIRASI\nUNTUK\nIDENTITAS\nTIMMU."}
             note="Jelajahi pilihan desain dan detail bahan sebagai inspirasi untuk jersey tim kamu."
           />
           <div className="tabs portfolio-tabs">
@@ -1100,7 +840,8 @@ function Portfolio() {
               <div className="portfolio-column" key={column}>
                 {visible.slice(column * columnSize, (column + 1) * columnSize).map((item, i) => (
                   <button
-                    className={`portfolio-item portfolio-height-${(column + i) % 3}`}
+                    className="portfolio-item"
+                    style={{ aspectRatio: item.ratio }}
                     key={item.id}
                     onClick={() => setActive(column * columnSize + i)}
                   >
@@ -1111,17 +852,14 @@ function Portfolio() {
               </div>
             ))}
           </div>
-          {filter === "Terbaru" && (
-            <p className="empty-catalogue">Tanggal dokumentasi belum tersedia untuk diurutkan.</p>
-          )}
           {limit < filtered.length && (
             <button className="load-more" onClick={() => setLimit(limit + 9)}>
               Lihat lebih banyak ↓
             </button>
           )}
           <p className="portfolio-note">
-            Gambar di halaman ini adalah referensi desain. Dokumentasi pekerjaan pelanggan tersedia
-            melalui admin.
+            Foto konsep dibuat untuk menunjukkan inspirasi jersey. Tanyakan dokumentasi pesanan asli
+            kepada admin.
           </p>
           <a className="instagram-link" href={instagram} target="_blank" rel="noopener noreferrer">
             Lihat karya terbaru di Instagram →<br />
@@ -1166,24 +904,59 @@ function About() {
         eyebrow="ABOUT INSAFI"
         title="TENTANG INSAFI"
         note="Custom jersey dari Bandung untuk tim, komunitas, sekolah, dan setiap cerita di lapangan."
-        image="/media/about-hero.png"
+        image="/media/remake/about-hands.webp"
       />
       <section className="about-dark">
         <div className="container">
-          <SectionHeader eyebrow="" title="KENALI INSAFI, MULAI DARI DETAILNYA." />
+          <SectionHeader eyebrow="" title={"KENALI INSAFI,\nMULAI DARI DETAILNYA."} />
           <div className="facts dark-facts">
-            {facts.map(([n, l]) => (
+            {facts.map(([n, l], i) => (
               <div key={n}>
-                <strong>{n}</strong>
-                <span>{l}</span>
+                <span className="fact-label">
+                  {["MINIMUM ORDER", "PILIHAN BAHAN", "CUSTOM JERSEY", "BERBASIS DI"][i]}
+                </span>
+                <strong className="fact-value">{n}</strong>
+                <span className="fact-note">
+                  {
+                    [
+                      "Untuk kebutuhan jersey tim.",
+                      "Reguler sampai Microcool.",
+                      "Desain sesuai identitas tim.",
+                      "Melayani tim dan komunitas.",
+                    ][i]
+                  }
+                </span>
               </div>
             ))}
           </div>
           <div className="story-grid">
-            <img src="/media/detail.png" alt="Detail bahan dan jersey Insafi Sports" />
+            <div className="story-photos">
+              <img
+                className="story-primary"
+                src="/media/remake/detail-embroidery.webp"
+                alt="Detail bordir pada bahan jersey navy"
+                width="1086"
+                height="1448"
+                loading="lazy"
+              />
+              <img
+                className="story-secondary"
+                src="/media/remake/detail-collar.webp"
+                alt="Detail kerah jersey burgundy"
+                width="1086"
+                height="1448"
+                loading="lazy"
+              />
+            </div>
             <div>
               <span className="eyebrow">WHY INSAFI</span>
-              <h2>IDENTITAS TIM, DIPERHATIKAN SAMPAI DETAIL.</h2>
+              <h2>
+                IDENTITAS TIM,
+                <br />
+                DIPERHATIKAN
+                <br />
+                SAMPAI DETAIL.
+              </h2>
               <p>
                 Insafi Sports membantu tim menemukan jersey yang mewakili karakter mereka. Dari
                 pilihan bahan, warna, sampai detail desain, semuanya dibicarakan sejak awal.
@@ -1194,6 +967,16 @@ function About() {
                     <div key={x}>
                       <small>0{i + 1}</small>
                       <b>{x}</b>
+                      <p>
+                        {
+                          [
+                            "Berangkat dari identitas dan kebutuhan tim.",
+                            "Sesuaikan tekstur dan kelas bahan.",
+                            "Perhatikan kerah, jahitan, dan finishing.",
+                            "Spesifikasi dan tahapan dibahas bersama.",
+                          ][i]
+                        }
+                      </p>
                     </div>
                   ),
                 )}
@@ -1205,7 +988,7 @@ function About() {
       </section>
       <section className="light-section">
         <div className="container">
-          <SectionHeader eyebrow="WHAT WE DO" title="SATU PARTNER, BANYAK KEBUTUHAN." />
+          <SectionHeader eyebrow="WHAT WE DO" title={"SATU PARTNER,\nBANYAK KEBUTUHAN."} />
           <div className="service-grid">
             {[
               [
@@ -1232,7 +1015,7 @@ function About() {
                 mewakili identitas mereka.
               </h2>
             </div>
-            <img src="/media/team.png" alt="Ilustrasi konsep apparel tim" />
+            <img src="/media/remake/vision.webp" alt="Ilustrasi konsep apparel tim" />
           </div>
           <span className="eyebrow">OUR VALUES</span>
           <div className="service-grid values-four">
@@ -1266,7 +1049,7 @@ function Contact() {
         eyebrow="HUBUNGI KAMI"
         title="CONTACT US"
         note="Tanya harga, pilih bahan, atau diskusikan desain. Admin Insafi siap bantu."
-        image="/media/contact-hero.png"
+        image="/media/remake/fabric-hero.webp"
       />
       <section className="light-section">
         <div className="container contact-grid">
@@ -1393,15 +1176,15 @@ export function SitePage({ page }: { page: Page }) {
   return (
     <>
       <Header page={page} />
-      <main>
+      <main data-page={page}>
         {page === "home" ? (
           <Home />
         ) : page === "katalog" ? (
           <Katalog />
         ) : page === "material" ? (
-          <Material />
+          <MaterialGuide />
         ) : page === "size" ? (
-          <Size />
+          <SizeGuide />
         ) : page === "order" ? (
           <Order />
         ) : page === "portfolio" ? (

@@ -1,0 +1,108 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "h1": 1,
+      "missing": [],
+      "oldBackgrounds": []
+    },
+    {
+      "route": "/katalog",
+      "status": 200,
+      "h1": 1,
+      "missing": [],
+      "oldBackgrounds": []
+    },
+    {
+      "route": "/material",
+      "status": 200,
+      "h1": 1,
+      "missing": [],
+      "oldBackgrounds": []
+    },
+    {
+      "route": "/size-chart",
+      "status": 200,
+      "h1": 1,
+      "missing": [],
+      "oldBackgrounds": []
+    },
+    {
+      "route": "/how-to-order",
+      "status": 200,
+      "h1": 1,
+      "missing": [],
+      "oldBackgrounds": []
+    },
+    {
+      "route": "/portofolio",
+      "status": 200,
+      "h1": 1,
+      "missing": [],
+      "oldBackgrounds": []
+    },
+    {
+      "route": "/about-us",
+      "status": 200,
+      "h1": 1,
+      "missing": [],
+      "oldBackgrounds": []
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "h1": 1,
+      "missing": [],
+      "oldBackgrounds": []
+    }
+  ],
+  "overflows": [],
+  "interactions": [
+    {
+      "name": "favorites persistence, sanitize IDs, corrupt storage",
+      "pass": true
+    },
+    {
+      "name": "saved selection individual removal, focus trap and persistence",
+      "pass": true
+    },
+    {
+      "name": "catalogue filters and detail Escape focus",
+      "pass": true
+    },
+    {
+      "name": "catalogue shared deep links open matching design and featured kit",
+      "pass": true
+    },
+    {
+      "name": "material atomic reset, individual photos, zoom",
+      "pass": true
+    },
+    {
+      "name": "size decimal comma, invalid, empty, children, collar filter context",
+      "pass": true
+    },
+    {
+      "name": "contact preview equals WhatsApp composition without outgoing submission",
+      "pass": true
+    },
+    {
+      "name": "desktop carousel and order stack buttons + keyboard",
+      "pass": true
+    },
+    {
+      "name": "portfolio filter and lightbox multiple next, Escape, focus return",
+      "pass": true
+    },
+    {
+      "name": "mobile navigation Escape and route close",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "viewportWidths": [360, 390, 768, 1024, 1440],
+  "viewportChecks": 40,
+  "date": "2026-11-21",
+  "environment": "local Chromium / development server"
+}

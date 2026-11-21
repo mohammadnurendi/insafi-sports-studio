@@ -1,15 +1,14 @@
 # Isu dan data terbuka
 
-| Item | Status implementasi dan dampak |
-| --- | --- |
-| Ukuran dewasa dan anak | Data ukuran dalam PNG hanya referensi. Tabel produksi dan rekomendasi otomatis ditahan. Input lebar divalidasi dan dibawa ke konsultasi admin. |
-| 14 tipe kerah | Poster dan kode konsep tersedia. Ketersediaan, tag kategori, serta biaya belum disahkan. Filter selain Semua menampilkan keadaan kosong dan mengarahkan konsultasi. |
-| Kategori Pilihan Motif | Belum ada aset/data motif yang berdiri sendiri. Tab menampilkan keadaan kosong. |
-| Material | Nama kelas dan bahan memakai data existing. Foto tekstur individual dan spesifikasi terverifikasi belum tersedia. Satu crop referensi tekstur digunakan sementara. |
-| Foto portofolio dan editorial | Foto diambil hanya dari area fotografis PNG final dan ditampilkan sebagai referensi visual. Belum merupakan bukti pekerjaan atau staf Insafi. Ganti dengan foto asli sebelum mengklaim hasil pelanggan. |
-| Foto kategori dan hero subhalaman | Crop dari referensi PNG beresolusi terbatas. Siapkan foto standalone asli untuk ketajaman yang lebih tinggi. |
-| MOQ, nomor WhatsApp, Instagram, kota, dan ketersediaan bahan | Mengikuti data yang teramati pada website existing dan handoff. Konfirmasi ulang sebelum produksi. |
-| Harga, pembayaran, waktu produksi, alamat lengkap | Data final belum tersedia. Aplikasi mengarahkan pertanyaan ke admin tanpa menampilkan angka atau alamat yang dibuat-buat. |
-| Penanda Terbaru portofolio | Tanggal foto tidak tersedia, sehingga tab Terbaru menampilkan keadaan kosong. |
+Diperbarui 21 November 2026.
 
-Referensi dan instruksi di `design-handoff/` disimpan bersama source untuk audit. Deployment produksi dan domain belum diubah.
+| Item                                              | Status implementasi dan dampak                                                                                                                                                                                                       |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Ukuran dewasa dan anak                            | Angka produksi belum disahkan. Tabel dewasa menampilkan tanda kosong, state anak menjelaskan data belum tersedia. Input lebar menerima koma desimal dan mengarahkan konsultasi ukuran. Rekomendasi otomatis menunggu tabel final.    |
+| 14 tipe kerah                                     | Diagram dan filter konsep sudah tersedia. Ketersediaan, klasifikasi produksi, dan biaya tetap dikonfirmasi admin.                                                                                                                    |
+| Material                                          | Enam tekstur ilustratif baru tersedia dengan foto berbeda. Foto ini merupakan konsep visual; gramasi dan spesifikasi teknis tidak diklaim terverifikasi.                                                                             |
+| Foto portofolio dan editorial                     | Aset standalone baru, dibuat dengan ImageGen dan logo resmi. Tidak diklaim sebagai bukti pekerjaan pelanggan atau staf Insafi. Portofolio diberi keterangan inspirasi konsep. Foto asli pesanan dapat menggantikannya saat tersedia. |
+| Tanggal portofolio                                | Filter Terbaru memakai tanggal pembuatan aset konsep, bukan tanggal pesanan pelanggan.                                                                                                                                               |
+| Harga, pembayaran, waktu produksi, alamat lengkap | Mengikuti konsultasi admin tanpa angka atau alamat yang dibuat-buat. MOQ, kota, WhatsApp, Instagram, kelas/nama bahan mempertahankan informasi existing.                                                                             |
+
+Keterbatasan crop beresolusi rendah, motif kosong, satu tekstur untuk semua kain, carousel dekoratif, serta navigasi modal/mobile sudah diselesaikan pada remake ini. Font terdekat telah disetujui user. Semua delapan halaman dapat dijalankan dan diuji.
