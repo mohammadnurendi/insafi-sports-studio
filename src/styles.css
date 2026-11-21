@@ -1342,6 +1342,13 @@ main[data-page="katalog"] .page-hero + .light-section .section-head p {
   border-collapse: collapse;
   text-align: center;
 }
+.production-size-table caption {
+  padding-bottom: 14px;
+  color: #c0cac3;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: left;
+}
 .production-size-table th {
   padding: 14px 4px;
   border-bottom: 1px solid #59645c;
