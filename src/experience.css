@@ -401,3 +401,58 @@ main h1[tabindex="-1"]:focus {
   letter-spacing: -0.04em;
   margin-bottom: 0;
 }
+
+.collar-compact .collar-guide-layout {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+}
+.collar-choice-sheet {
+  padding: 24px;
+  background: #e7ede7;
+  border-radius: 14px;
+  min-width: 0;
+}
+.collar-choice-sheet > h3 {
+  font-size: 24px;
+  margin: 12px 0 24px;
+}
+.collar-compact .collar-guide-options {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 9px;
+}
+.collar-compact .collar-guide-options > button > span {
+  justify-content: center;
+  padding: 9px 3px;
+  font-size: 10px;
+  min-height: 0;
+}
+.collar-compact .collar-guide-preview > h2 {
+  font-size: clamp(28px, 3.2vw, 46px);
+  line-height: 1.02;
+  margin: 14px 0 24px;
+}
+.collar-preview-link {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  min-height: 44px;
+}
+@media (max-width: 680px) {
+  .collar-compact .collar-guide-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .collar-choice-sheet {
+    padding: 18px;
+  }
+  .collar-compact .collar-guide-options {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .collar-compact .collar-guide-options > button > span {
+    font-size: 11px;
+    min-height: 32px;
+  }
+  .collar-compact .collar-guide-preview {
+    position: static;
+  }
+}
