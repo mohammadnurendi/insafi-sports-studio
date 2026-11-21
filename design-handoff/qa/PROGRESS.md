@@ -1,5 +1,14 @@
 # Progress implementasi
 
+## Tabel ukuran terkonfirmasi
+
+21 November 2026 — branch `feat/confirmed-size-chart`.
+
+- User mengirim panduan ukuran dan mengonfirmasi baris terakhir anak XXL/2XL = 47 × 64 cm.
+- Tabel kosong diganti enam baris Dewasa dan enam baris Anak, dengan lebar/panjang dalam cm serta toleransi jahit ±1–2 cm.
+- Hanya ukuran yang tercantum pada panduan dipublikasikan. Fixture mockup lama tetap diarsipkan tanpa dipakai sebagai data produksi.
+- Layout, hero yang disetujui, dan revisi campuran foto tetap dipertahankan. Sumber angka dicatat di `docs/11-CONFIRMED-SIZE-CHART.md`.
+
 ## Tekstur dan campuran aset hero
 
 21 November 2026 — branch `feat/fabric-texture-samples`.

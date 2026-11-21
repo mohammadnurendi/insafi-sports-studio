@@ -1,5 +1,6 @@
 import { useId, useState } from "react";
 import logoIcon from "@/assets/logo-icon.png";
+import { sizeCharts, type SizeGroup } from "@/lib/size-chart";
 
 const collarReferences = [
   { number: 1, category: "Kompetitif", style: "round" },
@@ -190,7 +191,7 @@ function JerseyMeasurement() {
 }
 
 export function SizeGuide() {
-  const [group, setGroup] = useState("Dewasa");
+  const [group, setGroup] = useState<SizeGroup>("Dewasa");
   const [width, setWidth] = useState("");
   const [selectedCollar, setSelectedCollar] = useState(3);
   const [filter, setFilter] = useState("Semua");
@@ -201,7 +202,7 @@ export function SizeGuide() {
   const resultMessage = !validWidth
     ? "Masukkan angka lebar yang valid, misalnya 51 atau 51,5."
     : hasWidth
-      ? `Lebar acuan ${normalizedWidth} cm siap dikonsultasikan. Admin akan mencocokkan dengan tabel ukuran terbaru.`
+      ? `Lebar acuan ${normalizedWidth} cm siap dikonsultasikan. Cocokkan dengan tabel ${group.toLowerCase()} di atas, lalu diskusikan pilihanmu dengan admin.`
       : "Masukkan lebar jersey acuanmu untuk menyiapkan konsultasi ukuran.";
   const visibleCollars = collarReferences.filter(
     (collar) => filter === "Semua" || collar.category === filter,
@@ -243,7 +244,7 @@ export function SizeGuide() {
           <div className="size-grid">
             <div className="size-panel">
               <div className="tabs" role="group" aria-label="Kelompok ukuran">
-                {["Dewasa", "Anak"].map((item) => (
+                {(["Dewasa", "Anak"] as const).map((item) => (
                   <button
                     key={item}
                     type="button"
@@ -257,37 +258,27 @@ export function SizeGuide() {
               </div>
               <div className="size-table">
                 <table className="production-size-table">
+                  <caption>Ukuran {group.toLowerCase()} · satuan cm</caption>
                   <thead>
                     <tr>
                       <th scope="col">SIZE</th>
                       <th scope="col">LEBAR</th>
                       <th scope="col">PANJANG</th>
-                      <th scope="col">LINGKAR DADA</th>
                     </tr>
                   </thead>
                   <tbody>
-                    {group === "Dewasa" ? (
-                      ["S", "M", "L", "XL", "XXL", "3XL", "4XL", "5XL"].map((size) => (
-                        <tr key={size}>
-                          <th scope="row">{size}</th>
-                          <td>—</td>
-                          <td>—</td>
-                          <td>—</td>
-                        </tr>
-                      ))
-                    ) : (
-                      <tr>
-                        <td className="children-size-unavailable" colSpan={4}>
-                          Minta panduan ukuran anak sesuai kebutuhan tim kepada admin.
-                        </td>
+                    {sizeCharts[group].map((row) => (
+                      <tr key={row.size}>
+                        <th scope="row">{row.size}</th>
+                        <td>{row.width} cm</td>
+                        <td>{row.length} cm</td>
                       </tr>
-                    )}
+                    ))}
                   </tbody>
                 </table>
               </div>
               <p className="size-data-note" id="size-data-note">
-                Angka ukuran {group.toLowerCase()} dikonfirmasi langsung oleh admin sebelum
-                pemesanan.
+                Toleransi jahit ±1–2 cm. Untuk ukuran di luar tabel, konsultasikan dengan admin.
               </p>
               <label htmlFor="width">Lebar jersey favoritmu (ketiak ke ketiak)</label>
               <div className="width-input">
