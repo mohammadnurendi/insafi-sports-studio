@@ -1,5 +1,6 @@
 import { products as existingProducts } from "./insafi-data";
 import { expandedDesigns, expandedMotifs } from "./expanded-collection";
+import { additionalKits } from "./complete-kits";
 
 export type CatalogueKind = "Pilihan Desain" | "Pilihan Motif" | "Produk Jadi";
 
@@ -14,6 +15,7 @@ export type CatalogueProduct = {
   palette?: string[];
   pairedId?: string;
   vectorFile?: string;
+  fullKit?: boolean;
 };
 
 export const featuredProducts = [
@@ -76,6 +78,14 @@ const motifNames = [
 
 // Generated designs are consultation references. Existing source product IDs stay stable for saved selections.
 export const catalogue: CatalogueProduct[] = [
+  ...featuredProducts.map((product): CatalogueProduct => ({
+    ...product,
+    kind: "Pilihan Desain",
+    fullKit: true,
+    description:
+      "Set baju dan celana dengan tampilan depan–belakang. Warna, nama, nomor, serta logo tim dapat disesuaikan bersama admin.",
+  })),
+  ...additionalKits,
   ...expandedDesigns,
   ...designNames.map((name, index): CatalogueProduct => ({
     id: `d-${String(index + 1).padStart(2, "0")}`,
@@ -92,7 +102,6 @@ export const catalogue: CatalogueProduct[] = [
     kind: "Pilihan Motif",
     image: `/media/remake/motifs/motif-${String(index + 1).padStart(2, "0")}.webp`,
   })),
-  ...featuredProducts.map((product): CatalogueProduct => ({ ...product, kind: "Pilihan Desain" })),
   ...existingProducts
     .filter((product) => product.gallery?.length)
     .map((product, index): CatalogueProduct => ({

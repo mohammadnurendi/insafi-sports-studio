@@ -14,7 +14,7 @@ import { HomeOverview } from "./HomeOverview";
 import { PriceGuide } from "./PriceGuide";
 import { LogoGuide } from "./LogoGuide";
 import { productPhotos, productGallery } from "@/lib/product-photos";
-import { mixedFeaturedProducts } from "@/lib/featured-selection";
+import { catalogueFeaturedProducts } from "@/lib/featured-selection";
 import { pageHeroImages } from "@/lib/hero-images";
 import { startingJerseyPriceLabel } from "@/lib/quotation";
 import { Marquee } from "./Marquee";
@@ -334,6 +334,7 @@ function Home() {
 }
 function Katalog() {
   const [tab, setTab] = useState("Pilihan Desain");
+  const [designType, setDesignType] = useState("all");
   const [limit, setLimit] = useState(16);
   const [favorites, setFavorites] = useState<string[]>([]);
   const [detail, setDetail] = useState<string | null>(null);
@@ -343,9 +344,11 @@ function Katalog() {
     const selectedId = params.get("desain");
     if (params.get("jenis") === "motif") setTab("Pilihan Motif");
     if (params.get("jenis") === "produk") setTab("Produk Jadi");
+    if (params.get("jenis") === "set") setDesignType("kit");
     const selectedProduct = catalogue.find((product) => product.id === selectedId);
     if (selectedProduct) {
       setTab(selectedProduct.kind);
+      setDesignType(selectedProduct.fullKit ? "kit" : "all");
       setDetail(selectedProduct.id);
     }
   }, []);
@@ -374,8 +377,11 @@ function Katalog() {
       }
       return next;
     });
-  const visible = catalogue.filter((p) => p.kind === tab).slice(0, limit);
-  const categoryTotal = catalogue.filter((p) => p.kind === tab).length;
+  const matchingProducts = catalogue.filter(
+    (p) => p.kind === tab && (tab !== "Pilihan Desain" || designType === "all" || p.fullKit),
+  );
+  const visible = matchingProducts.slice(0, limit);
+  const categoryTotal = matchingProducts.length;
   const selectedDesign = catalogue.find((p) => p.id === detail);
   const pairedDesign = catalogue.find((p) => p.id === selectedDesign?.pairedId);
   const saved = catalogue.filter((p) => favorites.includes(p.id));
@@ -397,7 +403,7 @@ function Katalog() {
             title={"PILIH DESAINNYA.\nBUAT JADI\nMILIK TIMMU."}
             note="Pilih referensi, sesuaikan warna, nama, nomor, dan logo tim. Konsultasikan detailnya bersama admin."
           />
-          <FeaturedCarousel variant="catalogue" products={mixedFeaturedProducts} />
+          <FeaturedCarousel variant="catalogue" products={catalogueFeaturedProducts} />
         </div>
       </section>
       <section className="light-section library" id="pilihan-desain">
@@ -425,9 +431,38 @@ function Katalog() {
               </button>
             ))}
           </div>
+          {tab === "Pilihan Desain" && (
+            <div
+              className="catalogue-design-types"
+              role="group"
+              aria-label="Tampilan pilihan desain"
+            >
+              <button
+                aria-pressed={designType === "all"}
+                onClick={() => {
+                  setDesignType("all");
+                  setLimit(16);
+                }}
+              >
+                Semua desain
+              </button>
+              <button
+                aria-pressed={designType === "kit"}
+                onClick={() => {
+                  setDesignType("kit");
+                  setLimit(16);
+                }}
+              >
+                Set baju + celana <span>{catalogue.filter((p) => p.fullKit).length}</span>
+              </button>
+            </div>
+          )}
           <p className="catalogue-status" aria-live="polite">
-            {visible.length} dari {categoryTotal} {tab.toLowerCase()}. Warna, nama, nomor, dan logo
-            bisa disesuaikan.
+            {visible.length} dari {categoryTotal}{" "}
+            {tab === "Pilihan Desain" && designType === "kit"
+              ? "set baju + celana"
+              : tab.toLowerCase()}
+            . Warna, nama, nomor, dan logo bisa disesuaikan.
           </p>
           <div className="catalogue-grid">
             {visible.map((p) => (
@@ -472,7 +507,7 @@ function Katalog() {
               Contoh motif terpisah sedang disiapkan. Konsultasikan referensi motif dengan admin.
             </p>
           )}
-          {limit < catalogue.filter((p) => p.kind === tab).length && (
+          {limit < matchingProducts.length && (
             <button className="load-more" onClick={() => setLimit(limit + 8)}>
               Tampilkan lebih banyak ↓
             </button>

@@ -1,0 +1,210 @@
+{
+  "base": "http://127.0.0.1:3200",
+  "tests": [
+    {
+      "name": "24 new kit assets and four original kit photographs are intact",
+      "pass": true
+    },
+    {
+      "name": "INS-01 through INS-16 appear in exact order and kit-only filter has 16 entries",
+      "pass": true
+    },
+    {
+      "name": "44 designs and all prior motifs/products remain reachable",
+      "pass": true
+    },
+    {
+      "name": "All 12 new direct kit links show full-resolution front/back set descriptions and matching admin codes",
+      "pass": true
+    },
+    {
+      "name": "New kit favorites persist and saved WhatsApp selection identifies the complete kit",
+      "pass": true
+    },
+    {
+      "name": "Featured carousel contains 28 single-shirt designs with correct first four and working arrows/keyboard",
+      "pass": true
+    },
+    {
+      "name": "Home approved mixed carousel and existing design/motif links remain usable",
+      "pass": true
+    }
+  ],
+  "responsive": [
+    {
+      "width": 320,
+      "page": "Katalog",
+      "kitCount": 16,
+      "featuredSingleShirtCount": 28,
+      "dialog": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "page": "Katalog",
+      "kitCount": 16,
+      "featuredSingleShirtCount": 28,
+      "dialog": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "page": "Katalog",
+      "kitCount": 16,
+      "featuredSingleShirtCount": 28,
+      "dialog": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "page": "Katalog",
+      "kitCount": 16,
+      "featuredSingleShirtCount": 28,
+      "dialog": true,
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "assets": [
+    {
+      "path": "public/media/complete-kits/ins-05.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-05.preview.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-06.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-06.preview.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-07.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-07.preview.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-08.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-08.preview.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-09.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-09.preview.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-10.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-10.preview.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-11.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-11.preview.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-12.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-12.preview.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-13.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-13.preview.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-14.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-14.preview.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-15.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-15.preview.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-16.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/complete-kits/ins-16.preview.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/remake/products/featured-1.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/remake/products/featured-2.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/remake/products/featured-3.webp",
+      "status": 200,
+      "hashMatches": true
+    },
+    {
+      "path": "public/media/remake/products/featured-4.webp",
+      "status": 200,
+      "hashMatches": true
+    }
+  ]
+}
