@@ -1,0 +1,342 @@
+{
+  "base": "http://127.0.0.1:3200",
+  "tests": [
+    {
+      "name": "All 48 new image/vector exports return valid assets",
+      "pass": true
+    },
+    {
+      "name": "32 designs, pagination, names and complete image previews",
+      "pass": true
+    },
+    {
+      "name": "Favorites persist and selections carry stable design links to admin",
+      "pass": true
+    },
+    {
+      "name": "Paired jersey/motif preview, real SVG download and matching admin CTA",
+      "pass": true
+    },
+    {
+      "name": "All 18 motifs accessible; both old and new direct design links work",
+      "pass": true
+    },
+    {
+      "name": "28 gallery photos, 24 details, all original products retained",
+      "pass": true
+    },
+    {
+      "name": "All eight inner-page hero photographs open full size and restore focus",
+      "pass": true
+    },
+    {
+      "name": "Home shows six detail previews and opens the requested hero photograph",
+      "pass": true
+    }
+  ],
+  "responsive": [
+    {
+      "path": "/",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "/katalog",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "/portofolio",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "/katalog",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "/portofolio",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "/katalog",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "/portofolio",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "/katalog",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "/portofolio",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "assets": [
+    {
+      "path": "public/media/collection-2026/cobalt-atlas.webp",
+      "status": 200,
+      "bytes": 380848
+    },
+    {
+      "path": "public/media/collection-2026/cobalt-atlas.preview.webp",
+      "status": 200,
+      "bytes": 58980
+    },
+    {
+      "path": "public/media/collection-2026/ivory-racing.webp",
+      "status": 200,
+      "bytes": 236802
+    },
+    {
+      "path": "public/media/collection-2026/ivory-racing.preview.webp",
+      "status": 200,
+      "bytes": 26760
+    },
+    {
+      "path": "public/media/collection-2026/burgundy-pulse.webp",
+      "status": 200,
+      "bytes": 286050
+    },
+    {
+      "path": "public/media/collection-2026/burgundy-pulse.preview.webp",
+      "status": 200,
+      "bytes": 42122
+    },
+    {
+      "path": "public/media/collection-2026/graphite-volt.webp",
+      "status": 200,
+      "bytes": 274988
+    },
+    {
+      "path": "public/media/collection-2026/graphite-volt.preview.webp",
+      "status": 200,
+      "bytes": 37902
+    },
+    {
+      "path": "public/media/collection-2026/teal-current.webp",
+      "status": 200,
+      "bytes": 339446
+    },
+    {
+      "path": "public/media/collection-2026/teal-current.preview.webp",
+      "status": 200,
+      "bytes": 59390
+    },
+    {
+      "path": "public/media/collection-2026/sand-grid.webp",
+      "status": 200,
+      "bytes": 341054
+    },
+    {
+      "path": "public/media/collection-2026/sand-grid.preview.webp",
+      "status": 200,
+      "bytes": 47034
+    },
+    {
+      "path": "public/media/collection-2026/scarlet-chevron.webp",
+      "status": 200,
+      "bytes": 274448
+    },
+    {
+      "path": "public/media/collection-2026/scarlet-chevron.preview.webp",
+      "status": 200,
+      "bytes": 50846
+    },
+    {
+      "path": "public/media/collection-2026/indigo-pixel.webp",
+      "status": 200,
+      "bytes": 253094
+    },
+    {
+      "path": "public/media/collection-2026/indigo-pixel.preview.webp",
+      "status": 200,
+      "bytes": 34332
+    },
+    {
+      "path": "public/media/collection-2026/forest-pinstripe.webp",
+      "status": 200,
+      "bytes": 277356
+    },
+    {
+      "path": "public/media/collection-2026/forest-pinstripe.preview.webp",
+      "status": 200,
+      "bytes": 44560
+    },
+    {
+      "path": "public/media/collection-2026/sky-halftone.webp",
+      "status": 200,
+      "bytes": 409608
+    },
+    {
+      "path": "public/media/collection-2026/sky-halftone.preview.webp",
+      "status": 200,
+      "bytes": 101710
+    },
+    {
+      "path": "public/media/collection-2026/plum-geo.webp",
+      "status": 200,
+      "bytes": 346588
+    },
+    {
+      "path": "public/media/collection-2026/plum-geo.preview.webp",
+      "status": 200,
+      "bytes": 64666
+    },
+    {
+      "path": "public/media/collection-2026/copper-sash.webp",
+      "status": 200,
+      "bytes": 298256
+    },
+    {
+      "path": "public/media/collection-2026/copper-sash.preview.webp",
+      "status": 200,
+      "bytes": 41152
+    },
+    {
+      "path": "public/media/jersey-details/raised-silicone.webp",
+      "status": 200,
+      "bytes": 451808
+    },
+    {
+      "path": "public/media/jersey-details/raised-silicone.preview.webp",
+      "status": 200,
+      "bytes": 169346
+    },
+    {
+      "path": "public/media/jersey-details/dtf-ivory.webp",
+      "status": 200,
+      "bytes": 548684
+    },
+    {
+      "path": "public/media/jersey-details/dtf-ivory.preview.webp",
+      "status": 200,
+      "bytes": 202418
+    },
+    {
+      "path": "public/media/jersey-details/sublimation-contour.webp",
+      "status": 200,
+      "bytes": 873934
+    },
+    {
+      "path": "public/media/jersey-details/sublimation-contour.preview.webp",
+      "status": 200,
+      "bytes": 349502
+    },
+    {
+      "path": "public/media/jersey-details/embroidered-gold.webp",
+      "status": 200,
+      "bytes": 622926
+    },
+    {
+      "path": "public/media/jersey-details/embroidered-gold.preview.webp",
+      "status": 200,
+      "bytes": 243992
+    },
+    {
+      "path": "public/media/jersey-details/woven-label.webp",
+      "status": 200,
+      "bytes": 699620
+    },
+    {
+      "path": "public/media/jersey-details/woven-label.preview.webp",
+      "status": 200,
+      "bytes": 285270
+    },
+    {
+      "path": "public/media/jersey-details/flatlock-panel.webp",
+      "status": 200,
+      "bytes": 668424
+    },
+    {
+      "path": "public/media/jersey-details/flatlock-panel.preview.webp",
+      "status": 200,
+      "bytes": 267112
+    },
+    {
+      "path": "public/media/collection-2026/motifs/cobalt-atlas.svg",
+      "status": 200,
+      "bytes": 85829
+    },
+    {
+      "path": "public/media/collection-2026/motifs/ivory-racing.svg",
+      "status": 200,
+      "bytes": 334
+    },
+    {
+      "path": "public/media/collection-2026/motifs/burgundy-pulse.svg",
+      "status": 200,
+      "bytes": 2380
+    },
+    {
+      "path": "public/media/collection-2026/motifs/graphite-volt.svg",
+      "status": 200,
+      "bytes": 346
+    },
+    {
+      "path": "public/media/collection-2026/motifs/teal-current.svg",
+      "status": 200,
+      "bytes": 923
+    },
+    {
+      "path": "public/media/collection-2026/motifs/sand-grid.svg",
+      "status": 200,
+      "bytes": 454
+    },
+    {
+      "path": "public/media/collection-2026/motifs/scarlet-chevron.svg",
+      "status": 200,
+      "bytes": 362
+    },
+    {
+      "path": "public/media/collection-2026/motifs/indigo-pixel.svg",
+      "status": 200,
+      "bytes": 6397
+    },
+    {
+      "path": "public/media/collection-2026/motifs/forest-pinstripe.svg",
+      "status": 200,
+      "bytes": 565
+    },
+    {
+      "path": "public/media/collection-2026/motifs/sky-halftone.svg",
+      "status": 200,
+      "bytes": 35264
+    },
+    {
+      "path": "public/media/collection-2026/motifs/plum-geo.svg",
+      "status": 200,
+      "bytes": 411
+    },
+    {
+      "path": "public/media/collection-2026/motifs/copper-sash.svg",
+      "status": 200,
+      "bytes": 350
+    }
+  ]
+}

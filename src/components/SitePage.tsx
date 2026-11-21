@@ -333,13 +333,16 @@ function Home() {
   );
 }
 function Katalog() {
-  const [tab, setTab] = useState("Produk Jadi");
+  const [tab, setTab] = useState("Pilihan Desain");
   const [limit, setLimit] = useState(16);
   const [favorites, setFavorites] = useState<string[]>([]);
   const [detail, setDetail] = useState<string | null>(null);
   const [selectionOpen, setSelectionOpen] = useState(false);
   useEffect(() => {
-    const selectedId = new URLSearchParams(window.location.search).get("desain");
+    const params = new URLSearchParams(window.location.search);
+    const selectedId = params.get("desain");
+    if (params.get("jenis") === "motif") setTab("Pilihan Motif");
+    if (params.get("jenis") === "produk") setTab("Produk Jadi");
     const selectedProduct = catalogue.find((product) => product.id === selectedId);
     if (selectedProduct) {
       setTab(selectedProduct.kind);
@@ -372,6 +375,9 @@ function Katalog() {
       return next;
     });
   const visible = catalogue.filter((p) => p.kind === tab).slice(0, limit);
+  const categoryTotal = catalogue.filter((p) => p.kind === tab).length;
+  const selectedDesign = catalogue.find((p) => p.id === detail);
+  const pairedDesign = catalogue.find((p) => p.id === selectedDesign?.pairedId);
   const saved = catalogue.filter((p) => favorites.includes(p.id));
   const message = saved.length
     ? `Halo Insafi Sports, saya tertarik dengan ${saved.length} pilihan desain:\n\n${saved.map((p, i) => `${i + 1}. ${p.code} — ${p.name}\n${typeof window === "undefined" ? "https://www.insafisports.com" : window.location.origin}/katalog?desain=${p.id}`).join("\n\n")}\n\nMohon info bahan dan estimasi harganya.`
@@ -394,7 +400,7 @@ function Katalog() {
           <FeaturedCarousel variant="catalogue" products={mixedFeaturedProducts} />
         </div>
       </section>
-      <section className="light-section library">
+      <section className="light-section library" id="pilihan-desain">
         <div className="container">
           <SectionHeader
             eyebrow="DESIGN LIBRARY"
@@ -406,20 +412,40 @@ function Katalog() {
               <button
                 key={t}
                 className={tab === t ? "active" : ""}
+                aria-pressed={tab === t}
                 onClick={() => {
                   setTab(t);
                   setLimit(16);
                 }}
               >
                 {t}
+                <span className="catalogue-tab-count">
+                  {catalogue.filter((p) => p.kind === t).length}
+                </span>
               </button>
             ))}
           </div>
+          <p className="catalogue-status" aria-live="polite">
+            {visible.length} dari {categoryTotal} {tab.toLowerCase()}. Warna, nama, nomor, dan logo
+            bisa disesuaikan.
+          </p>
           <div className="catalogue-grid">
             {visible.map((p) => (
               <article key={p.id} id={p.id}>
                 <div className="catalogue-image">
-                  <img src={p.image} alt={`Referensi ${p.name}`} loading="lazy" />
+                  <button
+                    className="catalogue-preview"
+                    onClick={() => setDetail(p.id)}
+                    aria-label={`Perbesar ${p.name}`}
+                  >
+                    <img
+                      src={p.image}
+                      alt={`Referensi ${p.name}`}
+                      width="800"
+                      height="800"
+                      loading="lazy"
+                    />
+                  </button>
                   <button
                     aria-label={`${favorites.includes(p.id) ? "Hapus" : "Simpan"} ${p.name}`}
                     aria-pressed={favorites.includes(p.id)}
@@ -430,8 +456,13 @@ function Katalog() {
                   </button>
                 </div>
                 <div className="catalogue-caption">
-                  <b>{p.code}</b>
-                  <button onClick={() => setDetail(p.id)}>Lihat detail</button>
+                  <div>
+                    <b>{p.code}</b>
+                    <h3>{p.name}</h3>
+                  </div>
+                  <button onClick={() => setDetail(p.id)} aria-label={`Lihat detail ${p.name}`}>
+                    Lihat detail
+                  </button>
                 </div>
               </article>
             ))}
@@ -507,26 +538,60 @@ function Katalog() {
           <ButtonLink href={wa(message)}>Kirim pilihan ke WhatsApp</ButtonLink>
         </Dialog>
       )}
-      {detail && (
-        <Dialog
-          title={catalogue.find((p) => p.id === detail)?.name || "Detail desain"}
-          onClose={() => setDetail(null)}
-        >
+      {selectedDesign && (
+        <Dialog title={selectedDesign.name} onClose={() => setDetail(null)}>
           <img
             className="dialog-image"
-            src={catalogue.find((p) => p.id === detail)?.image}
-            alt="Tampilan depan desain"
+            src={selectedDesign.fullImage || selectedDesign.image}
+            alt={`${selectedDesign.kind}: ${selectedDesign.name}`}
           />
-          <p>
-            Referensi tampak depan. Tampak belakang dan detail akhir dapat dikonsultasikan dengan
-            admin.
+          <p className="catalogue-detail-code">
+            {selectedDesign.code} · {selectedDesign.kind}
           </p>
+          <p>
+            {selectedDesign.description ||
+              (selectedDesign.kind === "Pilihan Motif"
+                ? "Pilihan motif untuk dikembangkan pada jersey tim. Warna, skala, dan penempatan bisa dikonsultasikan dengan admin."
+                : "Referensi tampak depan. Tampak belakang dan detail akhir dapat dikonsultasikan dengan admin.")}
+          </p>
+          {selectedDesign.palette && (
+            <div className="catalogue-palette" aria-label="Palet warna desain">
+              {selectedDesign.palette.map((color) => (
+                <span key={color} style={{ backgroundColor: color }} title={color} />
+              ))}
+              <span>Warna dapat disesuaikan</span>
+            </div>
+          )}
+          <div className="catalogue-detail-actions">
+            {pairedDesign && (
+              <button className="pill" onClick={() => setDetail(pairedDesign.id)}>
+                {selectedDesign.kind === "Pilihan Motif" ? "Lihat contoh jersey" : "Lihat motifnya"}{" "}
+                ↗
+              </button>
+            )}
+            {selectedDesign.vectorFile && (
+              <a
+                className="pill"
+                href={selectedDesign.vectorFile}
+                download={`${selectedDesign.code}-${selectedDesign.name}.svg`}
+              >
+                Unduh motif SVG ↓
+              </a>
+            )}
+            <button
+              className="pill"
+              onClick={() => toggle(selectedDesign.id)}
+              aria-pressed={favorites.includes(selectedDesign.id)}
+            >
+              {favorites.includes(selectedDesign.id) ? "♥ Tersimpan" : "♡ Simpan pilihan"}
+            </button>
+          </div>
           <ButtonLink
             href={wa(
-              `Halo Insafi Sports, saya ingin tanya desain ${catalogue.find((p) => p.id === detail)?.code}.`,
+              `Halo Insafi Sports, saya ingin memakai ${selectedDesign.kind.toLowerCase()} ${selectedDesign.code} — ${selectedDesign.name}. Bisa dibantu menyesuaikan warna, logo, nama, dan nomor tim?\n${typeof window === "undefined" ? "https://insafisports.vercel.app" : window.location.origin}/katalog?desain=${selectedDesign.id}`,
             )}
           >
-            Tanya desain
+            Pakai pilihan ini · Chat admin
           </ButtonLink>
         </Dialog>
       )}
@@ -661,17 +726,27 @@ function Portfolio() {
   const [filter, setFilter] = useState("Semua");
   const [limit, setLimit] = useState(18);
   const [active, setActive] = useState<number | null>(null);
+  const [requestedPhoto, setRequestedPhoto] = useState<number | null>(null);
   const items = productGallery;
   useEffect(() => {
     const photoId = new URLSearchParams(window.location.search).get("foto");
     const index = productGallery.findIndex((photo) => photo.id === photoId);
     if (index >= 0) {
-      document
-        .querySelector<HTMLButtonElement>(`[data-photo-id="${productGallery[index].id}"]`)
-        ?.focus();
-      setActive(index);
+      setLimit(Math.max(18, index + 1));
+      setRequestedPhoto(index);
     }
   }, []);
+  useEffect(() => {
+    if (requestedPhoto === null) return;
+    const target = document.querySelector<HTMLButtonElement>(
+      `[data-photo-id="${productGallery[requestedPhoto].id}"]`,
+    );
+    if (target) {
+      target.focus();
+      setActive(requestedPhoto);
+      setRequestedPhoto(null);
+    }
+  }, [requestedPhoto, limit]);
   const filtered =
     filter === "Detail Jersey"
       ? items.filter((x) => x.tag === "Detail Jersey")

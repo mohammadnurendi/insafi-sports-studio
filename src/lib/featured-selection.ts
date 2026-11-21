@@ -1,5 +1,6 @@
 import { featuredProducts } from "./catalogue";
 import { realFeaturedProducts } from "./product-photos";
+import { expandedDesigns } from "./expanded-collection";
 
 // Mix the approved jersey concepts with existing product photography.
 // Keep the original catalogue IDs so favorites and direct links stay intact.
@@ -8,4 +9,5 @@ export const mixedFeaturedProducts = [
   { ...featuredProducts[1], homeLabel: featuredProducts[1].name },
   realFeaturedProducts[2],
   { ...featuredProducts[3], homeLabel: featuredProducts[3].name },
+  ...expandedDesigns.slice(0, 4).map((product) => ({ ...product, homeLabel: product.name })),
 ];
