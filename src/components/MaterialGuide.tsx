@@ -14,15 +14,10 @@ import { pageHeroImages } from "@/lib/hero-images";
 
 type Selection =
   { kind: "fabric"; tier: number; fabric: number } | { kind: "texture"; index: number };
-const summaries = [
-  "Pilihan ekonomis",
-  "Tekstur emboss",
-  "Pilihan berkarakter",
-  "Microcool / Ultracool",
-];
 export function MaterialGuide() {
   const [selection, setSelection] = useState<Selection>({ kind: "texture", index: 0 });
   const [zoomOpen, setZoomOpen] = useState(false);
+  const [referenceIndex, setReferenceIndex] = useState(0);
   const tierIndex = selection.kind === "fabric" ? selection.tier : 0;
   const tier = materials[tierIndex];
   const fabric = selection.kind === "fabric" ? tier.items[selection.fabric] : null;
@@ -30,8 +25,9 @@ export function MaterialGuide() {
     selection.kind === "texture"
       ? materialTextures[selection.index]
       : materialTextures.find((t) => t.fabricName === fabric);
-  const title = fabric || texture!.name;
+  const previewTexture = texture || materialTextures[referenceIndex];
   function chooseTexture(index: number) {
+    setReferenceIndex(index);
     const name = materialTextures[index].fabricName;
     for (let ti = 0; name && ti < materials.length; ti++) {
       const fi = materials[ti].items.indexOf(name);
@@ -60,7 +56,7 @@ export function MaterialGuide() {
     ? `Halo Insafi Sports, saya ingin konsultasi bahan ${fabric} pada kelas ${tier.name}. Mohon kirimkan foto sampel bahan ini.\n\nhttps://insafisports.vercel.app/material?${share}`
     : `Halo Insafi Sports, saya tertarik foto referensi ${texture!.name}. Mohon bantu cocokkan dengan nama bahan dan sampel yang tersedia.\n\nhttps://insafisports.vercel.app/material?${share}`;
   const whatsappUrl = `https://wa.me/6289654269940?text=${encodeURIComponent(message)}`;
-  const textureIndex = texture ? materialTextures.findIndex((t) => t.id === texture.id) : -1;
+  const textureIndex = materialTextures.findIndex((t) => t.id === previewTexture.id);
   return (
     <>
       <section
@@ -80,176 +76,153 @@ export function MaterialGuide() {
         </div>
       </section>
       <Marquee words={["REGULER", "PREMIUM", "TOP TIER", "MICROCOOL"]} />
-      <section className="light-section material-section">
+      <section className="light-section material-section swatch-book">
         <div className="container">
-          <div className="section-head">
+          <header className="swatch-heading" data-motion="reveal">
             <div>
-              <span className="eyebrow">EXPLORE OUR FABRICS</span>
+              <span className="eyebrow">INSAFI MATERIALS</span>
               <h2>
-                PILIH
+                PILIHAN
                 <br />
-                BAHAN,
-                <br />
-                RASAKAN
-                <br />
-                BEDANYA.
+                <em>BAHAN.</em>
               </h2>
             </div>
             <p>
-              Klik pilihan bahan atau foto untuk melihat detailnya. Minta sampel kepada admin
-              sebelum menentukan pilihan timmu.
+              Lihat permukaan kain dari dekat.
+              <br />
+              Tentukan pilihan setelah mencoba sampelnya.
             </p>
-          </div>
-          <div className="tier-grid" role="group" aria-label="Kelas bahan">
-            {materials.map((item, i) => (
-              <button
-                key={item.name}
-                type="button"
-                className={selection.kind === "fabric" && tierIndex === i ? "active" : ""}
-                aria-pressed={selection.kind === "fabric" && tierIndex === i}
-                onClick={() => setSelection({ kind: "fabric", tier: i, fabric: 0 })}
-              >
-                <div className="tier-title">
-                  <small>{String(i + 1).padStart(2, "0")}</small>
-                  <b>{i === 3 ? "Microcool" : item.name}</b>
-                </div>
-                <span>{summaries[i]}</span>
-              </button>
-            ))}
-          </div>
-          <div className="material-detail">
-            <div>
-              {texture ? (
-                <Dialog open={zoomOpen} onOpenChange={setZoomOpen}>
-                  <DialogTrigger asChild>
-                    <button
-                      type="button"
-                      className="fabric-image material-texture-image"
-                      aria-label={`Perbesar ${title}`}
-                    >
-                      <img
-                        key={texture.id}
-                        src={texture.image}
-                        alt={texture.description}
-                        width={texture.width}
-                        height={texture.height}
-                      />
-                      <span className="fabric-zoom-icon" aria-hidden="true">
-                        <Search size={21} />
-                      </span>
-                    </button>
-                  </DialogTrigger>
-                  <DialogContent className="material-zoom-dialog">
-                    <DialogTitle>{title}</DialogTitle>
-                    <DialogDescription>
-                      {texture.description} Cocokkan nama bahan dan sampelnya dengan admin.
-                    </DialogDescription>
+          </header>
+          <div className="swatch-layout">
+            <div className="swatch-gallery">
+              <Dialog open={zoomOpen} onOpenChange={setZoomOpen}>
+                <DialogTrigger asChild>
+                  <button
+                    type="button"
+                    className="swatch-main-photo"
+                    aria-label={`Perbesar ${previewTexture.name}`}
+                  >
                     <img
-                      className="dialog-image"
-                      src={texture.image}
-                      alt={texture.description}
-                      width={texture.width}
-                      height={texture.height}
+                      key={previewTexture.id}
+                      src={previewTexture.image}
+                      alt={previewTexture.description}
+                      width={previewTexture.width}
+                      height={previewTexture.height}
                     />
-                    <div className="texture-dialog-controls">
-                      <button
-                        aria-label="Tekstur sebelumnya"
-                        onClick={() =>
-                          chooseTexture(
-                            (textureIndex + materialTextures.length - 1) % materialTextures.length,
-                          )
-                        }
-                      >
-                        ←
-                      </button>
-                      <a href={texture.image} target="_blank" rel="noopener noreferrer">
-                        Buka resolusi penuh ↗
-                      </a>
-                      <button
-                        aria-label="Tekstur berikutnya"
-                        onClick={() => chooseTexture((textureIndex + 1) % materialTextures.length)}
-                      >
-                        →
-                      </button>
-                    </div>
-                  </DialogContent>
-                </Dialog>
-              ) : (
-                <div className="fabric-sample-placeholder">
-                  <b>Sampel {fabric}</b>
-                  <p>
-                    Minta foto sampel {fabric} kepada admin untuk melihat tekstur dan warna yang
-                    tersedia.
-                  </p>
-                  <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
-                    Minta foto sampel ↗
-                  </a>
-                </div>
-              )}
-              <div className="texture-caption">
-                <b>{title}</b>
-                <p>{texture ? texture.description : `Pilihan bahan ${tier.name}.`}</p>
+                    <span aria-hidden="true">
+                      <Search size={23} />
+                    </span>
+                  </button>
+                </DialogTrigger>
+                <DialogContent className="material-zoom-dialog">
+                  <DialogTitle>{previewTexture.name}</DialogTitle>
+                  <DialogDescription>
+                    {previewTexture.description} Cocokkan nama bahan dan sampelnya dengan admin.
+                  </DialogDescription>
+                  <img
+                    className="dialog-image"
+                    src={previewTexture.image}
+                    alt={previewTexture.description}
+                    width={previewTexture.width}
+                    height={previewTexture.height}
+                  />
+                  <div className="texture-dialog-controls">
+                    <button
+                      aria-label="Tekstur sebelumnya"
+                      onClick={() =>
+                        chooseTexture(
+                          (textureIndex + materialTextures.length - 1) % materialTextures.length,
+                        )
+                      }
+                    >
+                      ←
+                    </button>
+                    <a href={previewTexture.image} target="_blank" rel="noopener noreferrer">
+                      Buka resolusi penuh ↗
+                    </a>
+                    <button
+                      aria-label="Tekstur berikutnya"
+                      onClick={() => chooseTexture((textureIndex + 1) % materialTextures.length)}
+                    >
+                      →
+                    </button>
+                  </div>
+                </DialogContent>
+              </Dialog>
+              <div className="swatch-photo-caption">
+                <b>{previewTexture.name}</b>
+                <span>Foto referensi tekstur</span>
               </div>
-              <div
-                className="fabric-thumbs material-texture-thumbs"
-                role="group"
-                aria-label="Pilihan foto tekstur"
-              >
-                <p className="texture-list-title">Jelajahi foto referensi</p>
+              <div className="swatch-samples" role="group" aria-label="Pilihan foto tekstur">
                 {materialTextures.map((item, i) => (
                   <button
-                    key={item.id}
                     type="button"
-                    className={texture?.id === item.id ? "active" : ""}
-                    aria-pressed={texture?.id === item.id}
+                    key={item.id}
+                    aria-label={item.name}
+                    aria-pressed={previewTexture.id === item.id}
                     onClick={() => chooseTexture(i)}
                   >
                     <img src={item.thumbnail} alt="" width="320" height="164" loading="lazy" />
-                    <small>{item.fabricName || item.name}</small>
+                    <span>{item.name}</span>
                   </button>
                 ))}
               </div>
             </div>
-            <div className="fabric-copy" aria-live="polite">
-              <span className="eyebrow">
-                {fabric ? `BAHAN ${tier.name.toUpperCase()}` : "REFERENSI TEKSTUR"}
-              </span>
-              <h2>{title.toUpperCase()}</h2>
-              <div className="fabric-options" role="group" aria-label="Pilihan kain">
-                {tier.items.map((item, i) => (
-                  <button
-                    key={item}
-                    type="button"
-                    className={fabric === item ? "active" : ""}
-                    aria-pressed={fabric === item}
-                    onClick={() => setSelection({ kind: "fabric", tier: tierIndex, fabric: i })}
-                  >
-                    {item}
-                  </button>
+            <div className="swatch-selection">
+              <span className="eyebrow">UNTUK JERSEY TIMMU</span>
+              <h3>{fabric || "Temukan kain yang pas."}</h3>
+              <p>Pilih kelas dan nama kain untuk dibahas bersama admin.</p>
+              <label htmlFor="fabric-tier">Kelas bahan</label>
+              <select
+                id="fabric-tier"
+                value={selection.kind === "fabric" ? tierIndex : ""}
+                onChange={(event) =>
+                  setSelection({ kind: "fabric", tier: Number(event.target.value), fabric: 0 })
+                }
+              >
+                <option value="" disabled>
+                  Pilih kelas bahan
+                </option>
+                {materials.map((item, i) => (
+                  <option key={item.name} value={i}>
+                    {item.name}
+                  </option>
                 ))}
-              </div>
-              <p>
+              </select>
+              <label htmlFor="fabric-name">Nama kain</label>
+              <select
+                id="fabric-name"
+                value={selection.kind === "fabric" ? selection.fabric : ""}
+                onChange={(event) =>
+                  setSelection({
+                    kind: "fabric",
+                    tier: tierIndex,
+                    fabric: Number(event.target.value),
+                  })
+                }
+              >
+                <option value="" disabled>
+                  Pilih nama kain
+                </option>
+                {tier.items.map((item, i) => (
+                  <option key={item} value={i}>
+                    {item}
+                  </option>
+                ))}
+              </select>
+              <p className="swatch-sample-note">
                 {fabric
-                  ? `Kamu memilih ${fabric}. Konsultasikan foto sampel, warna, dan kebutuhan pemakaiannya bersama admin.`
-                  : "Foto ini menunjukkan karakter rajutan. Admin bantu mencocokkannya dengan nama kain dan sampel yang tersedia."}
+                  ? `Minta foto sampel ${fabric} untuk memastikan tekstur dan warna. Foto yang ditampilkan adalah referensi tekstur, bukan penanda nama kain.`
+                  : "Nama kain dan foto sampelnya dicocokkan bersama admin. Harga mengikuti pilihan dan kebutuhan tim."}
               </p>
-              <dl>
-                <div>
-                  <dt>{fabric ? "Kelas bahan" : "Pilihan foto"}</dt>
-                  <dd>{fabric ? tier.name : title}</dd>
-                </div>
-                <div>
-                  <dt>{fabric ? "Pilihan aktif" : "Nama kain"}</dt>
-                  <dd>{fabric || "Cocokkan dengan admin"}</dd>
-                </div>
-                <div>
-                  <dt>Harga</dt>
-                  <dd>Konfirmasi admin</dd>
-                </div>
-              </dl>
-              <a className="pill" href={whatsappUrl} target="_blank" rel="noopener noreferrer">
-                {fabric ? `Tanya bahan ${fabric}` : "Konfirmasi sampel ke admin"}
-                <span aria-hidden="true">→</span>
+              <a
+                className="swatch-consult"
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {fabric ? `Minta sampel ${fabric}` : "Diskusikan pilihan bahan"}
+                <span aria-hidden="true">↗</span>
               </a>
             </div>
           </div>

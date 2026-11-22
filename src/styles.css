@@ -8,6 +8,7 @@
 @import "./signature-motion.css";
 @import "./size-order-refinements.css";
 @import "./landing-polish.css";
+@import "./editorial-remake.css";
 
 @custom-variant dark (&:is(.dark *));
 

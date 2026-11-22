@@ -1,0 +1,138 @@
+{
+  "checks": [
+    "Four redesigned areas fit six widths320\u20131920 without horizontal overflow",
+    "All6 close-up links remain; gallery scroll and deep-link preview/Escape work",
+    "Texture photos, zoom/next, named fabric/tier selection, sample CTA and deep links remain correct without inventing photo/fabric mapping",
+    "All5 techniques reveal their own reference photo, explanation and admin message",
+    "Mobile technique accordion shows photo beside its expanded explanation",
+    "About removes numbered badge/stats/photo-card repetition, retains3 choices/keyboard and4 ordering answers",
+    "Reduced motion and existing size recommendation retained"
+  ],
+  "viewports": [
+    {
+      "route": "/",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "route": "/material",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "route": "/portofolio",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "route": "/about-us",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "route": "/material",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "route": "/portofolio",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "route": "/about-us",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "route": "/material",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "route": "/portofolio",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "route": "/about-us",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "pass": true
+    },
+    {
+      "route": "/material",
+      "width": 1024,
+      "pass": true
+    },
+    {
+      "route": "/portofolio",
+      "width": 1024,
+      "pass": true
+    },
+    {
+      "route": "/about-us",
+      "width": 1024,
+      "pass": true
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "route": "/material",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "route": "/portofolio",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "route": "/about-us",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "route": "/",
+      "width": 1920,
+      "pass": true
+    },
+    {
+      "route": "/material",
+      "width": 1920,
+      "pass": true
+    },
+    {
+      "route": "/portofolio",
+      "width": 1920,
+      "pass": true
+    },
+    {
+      "route": "/about-us",
+      "width": 1920,
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "additionalChecks": [
+    "Material dialog bounds/next/Escape at320/390/768/1440",
+    "Gallery and original collar dialogs fit320/1440"
+  ]
+}
