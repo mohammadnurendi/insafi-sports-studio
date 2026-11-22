@@ -1,5 +1,9 @@
 # Progress implementasi
 
+## Transisi hitam penuh untuk HP
+
+22 November 2026 — `fix/fullscreen-black-transition`. Background transisi menjadi hitam solid tanpa tiga panel; cover/uncover fade seluruh viewport, ukuran signature responsif dan padding safe-area. Enam ukuran portrait/landscape diperiksa. Lihat `docs/25-FULLSCREEN-BLACK-TRANSITION.md`.
+
 ## Landing editorial dan motion menyeluruh
 
 22 November 2026 — branch `feat/landing-motion-polish`.

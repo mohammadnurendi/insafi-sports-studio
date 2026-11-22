@@ -187,11 +187,11 @@ export function SiteExperience() {
             ],
             { duration: 160, easing: "ease-out", fill: "forwards" },
           );
-          cover = animate(
-            curtain.current,
-            [{ transform: "translateY(103%)" }, { transform: "translateY(0)" }],
-            { duration: 280, easing: "cubic-bezier(.65,0,.35,1)", fill: "forwards" },
-          );
+          cover = animate(curtain.current, [{ opacity: 0 }, { opacity: 1 }], {
+            duration: 280,
+            easing: "cubic-bezier(.65,0,.35,1)",
+            fill: "forwards",
+          });
         }
         await Promise.all([
           Promise.race([
@@ -209,11 +209,10 @@ export function SiteExperience() {
         departure?.cancel();
         cover?.cancel();
         if (crossPage) {
-          const uncover = animate(
-            curtain.current,
-            [{ transform: "translateY(0)" }, { transform: "translateY(-103%)" }],
-            { duration: 460, easing: smoothEase },
-          );
+          const uncover = animate(curtain.current, [{ opacity: 1 }, { opacity: 0 }], {
+            duration: 460,
+            easing: smoothEase,
+          });
           await uncover?.finished.catch(() => undefined);
         }
         if (ticket !== navigation) return;
@@ -415,9 +414,6 @@ export function SiteExperience() {
         data-active={pending || undefined}
         aria-hidden="true"
       >
-        <span className="route-curtain-panel" />
-        <span className="route-curtain-panel" />
-        <span className="route-curtain-panel" />
         <div className="route-curtain-brand">
           <b>
             INSAFI<span>↗</span>
