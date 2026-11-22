@@ -129,7 +129,7 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
               {products.length} {collection === "jersey" ? "desain jersey" : "pilihan motif"}. Bisa
               disesuaikan untuk timmu.
             </p>
-            <a className="landing-catalogue-link" href={catalogueLink}>
+            <a className="pill landing-catalogue-link" href={catalogueLink}>
               {collection === "jersey" ? "Lihat semua desain" : "Lihat semua motif"}{" "}
               <span aria-hidden="true">↗</span>
             </a>

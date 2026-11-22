@@ -1,5 +1,9 @@
 # Progress implementasi
 
+## Kembali ke tema awal yang disetujui
+
+22 November 2026 — `fix/restore-insafi-design-theme`. Menanggapi penolakan user atas remake terakhir, bagian Home/detail, Material, aplikasi logo dan About dikembalikan ke komposisi serta sistem visual PNG final: hitam–off-white–lime, foto membulat dan tombol pill. Tipografi/padding HP dirapikan; fitur dan koreksi terbaru tetap. Bahan & Ukuran tidak ditambahkan kembali ke landing. QA 24 kombinasi viewport serta empat batas modal lulus tanpa error JavaScript. Lihat docs/28-RESTORE-ORIGINAL-DESIGN-THEME.md dan qa/THEME-RESTORE-RESULTS.json.
+
 ## Komposisi foto untuk empat bagian
 
 22 November 2026 — `feat/editorial-section-remake`. Galeri detail Home mengganti menu enam thumbnail; Material memakai buku sampel dengan kontrol kain native; teknik logo memakai perbandingan foto; About memakai portrait jersey/inset label dan penutup lime. Badge/counter dan pola kartu berulang dihapus. Hero/aset/data tetap. Tujuh kelompok QA, 24 kombinasi viewport dan empat ukuran modal lulus. Lihat docs/27-PHOTO-LED-SECTION-REMAKE.md dan qa/EDITORIAL-REMAKE-RESULTS.json.

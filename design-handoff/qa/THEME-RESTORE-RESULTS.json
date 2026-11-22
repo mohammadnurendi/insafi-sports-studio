@@ -1,0 +1,136 @@
+{
+  "checks": [
+    "Original theme colours, pill CTAs and rounded photographs",
+    "24 route/viewport checks320\u20131920 without overflow",
+    "Home6 detail selections/toggle/preview; no Bahan&Ukuran teaser",
+    "Material original4selectors/fabric choices/zoom/next/WA; reference photo remains",
+    "Five technique tabs update photographs and consultation",
+    "About matches original dark facts/story and light services/vision/values; no numbered photo badge",
+    "55cm size recommendation and original collars retained"
+  ],
+  "viewports": [
+    {
+      "width": 320,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/material",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/portofolio",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/material",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/portofolio",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/material",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/portofolio",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "route": "/material",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "route": "/portofolio",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/material",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/portofolio",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "route": "/material",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "route": "/portofolio",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "route": "/about-us",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "materialDialogWidths": [320, 390, 768, 1440],
+  "materialDialogBounds": "pass"
+}
