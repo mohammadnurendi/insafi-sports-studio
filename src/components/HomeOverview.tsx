@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { FeaturedCarousel } from "./FeaturedCarousel";
 import { OrderCardStack } from "./OrderCardStack";
 import { LandingDetailStudio } from "./LandingDetailStudio";
@@ -9,7 +10,7 @@ import {
 } from "@/lib/product-photos";
 import { catalogueFeaturedProducts } from "@/lib/featured-selection";
 import { startingJerseyPriceLabel } from "@/lib/quotation";
-import { materialTextures } from "@/lib/material-textures";
+import { catalogue } from "@/lib/catalogue";
 
 function MoreLink({ href, children }: { href: string; children: React.ReactNode }) {
   return (
@@ -26,6 +27,15 @@ function MoreLink({ href, children }: { href: string; children: React.ReactNode 
 }
 
 export function HomeOverview({ steps }: { steps: [string, string][] }) {
+  const [collection, setCollection] = useState<"jersey" | "motif">("jersey");
+  const products =
+    collection === "jersey"
+      ? catalogueFeaturedProducts
+      : catalogue
+          .filter((product) => product.kind === "Pilihan Motif")
+          .map((product) => ({ ...product, homeLabel: product.name }));
+  const catalogueLink =
+    collection === "jersey" ? "/katalog" : "/katalog?jenis=motif#pilihan-desain";
   const previews = [
     {
       id: editorialDetails[0].id,
@@ -66,30 +76,6 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
   ];
   return (
     <div className="home-overview">
-      <div className="landing-intro container">
-        <div className="landing-intro-heading" data-motion="reveal">
-          <span className="eyebrow">BUAT VERSI TIMMU.</span>
-          <p>Dari pilihan desain sampai detail terakhir.</p>
-        </div>
-        <nav className="overview-paths" data-motion="stagger" aria-label="Jelajahi isi Home">
-          {[
-            ["#koleksi", "Pilih desain", "Jersey untuk timmu"],
-            ["#detail", "Lihat detail", "Logo sampai jahitan"],
-            ["#bahan", "Kenali bahan", "Bahan & panduan ukuran"],
-            ["#harga", "Cek harga", "Susun kebutuhan tim"],
-          ].map(([href, title, note], index) => (
-            <a href={href} key={href}>
-              <span className="overview-path-number">0{index + 1}</span>
-              <span>
-                <b>{title}</b>
-                <small>{note}</small>
-              </span>
-              <span aria-hidden="true">↘</span>
-            </a>
-          ))}
-        </nav>
-      </div>
-
       <section className="overview-section overview-collection" id="koleksi">
         <div className="container">
           <div className="overview-head">
@@ -102,79 +88,56 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
               </h2>
             </div>
             <p>
-              Beberapa pilihan untuk mulai mencari arah desain. Buka katalog untuk melihat koleksi
-              lainnya.
+              Mulai dari desain yang kamu suka. Sesuaikan warna, nama, nomor, dan logo untuk timmu.
             </p>
           </div>
-          <div className="overview-categories" aria-label="Kategori koleksi">
-            {["SPORT", "APPAREL", "CUSTOM", "DAILY", "TIMELESS", "STYLISH"].map((category) => (
-              <a key={category} href="/katalog">
-                {category}
-                <span aria-hidden="true">↗</span>
-              </a>
-            ))}
+          <div className="landing-collection-bar">
+            <div className="landing-collection-switch" role="group" aria-label="Pilihan koleksi">
+              {(
+                [
+                  ["jersey", "Desain jersey", catalogueFeaturedProducts.length],
+                  [
+                    "motif",
+                    "Pilihan motif",
+                    catalogue.filter((product) => product.kind === "Pilihan Motif").length,
+                  ],
+                ] as const
+              ).map(([value, label, count]) => (
+                <button
+                  type="button"
+                  key={value}
+                  aria-pressed={collection === value}
+                  aria-controls="landing-collection-results"
+                  onClick={() => setCollection(value)}
+                >
+                  {label}
+                  <span>{String(count).padStart(2, "0")}</span>
+                </button>
+              ))}
+            </div>
           </div>
-          <FeaturedCarousel products={catalogueFeaturedProducts} />
-          <div className="overview-section-end">
-            <p>Mulai dari desain jersey atau jelajahi motif untuk dikembangkan bersama admin.</p>
-            <MoreLink href="/katalog?jenis=motif#pilihan-desain">Jelajahi pilihan motif</MoreLink>
-            <MoreLink href="/katalog">Lihat semua desain</MoreLink>
+          <div id="landing-collection-results">
+            <FeaturedCarousel
+              key={collection}
+              products={products}
+              label={collection === "jersey" ? "Pilihan jersey unggulan" : "Pilihan motif unggulan"}
+              imageKind={collection === "jersey" ? "Jersey" : "Motif"}
+            />
+          </div>
+          <div className="landing-collection-footer">
+            <p role="status" aria-live="polite">
+              {products.length} {collection === "jersey" ? "desain jersey" : "pilihan motif"}. Bisa
+              disesuaikan untuk timmu.
+            </p>
+            <a className="landing-catalogue-link" href={catalogueLink}>
+              {collection === "jersey" ? "Lihat semua desain" : "Lihat semua motif"}{" "}
+              <span aria-hidden="true">↗</span>
+            </a>
           </div>
         </div>
       </section>
 
       <LandingDetailStudio details={previews} />
-
-      <section className="overview-section overview-material" id="bahan">
-        <div className="container overview-material-grid">
-          <a
-            className="overview-material-photo"
-            data-motion="parallax"
-            href="/material?tekstur=texture-07"
-            aria-label="Lihat detail tekstur bahan"
-          >
-            <img
-              src={materialTextures[2].image}
-              alt="Detail garis rajutan pada contoh tekstur bahan"
-              width="1750"
-              height="899"
-              loading="lazy"
-            />
-          </a>
-          <div className="overview-material-copy" data-motion="reveal">
-            <span className="eyebrow">BAHAN & UKURAN</span>
-            <h2>
-              NYAMAN DIPAKAI.
-              <br />
-              PAS DI TIMMU.
-            </h2>
-            <p>
-              Kenali pilihan bahan, lalu cocokkan ukuran dengan jersey yang paling nyaman kamu
-              pakai.
-            </p>
-            <div className="overview-material-links">
-              <a href="/material">
-                <span>01</span>
-                <div>
-                  <h3>Pilihan bahan</h3>
-                  <b>
-                    Lihat panduan bahan <span aria-hidden="true">↗</span>
-                  </b>
-                </div>
-              </a>
-              <a href="/size-chart">
-                <span>02</span>
-                <div>
-                  <h3>Panduan ukuran</h3>
-                  <b>
-                    Buka panduan ukuran <span aria-hidden="true">↗</span>
-                  </b>
-                </div>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
 
       <section className="overview-section overview-next" id="harga">
         <div className="container overview-next-grid">

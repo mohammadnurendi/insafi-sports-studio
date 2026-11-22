@@ -6,9 +6,13 @@ import { featuredProducts } from "@/lib/catalogue";
 export function FeaturedCarousel({
   variant = "home",
   products = featuredProducts,
+  label = "Pilihan jersey unggulan",
+  imageKind = "Jersey",
 }: {
   variant?: "home" | "catalogue";
   products?: typeof featuredProducts;
+  label?: string;
+  imageKind?: string;
 }) {
   const trackId = useId();
   const trackRef = useRef<HTMLDivElement>(null);
@@ -81,7 +85,7 @@ export function FeaturedCarousel({
         className="featured-grid featured-carousel-track"
         role="region"
         aria-roledescription="carousel"
-        aria-label="Pilihan jersey unggulan"
+        aria-label={label}
         tabIndex={0}
         onKeyDown={handleKeyboard}
       >
@@ -90,7 +94,7 @@ export function FeaturedCarousel({
             <a href={`/katalog?desain=${product.id}`} aria-label={`Lihat desain ${product.name}`}>
               <img
                 src={product.image}
-                alt={`Jersey ${product.name}`}
+                alt={`${imageKind} ${product.name}`}
                 width="800"
                 height="800"
                 loading="lazy"
