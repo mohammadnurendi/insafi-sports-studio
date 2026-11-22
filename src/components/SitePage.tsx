@@ -292,6 +292,10 @@ function Home() {
               <span aria-hidden="true">↘</span>
             </a>
           </div>
+          <a className="home-scroll-cue" href="#koleksi">
+            <span>Jelajahi Insafi</span>
+            <span aria-hidden="true">↓</span>
+          </a>
           <img
             className="hero-model"
             src="/assets/heroes/insafi-hero-model.png"

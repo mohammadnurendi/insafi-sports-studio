@@ -37,7 +37,17 @@ export function SiteExperience() {
   const previousPath = useRef<string | null>(null);
   const curtain = useRef<HTMLDivElement>(null);
   const animations = useRef(new Set<Animation>());
+  const readingProgress = useRef<HTMLSpanElement>(null);
+  const [motionEnabled, setMotionEnabled] = useState(false);
   const [pending, setPending] = useState(false);
+
+  useEffect(() => {
+    const preference = matchMedia("(prefers-reduced-motion: reduce)");
+    const update = () => setMotionEnabled(!preference.matches);
+    update();
+    preference.addEventListener("change", update);
+    return () => preference.removeEventListener("change", update);
+  }, []);
 
   useLayoutEffect(() => {
     if (previousPath.current === resolvedPath) return;
@@ -63,10 +73,10 @@ export function SiteExperience() {
       enter(
         main,
         [
-          { opacity: 0.65, transform: "translateY(24px)" },
+          { opacity: 0.6, transform: "translateY(18px)" },
           { opacity: 1, transform: "translateY(0)" },
         ],
-        580,
+        640,
       );
     const compact = matchMedia("(max-width: 680px)").matches;
     const content = main.querySelectorAll(
@@ -76,11 +86,21 @@ export function SiteExperience() {
       enter(
         element,
         [
-          { opacity: 0, transform: "translateY(24px)", filter: `blur(${compact ? 0 : 4}px)` },
-          { opacity: 1, transform: "translateY(0)", filter: "blur(0px)" },
+          {
+            opacity: 0,
+            transform: `translateY(${element.tagName === "H1" ? 36 : 20}px)`,
+            clipPath: element.tagName === "H1" ? "inset(0 0 100% 0)" : "inset(-10% 0)",
+            filter: `blur(${compact ? 0 : 3}px)`,
+          },
+          {
+            opacity: 1,
+            transform: "translateY(0)",
+            clipPath: "inset(-10% 0)",
+            filter: "blur(0px)",
+          },
         ],
-        680,
-        70 + index * 65,
+        element.tagName === "H1" ? 820 : 650,
+        50 + index * 75,
       ),
     );
     const model = main.querySelector(".hero-model");
@@ -170,7 +190,7 @@ export function SiteExperience() {
           cover = animate(
             curtain.current,
             [{ transform: "translateY(103%)" }, { transform: "translateY(0)" }],
-            { duration: 240, easing: "cubic-bezier(.65,0,.35,1)", fill: "forwards" },
+            { duration: 280, easing: "cubic-bezier(.65,0,.35,1)", fill: "forwards" },
           );
         }
         await Promise.all([
@@ -192,7 +212,7 @@ export function SiteExperience() {
           const uncover = animate(
             curtain.current,
             [{ transform: "translateY(0)" }, { transform: "translateY(-103%)" }],
-            { duration: 440, easing: smoothEase },
+            { duration: 460, easing: smoothEase },
           );
           await uncover?.finished.catch(() => undefined);
         }
@@ -240,86 +260,152 @@ export function SiteExperience() {
   }, [router]);
 
   useEffect(() => {
-    if (reduceMotion() || !window.IntersectionObserver) return;
-    const sections = [
-      ...document.querySelectorAll<HTMLElement>(
-        "main > section:not(.page-hero):not(.home-hero), main .home-overview > section, main .about-story > section",
-      ),
-    ];
+    if (!motionEnabled || reduceMotion() || !window.IntersectionObserver) return;
     const running = animations.current;
-    const current: Animation[] = [];
+    const local = new Set<Animation>();
+    const registered = new WeakSet<HTMLElement>();
+    const observed = new Set<HTMLElement>();
+    let scanFrame = 0;
+    const selector = [
+      "main .section-head > *",
+      "main .overview-head > *",
+      "main .about-manifesto-grid > *",
+      "main .about-explore > .container > h2",
+      "main .about-together-grid > *",
+      "main .featured-card",
+      "main .catalogue-grid > *",
+      "main .portfolio-grid > *",
+      "main .logo-techniques > *",
+      "main .tier-grid > *",
+      "main .contact-cards > *",
+      "main [data-motion='reveal']",
+      "main [data-motion='stagger'] > *",
+    ].join(",");
     const observer = new IntersectionObserver(
       (entries) => {
-        for (const entry of entries)
-          if (entry.isIntersecting) {
-            const section = entry.target as HTMLElement;
-            section.dataset.reveal = "visible";
-            observer.unobserve(section);
-            if (reduceMotion() || !section.animate) continue;
-            const children = [
-              ...section.querySelectorAll(
-                ".section-head > *, .overview-head > *, .about-manifesto-grid > *, .about-explore > .container > h2",
-              ),
-            ].slice(0, 4);
-            children.forEach((element, index) => {
-              const animation = element.animate(
-                [
-                  { opacity: 0, transform: "translateY(22px)" },
-                  { opacity: 1, transform: "translateY(0)" },
-                ],
-                { duration: 650, delay: index * 65, easing: smoothEase, fill: "backwards" },
-              );
-              current.push(animation);
-              running.add(animation);
-              void animation.finished
-                .catch(() => undefined)
-                .finally(() => running.delete(animation));
+        const ready = entries.filter((entry) => entry.isIntersecting);
+        ready.forEach((entry, index) => {
+          const element = entry.target as HTMLElement;
+          observer.unobserve(element);
+          observed.delete(element);
+          element.dataset.motionState = "visible";
+          if (reduceMotion() || !element.animate || element.matches(":focus-within")) return;
+          const compact = matchMedia("(max-width: 680px)").matches;
+          const photo = element.matches(".featured-card, .portfolio-grid > *, .catalogue-grid > *");
+          const animation = element.animate(
+            [
+              {
+                opacity: 0.12,
+                transform: `translateY(${compact ? 18 : 30}px) scale(${photo ? 0.975 : 1})`,
+              },
+              { opacity: 1, transform: "translateY(0) scale(1)" },
+            ],
+            {
+              duration: compact ? 560 : 760,
+              delay: Math.min(index, 4) * (compact ? 40 : 65),
+              easing: smoothEase,
+              fill: "backwards",
+            },
+          );
+          local.add(animation);
+          running.add(animation);
+          void animation.finished
+            .catch(() => undefined)
+            .finally(() => {
+              local.delete(animation);
+              running.delete(animation);
             });
-          }
+        });
       },
-      { threshold: 0.02 },
+      { threshold: 0.06, rootMargin: "0px 0px -3% 0px" },
     );
-    for (const section of sections)
-      if (section.getBoundingClientRect().top > innerHeight + 30) {
-        section.dataset.reveal = "pending";
-        observer.observe(section);
-      }
+    const scan = () => {
+      scanFrame = 0;
+      document.querySelectorAll<HTMLElement>(selector).forEach((element) => {
+        if (registered.has(element)) return;
+        registered.add(element);
+        // Initial viewport content remains visible. Hero entry is handled separately.
+        const rect = element.getBoundingClientRect();
+        if (rect.top < innerHeight - 20 && rect.bottom > 0) return;
+        if (element.closest("[role='dialog'], .order-card-stack")) return;
+        observed.add(element);
+        observer.observe(element);
+      });
+    };
+    scan();
+    const mutations = new MutationObserver(() => {
+      if (!scanFrame) scanFrame = requestAnimationFrame(scan);
+    });
+    const main = document.querySelector("main");
+    if (main) mutations.observe(main, { childList: true, subtree: true });
+    const revealFocus = (event: FocusEvent) => {
+      if (!(event.target instanceof Element)) return;
+      for (const animation of local)
+        if ((animation.effect as KeyframeEffect | null)?.target?.contains(event.target))
+          animation.cancel();
+    };
+    document.addEventListener("focusin", revealFocus);
     return () => {
       observer.disconnect();
-      sections.forEach((section) => delete section.dataset.reveal);
-      current.forEach((animation) => {
+      mutations.disconnect();
+      cancelAnimationFrame(scanFrame);
+      document.removeEventListener("focusin", revealFocus);
+      observed.forEach((element) => delete element.dataset.motionState);
+      local.forEach((animation) => {
         animation.cancel();
         running.delete(animation);
       });
     };
-  }, [href]);
+  }, [href, motionEnabled]);
 
   useEffect(() => {
-    if (reduceMotion() || !matchMedia("(min-width: 1000px) and (pointer: fine)").matches) return;
-    const model = document.querySelector<HTMLElement>(".hero-model");
-    if (!model) return;
     let frame = 0;
+    const progress = readingProgress.current;
+    const preference = matchMedia("(prefers-reduced-motion: reduce)");
+    const desktop = matchMedia("(min-width: 1000px) and (pointer: fine)");
+    const model = document.querySelector<HTMLElement>(".hero-model");
+    const photos = [...document.querySelectorAll<HTMLElement>("main [data-motion='parallax']")];
+    const clearParallax = () => {
+      model?.style.removeProperty("translate");
+      photos.forEach((photo) => photo.style.removeProperty("--motion-y"));
+    };
     const update = () => {
       frame = 0;
-      if (reduceMotion()) {
-        model.style.removeProperty("translate");
+      const maximum = document.documentElement.scrollHeight - innerHeight;
+      const amount = maximum > 0 ? Math.max(0, Math.min(1, scrollY / maximum)) : 0;
+      if (progress) progress.style.transform = `scaleX(${amount})`;
+      if (preference.matches || !desktop.matches) {
+        clearParallax();
         return;
       }
-      model.style.translate = `0 ${Math.min(scrollY * 0.07, 42)}px`;
+      if (model) model.style.translate = `0 ${Math.min(Math.max(0, scrollY * 0.055), 32)}px`;
+      photos.forEach((photo) => {
+        const rect = photo.getBoundingClientRect();
+        if (rect.bottom < -40 || rect.top > innerHeight + 40) return;
+        const distance = (innerHeight / 2 - rect.top - rect.height / 2) * 0.045;
+        photo.style.setProperty("--motion-y", `${Math.max(-18, Math.min(18, distance))}px`);
+      });
     };
-    const scroll = () => {
+    const schedule = () => {
       if (!frame) frame = requestAnimationFrame(update);
     };
-    window.addEventListener("scroll", scroll, { passive: true });
-    const preference = matchMedia("(prefers-reduced-motion: reduce)");
-    preference.addEventListener("change", update);
+    update();
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule);
+    preference.addEventListener("change", schedule);
+    desktop.addEventListener("change", schedule);
+    const observer = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(schedule);
+    observer?.observe(document.documentElement);
     return () => {
-      window.removeEventListener("scroll", scroll);
-      preference.removeEventListener("change", update);
+      window.removeEventListener("scroll", schedule);
+      window.removeEventListener("resize", schedule);
+      preference.removeEventListener("change", schedule);
+      desktop.removeEventListener("change", schedule);
+      observer?.disconnect();
       cancelAnimationFrame(frame);
-      model.style.removeProperty("translate");
+      clearParallax();
     };
-  }, [resolvedPath]);
+  }, [href]);
 
   return (
     <>
@@ -329,9 +415,19 @@ export function SiteExperience() {
         data-active={pending || undefined}
         aria-hidden="true"
       >
-        <span />
-        <span />
-        <span />
+        <span className="route-curtain-panel" />
+        <span className="route-curtain-panel" />
+        <span className="route-curtain-panel" />
+        <div className="route-curtain-brand">
+          <b>
+            INSAFI<span>↗</span>
+          </b>
+          <small>YOUR TEAM. YOUR IDENTITY.</small>
+          <i />
+        </div>
+      </div>
+      <div className="reading-progress" aria-hidden="true">
+        <span ref={readingProgress} />
       </div>
       <div
         className="route-progress"

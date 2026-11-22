@@ -1,4 +1,4 @@
-/* Motion layers never intercept links, scrolling, or dialog controls. */
+/* Motion is progressive. No page content depends on an animation completing. */
 .route-curtain {
   position: fixed;
   inset: 0;
@@ -17,74 +17,174 @@
   content: "";
   position: absolute;
   inset: 0 0 auto;
-  height: 7px;
-  background: #c4ef00;
+  height: 5px;
+  background: var(--lime);
 }
-.route-curtain > span {
-  border-right: 1px solid #26372c;
+.route-curtain-panel {
+  border-right: 1px solid #ffffff0b;
   background: linear-gradient(160deg, #111613, #18231b);
 }
-.route-curtain > span:nth-child(2) {
+.route-curtain-panel:nth-child(2) {
   background: #111613;
 }
-[data-reveal] {
-  transition:
-    opacity 0.7s ease,
-    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+.route-curtain-brand {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+  color: #f2f7f5;
 }
-[data-reveal="pending"] {
-  transform: translateY(28px);
+.route-curtain-brand b {
+  position: relative;
+  font: 800 clamp(34px, 6vw, 86px)/1 var(--font-display);
+  letter-spacing: -0.05em;
+}
+.route-curtain-brand b span {
+  position: absolute;
+  top: 0;
+  right: -16px;
+  font: 500 11px/1.4 var(--font-sans);
+  letter-spacing: 0;
+  color: var(--lime);
+}
+.route-curtain-brand small {
+  font: 500 9px/1.5 var(--font-sans);
+  letter-spacing: 0.22em;
+  color: #c1c9c4;
+}
+.route-curtain-brand i {
+  width: 64px;
+  height: 2px;
+  background: var(--lime);
+  transform-origin: left;
+}
+.route-curtain[data-active] .route-curtain-brand i {
+  animation: insafi-brand-line 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.reading-progress {
+  position: fixed;
+  z-index: 999;
+  inset: 0 0 auto;
+  height: 2px;
+  pointer-events: none;
+}
+.reading-progress > span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--lime);
+  box-shadow: 0 0 8px #c7ef0050;
+  transform: scaleX(0);
+  transform-origin: left;
+}
+/* Legacy reveal attributes are never allowed to leave a section invisible. */
+[data-reveal],
+[data-reveal="pending"],
+[data-reveal="visible"] {
+  opacity: 1;
+  transform: none;
+  transition: none;
 }
 .dialog.site-dialog[data-state="open"],
 .material-zoom-dialog[data-state="open"] {
-  animation: insafi-detail-enter 0.3s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation: insafi-detail-enter 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 .dialog.site-dialog[data-state="closed"],
 .material-zoom-dialog[data-state="closed"] {
-  animation: insafi-detail-exit 0.15s ease-in both;
+  animation: insafi-detail-exit 0.16s ease-in both;
 }
 .material-texture-image img {
-  animation: insafi-photo-focus 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation: insafi-photo-focus 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+@keyframes insafi-brand-line {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
 }
 @keyframes insafi-detail-enter {
   from {
     opacity: 0;
-    scale: 0.96;
+    translate: 0 16px;
+    scale: 0.975;
   }
   to {
     opacity: 1;
+    translate: 0 0;
     scale: 1;
   }
 }
 @keyframes insafi-detail-exit {
   to {
     opacity: 0;
-    scale: 0.98;
+    scale: 0.985;
   }
 }
 @keyframes insafi-photo-focus {
   from {
-    opacity: 0.35;
-    scale: 1.025;
+    opacity: 0.4;
+    scale: 1.02;
   }
   to {
     opacity: 1;
     scale: 1;
   }
 }
+@media (min-width: 1000px) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  [data-motion="parallax"] {
+    overflow: hidden;
+  }
+  [data-motion="parallax"] > img {
+    translate: 0 var(--motion-y, 0px);
+    scale: 1.07;
+  }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  a.pill,
+  button.pill {
+    transition:
+      background-color 0.22s,
+      color 0.22s,
+      box-shadow 0.22s,
+      translate 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  a.pill:hover,
+  button.pill:hover {
+    translate: 0 -2px;
+    box-shadow: 0 8px 24px #101e1420;
+  }
+  .pill > span,
+  .overview-text-link > span,
+  .carousel-controls svg {
+    transition: translate 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .pill:hover > span,
+  .overview-text-link:hover > span {
+    translate: 3px -1px;
+  }
+  .carousel-controls button:last-child:hover svg {
+    translate: 3px 0;
+  }
+  .carousel-controls button:first-child:hover svg {
+    translate: -3px 0;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   .route-curtain {
     display: none;
-  }
-  [data-reveal],
-  [data-reveal="pending"] {
-    opacity: 1;
-    transform: none;
-    transition: none;
   }
   .dialog.site-dialog[data-state],
   .material-zoom-dialog[data-state],
   .material-texture-image img {
     animation: none;
+  }
+  [data-motion="parallax"] > img {
+    translate: none;
+    scale: none;
   }
 }
