@@ -1,152 +1,155 @@
+import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { productPhotos } from "@/lib/product-photos";
 
-const facts = ["12 pcs", "4 kelas", "Full print", "Bandung"];
+const conversations = [
+  {
+    title: "Mulai dari tim kalian.",
+    text: "Ceritakan cabang olahraga, warna tim, dan referensi yang kamu suka. Desain bisa berangkat dari ide sendiri atau pilihan yang sudah ada.",
+    href: "/katalog",
+    link: "Lihat pilihan desain",
+  },
+  {
+    title: "Pilih sampai detailnya.",
+    text: "Bahan, bentuk kerah, logo, nama, dan nomor dibicarakan bersama. Cocokkan juga ukuran dengan jersey yang nyaman dipakai.",
+    href: "/material",
+    link: "Kenali pilihan bahan",
+  },
+  {
+    title: "Susun satu kebutuhan tim.",
+    text: "Dari atasan saja sampai satu set baju dan celana. Kirim jumlah serta ukuran, lalu bahas spesifikasi dan penawarannya dengan admin.",
+    href: "/how-to-order",
+    link: "Pelajari cara pesan",
+  },
+];
 
 export function AboutStory() {
   return (
-    <>
-      <section className="about-dark theme-about-dark">
+    <div className="ins-about">
+      <section className="ins-about-intro" aria-labelledby="ins-about-title">
         <div className="container">
-          <header className="theme-about-heading">
-            <h2>
-              KENALI INSAFI,
-              <br />
-              MULAI DARI DETAILNYA.
-            </h2>
-          </header>
-          <div className="facts dark-facts">
-            {facts.map((n, i) => (
-              <div key={n}>
-                <span className="fact-label">
-                  {["MINIMUM ORDER", "PILIHAN BAHAN", "CUSTOM JERSEY", "BERBASIS DI"][i]}
-                </span>
-                <strong className="fact-value">{n}</strong>
-                <span className="fact-note">
-                  {
-                    [
-                      "Untuk kebutuhan jersey tim.",
-                      "Reguler sampai Microcool.",
-                      "Desain sesuai identitas tim.",
-                      "Melayani tim dan komunitas.",
-                    ][i]
-                  }
-                </span>
-              </div>
-            ))}
+          <div className="ins-about-origin">
+            <span>INSAFI SPORTS</span>
+            <span>
+              Bandung, Indonesia <ArrowUpRight size={13} aria-hidden="true" />
+            </span>
           </div>
-          <div className="story-grid">
-            <div className="story-photos">
+          <div className="ins-about-opening">
+            <header className="ins-about-intro-copy" data-motion="reveal">
+              <h2 id="ins-about-title">
+                Jersey yang
+                <br />
+                terasa milik <em>kalian.</em>
+              </h2>
+            </header>
+            <figure className="ins-about-jersey">
               <img
-                className="story-primary"
-                src={productPhotos.scarletLabel}
-                alt="Detail label dan identitas pada jersey Insafi"
-                width="1086"
-                height="1448"
+                src={productPhotos.creamFront}
+                alt="Jersey cream bergaris dengan kerah hijau dari koleksi Insafi Sports"
+                width="896"
+                height="1194"
                 loading="lazy"
               />
-              <img
-                className="story-secondary"
-                src={productPhotos.creamDetail}
-                alt="Detail kerah jersey cream"
-                width="1086"
-                height="1448"
-                loading="lazy"
-              />
+              <figcaption>
+                <span>Warna, pola, dan karakter tim.</span>
+                <span>Jersey Insafi</span>
+              </figcaption>
+            </figure>
+            <div className="ins-about-intro-context">
+              <div className="ins-about-place">
+                <span className="ins-about-kicker">TIM OLAHRAGA · SEKOLAH · KOMUNITAS</span>
+                <p>
+                  Berangkat dari
+                  <br />
+                  Bandung.
+                </p>
+                <a className="ins-about-jump" href="#cerita-detail">
+                  Tentang cara kami bekerja <ArrowDown size={16} aria-hidden="true" />
+                </a>
+              </div>
+              <div className="ins-about-description">
+                <p>
+                  Ada warna yang selalu kalian pilih. Ada nama yang dibawa ke lapangan. Kami
+                  membantu merangkainya jadi jersey tim.
+                </p>
+                <p>
+                  Insafi Sports adalah layanan jersey custom dari Bandung. Mulai dari pilihan
+                  desain, bahan, ukuran, sampai detail terakhir, kita bicarakan bersama.
+                </p>
+                <a className="pill" href="/katalog">
+                  Temukan gaya timmu <ArrowUpRight size={17} aria-hidden="true" />
+                </a>
+              </div>
             </div>
-            <div>
-              <span className="eyebrow">WHY INSAFI</span>
+          </div>
+        </div>
+      </section>
+
+      <section
+        className="ins-about-craft"
+        id="cerita-detail"
+        aria-labelledby="ins-about-craft-title"
+      >
+        <div className="container">
+          <div className="ins-about-craft-heading" data-motion="reveal">
+            <span className="ins-about-kicker">YANG KAMI PERHATIKAN</span>
+            <h2 id="ins-about-craft-title">Di balik satu jersey.</h2>
+            <p>
+              Identitas tim ada di keseluruhan jersey. Pada pilihan warna, letak logo, sampai detail
+              kecil yang baru terlihat dari dekat.
+            </p>
+          </div>
+
+          <div className="ins-about-detail-pair">
+            <figure className="ins-about-detail-wide">
+              <img
+                src={productPhotos.blueDetail}
+                alt="Detail logo putih, kain biru, dan sambungan panel merah pada jersey Insafi"
+                width="1280"
+                height="1603"
+                loading="lazy"
+              />
+              <figcaption>Logo dan warna yang membawa identitas.</figcaption>
+            </figure>
+            <figure className="ins-about-detail-small">
+              <img
+                src={productPhotos.maroonDetail}
+                alt="Detail rib burgundy dan jahitan pada lengan jersey cream Insafi"
+                width="1280"
+                height="1603"
+                loading="lazy"
+              />
+              <figcaption>Rib lengan dan pertemuan jahitan.</figcaption>
+            </figure>
+          </div>
+
+          <div className="ins-about-work">
+            <div className="ins-about-work-heading" data-motion="reveal">
+              <span className="ins-about-kicker">DARI OBROLAN JADI PILIHAN</span>
               <h2>
-                IDENTITAS TIM,
+                Mulainya
                 <br />
-                DIPERHATIKAN
-                <br />
-                SAMPAI DETAIL.
+                dari kalian.
               </h2>
               <p>
-                Insafi Sports membantu tim menemukan jersey yang mewakili karakter mereka. Dari
-                pilihan bahan, warna, sampai detail desain, semuanya dibicarakan sejak awal.
+                Tidak perlu datang dengan semuanya sudah siap. Bawa kebutuhan tim dan referensi yang
+                kamu suka.
               </p>
-              <div className="values-grid">
-                {["DESAIN PERSONAL", "PILIHAN BAHAN", "DETAIL YANG RAPI", "KOMUNIKASI JELAS"].map(
-                  (x, i) => (
-                    <div key={x}>
-                      <b>{x}</b>
-                      <p>
-                        {
-                          [
-                            "Berangkat dari identitas dan kebutuhan tim.",
-                            "Sesuaikan tekstur dan kelas bahan.",
-                            "Perhatikan kerah, jahitan, dan finishing.",
-                            "Spesifikasi dan tahapan dibahas bersama.",
-                          ][i]
-                        }
-                      </p>
-                    </div>
-                  ),
-                )}
-              </div>
-              <blockquote>Bukan sekadar seragam. Ini cara tim kamu tampil sebagai satu.</blockquote>
+              <span className="ins-about-order-note">Pemesanan jersey tim mulai 12 pcs.</span>
+            </div>
+            <div className="ins-about-conversations">
+              {conversations.map((conversation) => (
+                <article key={conversation.title} data-motion="reveal">
+                  <h3>{conversation.title}</h3>
+                  <p>{conversation.text}</p>
+                  <a href={conversation.href}>
+                    {conversation.link} <ArrowUpRight size={16} aria-hidden="true" />
+                  </a>
+                </article>
+              ))}
             </div>
           </div>
         </div>
       </section>
-      <section className="light-section theme-about-light">
-        <div className="container">
-          <header className="theme-services-heading">
-            <span className="eyebrow">WHAT WE DO</span>
-            <h2>
-              SATU PARTNER,
-              <br />
-              BANYAK KEBUTUHAN.
-            </h2>
-          </header>
-          <div className="service-grid">
-            {[
-              [
-                "Jersey Olahraga",
-                "Jersey untuk berbagai cabang olahraga, dengan pilihan bahan yang sesuai.",
-              ],
-              [
-                "Tim & Komunitas",
-                "Untuk tim, komunitas, atau pendukung dengan desain yang solid dan khas.",
-              ],
-              ["Instansi & Event", "Jersey untuk kegiatan instansi, acara, atau komunitas."],
-            ].map(([x, y]) => (
-              <div key={x}>
-                <h3>{x}</h3>
-                <p>{y}</p>
-              </div>
-            ))}
-          </div>
-          <div className="vision-grid">
-            <div>
-              <span className="eyebrow">OUR VISION</span>
-              <h2>
-                Membantu setiap tim tampil percaya diri melalui jersey yang nyaman, berkarakter, dan
-                mewakili identitas mereka.
-              </h2>
-            </div>
-            <img
-              src={productPhotos.blackFront}
-              alt="Jersey Arcade Raisey dari koleksi produk Insafi"
-            />
-          </div>
-          <span className="eyebrow">OUR VALUES</span>
-          <div className="service-grid values-four">
-            {[
-              ["KUALITAS DI SETIAP DETAIL", "Dari bahan sampai finishing."],
-              ["TERUS BELAJAR", "Terbuka pada ide dan kebutuhan baru."],
-              ["PELANGGAN DIDENGAR", "Konsultasi yang jelas sejak awal."],
-              ["TIM MAKIN PERCAYA DIRI", "Jersey yang terasa seperti milikmu."],
-            ].map(([x, y]) => (
-              <div key={x}>
-                <h3>{x}</h3>
-                <p>{y}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-    </>
+    </div>
   );
 }

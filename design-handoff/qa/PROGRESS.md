@@ -1,5 +1,9 @@
 # Progress implementasi
 
+## Desain baru dengan karakter Insafi
+
+23 November 2026 — `feat/insafi-design-refinement`. Mengikuti koreksi terbaru bahwa pengembalian pada docs/28 terlalu mirip desain awal. Empat bagian dibangun dengan komposisi berbeda: spread enam foto detail Home, pemilih bahan ringkas, perbandingan foto aplikasi logo yang dapat digeser, serta cerita visual About dari produk asli. Koleksi HP lebih besar, harga/alur pesan diringkas, dan batas carousel diperbaiki agar pilihan terakhir dapat terlihat penuh. Palet/hero/data serta koreksi fungsional yang disetujui tetap. Lihat docs/29-INSAFI-DESIGN-REFINEMENT.md dan qa/DESIGN-REFINEMENT-RESULTS.json.
+
 ## Kembali ke tema awal yang disetujui
 
 22 November 2026 — `fix/restore-insafi-design-theme`. Menanggapi penolakan user atas remake terakhir, bagian Home/detail, Material, aplikasi logo dan About dikembalikan ke komposisi serta sistem visual PNG final: hitam–off-white–lime, foto membulat dan tombol pill. Tipografi/padding HP dirapikan; fitur dan koreksi terbaru tetap. Bahan & Ukuran tidak ditambahkan kembali ke landing. QA 24 kombinasi viewport serta empat batas modal lulus tanpa error JavaScript. Lihat docs/28-RESTORE-ORIGINAL-DESIGN-THEME.md dan qa/THEME-RESTORE-RESULTS.json.

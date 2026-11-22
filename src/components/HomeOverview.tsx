@@ -2,12 +2,7 @@ import { useState } from "react";
 import { FeaturedCarousel } from "./FeaturedCarousel";
 import { OrderCardStack } from "./OrderCardStack";
 import { LandingDetailStudio } from "./LandingDetailStudio";
-import {
-  constructionDetails,
-  editorialDetails,
-  extraJerseyDetails,
-  heroJerseyDetails,
-} from "@/lib/product-photos";
+import { constructionDetails, extraJerseyDetails } from "@/lib/product-photos";
 import { catalogueFeaturedProducts } from "@/lib/featured-selection";
 import { startingJerseyPriceLabel } from "@/lib/quotation";
 import { catalogue } from "@/lib/catalogue";
@@ -38,53 +33,53 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
     collection === "jersey" ? "/katalog" : "/katalog?jenis=motif#pilihan-desain";
   const previews = [
     {
-      id: editorialDetails[0].id,
-      image: editorialDetails[0].image,
-      title: "Logo & identitas",
-      text: "Lihat referensi benang bordir dan penempatan simbol dari dekat.",
+      id: constructionDetails[0].id,
+      image: constructionDetails[0].image,
+      title: "Patch & label",
+      text: "Patch kotak Insafi dan jalur jahitan pada tepi bawah jersey.",
+    },
+    {
+      id: constructionDetails[1].id,
+      image: constructionDetails[1].image,
+      title: "Label leher",
+      text: "Label woven pada bagian dalam leher jersey.",
     },
     {
       id: constructionDetails[5].id,
       image: constructionDetails[5].image,
-      title: "Kerah & karakter",
-      text: "Perhatikan bentuk kerah dan komposisi desain.",
-    },
-    {
-      id: editorialDetails[3].id,
-      image: editorialDetails[3].image,
-      title: "Kain & finishing",
-      text: "Intip referensi rib, tepi lengan, dan jalur jahitan.",
+      title: "Detail kerah",
+      text: "Pertemuan rib dan sambungan jahitan pada kerah.",
     },
     {
       id: extraJerseyDetails[0].id,
       image: extraJerseyDetails[0].image,
       title: "Logo 3D",
-      text: "Lihat permukaan timbul dan tepi logo dari dekat.",
+      text: "Permukaan logo timbul pada kain jersey hitam.",
     },
     {
       id: extraJerseyDetails[1].id,
       image: extraJerseyDetails[1].image,
-      title: "DTF & aplikasi logo",
-      text: "Contoh logo dengan hasil matte pada kain ivory.",
+      title: "Aplikasi DTF",
+      text: "Aplikasi logo hijau pada kain jersey ivory.",
     },
     {
-      id: heroJerseyDetails[6].id,
-      image: heroJerseyDetails[6].image,
-      title: "Rib & jahitan",
-      text: "Aksen hijau, susunan rib, dan pertemuan jahitan.",
+      id: constructionDetails[2].id,
+      image: constructionDetails[2].image,
+      title: "Jahitan dalam",
+      text: "Jalur jahitan obras di sisi dalam jersey.",
     },
   ];
   return (
     <div className="home-overview">
-      <section className="overview-section overview-collection" id="koleksi">
+      <section className="overview-section overview-collection ins-collection" id="koleksi">
         <div className="container">
           <div className="overview-head">
             <div>
               <span className="eyebrow">KOLEKSI PILIHAN</span>
               <h2>
-                GAYA TIM.
+                Pilih desain
                 <br />
-                IDENTITAS SENDIRI.
+                timmu.
               </h2>
             </div>
             <p>
@@ -139,22 +134,17 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
 
       <LandingDetailStudio details={previews} />
 
-      <section className="overview-section overview-next" id="harga">
+      <section className="overview-section overview-next ins-home-next" id="harga">
         <div className="container overview-next-grid">
           <div className="overview-price" data-motion="reveal">
-            <span className="eyebrow">HARGA JERSEY CUSTOM</span>
-            <h2>
-              JERSEY
-              <br />
-              UNTUK TIMMU.
-            </h2>
-            <p className="overview-price-number">
+            <span className="eyebrow">JERSEY CUSTOM</span>
+            <h2 className="overview-price-number ins-price-title">
               <span>Mulai dari</span>
               <strong>
                 {startingJerseyPriceLabel}
                 <small>/pcs</small>
               </strong>
-            </p>
+            </h2>
             <p>
               Minimum order 12 pcs. Harga menyesuaikan jumlah, bahan, dan aplikasi logo. Admin bantu
               susun penawaran untuk timmu.
@@ -170,12 +160,8 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
           </div>
           <div className="overview-order">
             <div>
-              <span className="eyebrow">CARA PESAN</span>
-              <h2>
-                PESAN MUDAH.
-                <br />
-                LANGKAH JELAS.
-              </h2>
+              <span className="eyebrow">DARI KONSULTASI SAMPAI KIRIM</span>
+              <h2>Cara pesan.</h2>
             </div>
             <OrderCardStack steps={steps} />
             <a className="overview-text-link" href="/how-to-order">

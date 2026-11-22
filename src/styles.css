@@ -7,7 +7,9 @@
 @import "./signature-motion.css";
 @import "./size-order-refinements.css";
 @import "./landing-polish.css";
-@import "./theme-fidelity.css";
+@import "./design-refined.css";
+@import "./material-refined.css";
+@import "./about-refined.css";
 
 @custom-variant dark (&:is(.dark *));
 
