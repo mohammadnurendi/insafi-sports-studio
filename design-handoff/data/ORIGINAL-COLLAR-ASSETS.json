@@ -1,0 +1,383 @@
+{
+  "source": "User-provided Kerah-Jersey-HD-25-Gambar.zip",
+  "date": "2026-11-22",
+  "archiveSha256": "c3836523210f4df8a2c3089d99926836c20447680f3007cf260bb3119dce2a03",
+  "transformation": "Full PNGs copied byte-for-byte; 384 × 384 lossless WebP thumbnails resized from entire canvas, without redrawing, cropping, or recoloring.",
+  "models": [
+    {
+      "id": "normal-01",
+      "name": "Normal 1",
+      "group": "Normal",
+      "image": "/media/collars/original/normal-01-thumb.webp",
+      "fullImage": "/media/collars/original/normal-01.png",
+      "archiveEntry": "Normal 1.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "bc5a7ff96d1e7d93b415e9b1ee9778c2563d70e54d19e32a96cd2ba5d26cfc04",
+      "thumbnailSha256": "e0af1961284d19d1e2fe55b0a56cf751df41c02f22945832ddf00c5773aab371",
+      "sourcePreserved": true
+    },
+    {
+      "id": "normal-02",
+      "name": "Normal 2",
+      "group": "Normal",
+      "image": "/media/collars/original/normal-02-thumb.webp",
+      "fullImage": "/media/collars/original/normal-02.png",
+      "archiveEntry": "Normal 2.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "e307b21c663981d4e2aff79440bf282a9840b507980f65079308bd4db5d8bef0",
+      "thumbnailSha256": "0d3521c484efb2ae9c6139eb9eff852d047ca04a1263d91322eb6fea6316f492",
+      "sourcePreserved": true
+    },
+    {
+      "id": "normal-03",
+      "name": "Normal 3",
+      "group": "Normal",
+      "image": "/media/collars/original/normal-03-thumb.webp",
+      "fullImage": "/media/collars/original/normal-03.png",
+      "archiveEntry": "Normal 3.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "68684b9f20de9d38d0991cd6e8641cd50d37b13a4fb16f4e7995715f89b73223",
+      "thumbnailSha256": "fe4c560a636a497048637a72c4ecebccba2030ef9622c15f7fedd92264a2612e",
+      "sourcePreserved": true
+    },
+    {
+      "id": "normal-04",
+      "name": "Normal 4",
+      "group": "Normal",
+      "image": "/media/collars/original/normal-04-thumb.webp",
+      "fullImage": "/media/collars/original/normal-04.png",
+      "archiveEntry": "Normal 4.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "efd2a8c5c8ee40aa2d4cdfc438a146df4c386658bbcc53f8e781e5a7758d7eb6",
+      "thumbnailSha256": "540e110377cf8e3eeb8560209bdb8b153ab0b71bdcab7c01d454b09789dc07f2",
+      "sourcePreserved": true
+    },
+    {
+      "id": "normal-05",
+      "name": "Normal 5",
+      "group": "Normal",
+      "image": "/media/collars/original/normal-05-thumb.webp",
+      "fullImage": "/media/collars/original/normal-05.png",
+      "archiveEntry": "Normal 5.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "f863abcaaf3538c97aebcddbea84426206aee486096ba96d7469d055fe138107",
+      "thumbnailSha256": "d3d4f7729e3d0aec882ed7c15c307c7b1bcf4f79cf4256f0a395535461f61e11",
+      "sourcePreserved": true
+    },
+    {
+      "id": "normal-06",
+      "name": "Normal 6",
+      "group": "Normal",
+      "image": "/media/collars/original/normal-06-thumb.webp",
+      "fullImage": "/media/collars/original/normal-06.png",
+      "archiveEntry": "Normal 6.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "b35c2cdb1bddc2fd42b30513911ea3c2dfaffed32da05fe4de7ce3df6be4a849",
+      "thumbnailSha256": "a5d51424df78c919bde380bd27df1af86a579dd650c8ddd168073f7ad8e5c5eb",
+      "sourcePreserved": true
+    },
+    {
+      "id": "normal-07",
+      "name": "Normal 7",
+      "group": "Normal",
+      "image": "/media/collars/original/normal-07-thumb.webp",
+      "fullImage": "/media/collars/original/normal-07.png",
+      "archiveEntry": "Normal 7.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "4e8070bc8d572986fec69482b5dc58f59e73888faa0a70e6e84f14a284e02cc1",
+      "thumbnailSha256": "662573bd2c3ffbe1aca05c2104f9568923fda76212c539ee7a0a2df2daa86525",
+      "sourcePreserved": true
+    },
+    {
+      "id": "normal-08",
+      "name": "Normal 8",
+      "group": "Normal",
+      "image": "/media/collars/original/normal-08-thumb.webp",
+      "fullImage": "/media/collars/original/normal-08.png",
+      "archiveEntry": "Normal 8.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "e561c91b1e1f6d027faedf3ca835f1edf11ab0ea3b4ac79cc218f0378165661a",
+      "thumbnailSha256": "2a4faabfaf48807b104954a42d2b81d3f9db41a056a612ad5f5048bbb73e1309",
+      "sourcePreserved": true
+    },
+    {
+      "id": "normal-09",
+      "name": "Normal 9",
+      "group": "Normal",
+      "image": "/media/collars/original/normal-09-thumb.webp",
+      "fullImage": "/media/collars/original/normal-09.png",
+      "archiveEntry": "Normal 9.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "41c21eea89ecc6cda715ea2e901012fab9df7422c4a22837c8dac74f5dd32013",
+      "thumbnailSha256": "c8225a4d25d0f0f4b020fe9d1c59900145f4549ef6d87a83f46b477077385375",
+      "sourcePreserved": true
+    },
+    {
+      "id": "normal-10",
+      "name": "Normal 10",
+      "group": "Normal",
+      "image": "/media/collars/original/normal-10-thumb.webp",
+      "fullImage": "/media/collars/original/normal-10.png",
+      "archiveEntry": "Normal 10.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "731849c635d9d9b4b626470f4b9d2e695231ecf7e232ef783f05bd281aa65664",
+      "thumbnailSha256": "105cab5115ba5c8d689a51da1760485db6f6041187170683d40be03fa9298ea1",
+      "sourcePreserved": true
+    },
+    {
+      "id": "normal-11",
+      "name": "Normal 11",
+      "group": "Normal",
+      "image": "/media/collars/original/normal-11-thumb.webp",
+      "fullImage": "/media/collars/original/normal-11.png",
+      "archiveEntry": "Normal 11.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "60c6c067dba75fc3da9a291a5c2d80c8a10147bc139df376507a8f8d5ae6660b",
+      "thumbnailSha256": "38265cc011e517abb8819c4ecade276468ab4fec2706db9526c48eefeae4f64d",
+      "sourcePreserved": true
+    },
+    {
+      "id": "normal-12",
+      "name": "Normal 12",
+      "group": "Normal",
+      "image": "/media/collars/original/normal-12-thumb.webp",
+      "fullImage": "/media/collars/original/normal-12.png",
+      "archiveEntry": "Normal 12.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "24a4b95b0134dc345818237d43b2022fe751e142acb352a5981ae13e90b64da6",
+      "thumbnailSha256": "75a1640c18459adce9834d34a9c93e3aecd7d02d0943073f8609886fde525bd0",
+      "sourcePreserved": true
+    },
+    {
+      "id": "normal-13",
+      "name": "Normal 13",
+      "group": "Normal",
+      "image": "/media/collars/original/normal-13-thumb.webp",
+      "fullImage": "/media/collars/original/normal-13.png",
+      "archiveEntry": "Normal 13.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "e760dc2a29c716025bba3726eb2037cbee5ab14fe86e2994e7d3ca0fa97299ab",
+      "thumbnailSha256": "b71936eb12a0b4645af3758ab2bbb7a93bc249a52c658bbc90340dcc0ba359e3",
+      "sourcePreserved": true
+    },
+    {
+      "id": "normal-14",
+      "name": "Normal 14",
+      "group": "Normal",
+      "image": "/media/collars/original/normal-14-thumb.webp",
+      "fullImage": "/media/collars/original/normal-14.png",
+      "archiveEntry": "Normal 14.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "0500d736e02f374a0c0516f93ab8f135a2642eb9e98b55b9752b20d763c84a07",
+      "thumbnailSha256": "d4fd234359d9f3f5ae658641614ba093fb4e73929ba5b1b62668145bbbcdc6e1",
+      "sourcePreserved": true
+    },
+    {
+      "id": "normal-15",
+      "name": "Normal 15",
+      "group": "Normal",
+      "image": "/media/collars/original/normal-15-thumb.webp",
+      "fullImage": "/media/collars/original/normal-15.png",
+      "archiveEntry": "Normal 15.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "e3f33caae44c9c8fd5a0066bf0313be87adb5c0919936da473b1e6dc8214568d",
+      "thumbnailSha256": "812ca3893833027fdc688ebe70e674a0e1d6dae1c42eef73e2c8e4b2b26c936b",
+      "sourcePreserved": true
+    },
+    {
+      "id": "normal-16",
+      "name": "Normal 16",
+      "group": "Normal",
+      "image": "/media/collars/original/normal-16-thumb.webp",
+      "fullImage": "/media/collars/original/normal-16.png",
+      "archiveEntry": "Normal 16.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "121fe7f7d6f36a65cb340b950d09100d8bae0ef91d25f740c3a2ccc3ac10035d",
+      "thumbnailSha256": "29c82c64ca3f70b0114284fa37670ddb4de12445df3e429ea3027bdd5b6f5352",
+      "sourcePreserved": true
+    },
+    {
+      "id": "classic-01",
+      "name": "Classic 1",
+      "group": "Classic",
+      "image": "/media/collars/original/classic-01-thumb.webp",
+      "fullImage": "/media/collars/original/classic-01.png",
+      "archiveEntry": "Classic 1.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "1cb6801d0bbdcc33330d3e66b6711f61f49c062ea3b8853c4decdfb28a84f0be",
+      "thumbnailSha256": "a7676c18fe9960fac91dcd05bd79c168e8649dcbb994ca0bad9a21d4bdac8e36",
+      "sourcePreserved": true
+    },
+    {
+      "id": "classic-02",
+      "name": "Classic 2",
+      "group": "Classic",
+      "image": "/media/collars/original/classic-02-thumb.webp",
+      "fullImage": "/media/collars/original/classic-02.png",
+      "archiveEntry": "Classic 2.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "63fe043e13d123f3731af5b1cdfb33087285913d8405e28a54bef92bfdc07b2d",
+      "thumbnailSha256": "f169a3826a11842374b32cc9d8945221530ae34ea33d52bfd93752e6f348c99b",
+      "sourcePreserved": true
+    },
+    {
+      "id": "classic-03",
+      "name": "Classic 3",
+      "group": "Classic",
+      "image": "/media/collars/original/classic-03-thumb.webp",
+      "fullImage": "/media/collars/original/classic-03.png",
+      "archiveEntry": "Classic 3.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "7cdbfb7f44b13881c0adb938cecc164792360dc5b1ef58873210072783c309b2",
+      "thumbnailSha256": "3456c47bf17ef5657e61a10d645a9d1a8add00a588bf38ec57a4573d21c6fa4d",
+      "sourcePreserved": true
+    },
+    {
+      "id": "classic-04",
+      "name": "Classic 4",
+      "group": "Classic",
+      "image": "/media/collars/original/classic-04-thumb.webp",
+      "fullImage": "/media/collars/original/classic-04.png",
+      "archiveEntry": "Classic 4.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "bbba5321240684009981bc28cc48e4653c4d57f2b68af2363417957612d28e39",
+      "thumbnailSha256": "f99e9646f46a1b5e564ed128fd433680e8e65dac044c3b71329d2ef57b10bf16",
+      "sourcePreserved": true
+    },
+    {
+      "id": "classic-05",
+      "name": "Classic 5",
+      "group": "Classic",
+      "image": "/media/collars/original/classic-05-thumb.webp",
+      "fullImage": "/media/collars/original/classic-05.png",
+      "archiveEntry": "Classic 5.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "8e167ac500ea372c19df4200acf652eb67c3f8bba64d34a482f4f4c82dbd5f97",
+      "thumbnailSha256": "d3231b9bf2c8fb48af6c320289862bb13e35e54e4aa44aaa9128b5d48ef19fbd",
+      "sourcePreserved": true
+    },
+    {
+      "id": "classic-06",
+      "name": "Classic 6",
+      "group": "Classic",
+      "image": "/media/collars/original/classic-06-thumb.webp",
+      "fullImage": "/media/collars/original/classic-06.png",
+      "archiveEntry": "Classic 6.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "e9827544d6db11a2c4562aa66359e2131bc32604f180b38692db5ad56cff8715",
+      "thumbnailSha256": "f080093146f6c23470810237d025fc92af502036d097ad9060a18753bb412d1e",
+      "sourcePreserved": true
+    },
+    {
+      "id": "classic-07",
+      "name": "Classic 7",
+      "group": "Classic",
+      "image": "/media/collars/original/classic-07-thumb.webp",
+      "fullImage": "/media/collars/original/classic-07.png",
+      "archiveEntry": "Classic 7.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "917e29b1b09b3b3647648e0c0559d830a710ac6c61114eacb16cbea7961cc6b7",
+      "thumbnailSha256": "1918e66d17cde25ba1b79cbb765de977e53f368d62122f5f4401efa69c7b7959",
+      "sourcePreserved": true
+    },
+    {
+      "id": "classic-08",
+      "name": "Classic 8",
+      "group": "Classic",
+      "image": "/media/collars/original/classic-08-thumb.webp",
+      "fullImage": "/media/collars/original/classic-08.png",
+      "archiveEntry": "Classic 8.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "2c151987299cff0a0b5a7d30ac61214f2406a66d9298cdde518a85f02346bc65",
+      "thumbnailSha256": "42a7e27ded9e1c61b045e942ffea35b52bc2619aac80633b0cf0c20eed74b4cd",
+      "sourcePreserved": true
+    },
+    {
+      "id": "classic-09",
+      "name": "Classic 9",
+      "group": "Classic",
+      "image": "/media/collars/original/classic-09-thumb.webp",
+      "fullImage": "/media/collars/original/classic-09.png",
+      "archiveEntry": "Classic 9.png",
+      "originalDimensions": [
+        1500,
+        1500
+      ],
+      "fullSha256": "9991cb2e55fb25801f3e7ef809549cf7bffa6ba7d2dce62acd1febe7150dc3b5",
+      "thumbnailSha256": "783e2e9cdca645240bb6e7e1a60b3a365ae563dff074555a0b2cee5ce59ce629",
+      "sourcePreserved": true
+    }
+  ]
+}

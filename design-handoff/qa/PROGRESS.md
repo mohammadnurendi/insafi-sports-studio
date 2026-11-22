@@ -1,5 +1,16 @@
 # Progress implementasi
 
+## 25 gambar kerah asli dari ZIP user
+
+22 November 2026 — branch `fix/original-collar-photos`.
+
+- ZIP `Kerah-Jersey-HD-25-Gambar.zip` sudah diterima. Seluruh 25 PNG 1500 × 1500 dipasang: Normal 1–16 dan Classic 1–9, berurutan numerik.
+- Preview memakai PNG asli identik per byte. Thumbnail lingkaran memakai WebP lossless yang mengecilkan kanvas utuh tanpa mengubah bentuk/warna, dengan empat kolom desktop dan tiga kolom pada HP.
+- Setiap model bisa diperbesar dan dibawa ke admin dengan nama, kelompok ukuran, lebar acuan, dan harga yang sesuai. Pilihan lama dihapus saat berganti kelompok kerah.
+- Enam kelompok pemeriksaan, 25 preview, 50 hash aset, 12 kombinasi kelompok/viewport (320–1440 px), dan pemulihan fokus saat ditutup lulus. Tidak ada error JavaScript atau bentuk yang terpotong lingkaran.
+- Build produksi, TypeScript, lint (nol error; enam peringatan Fast Refresh existing), Prettier, serta pemeriksaan diff lulus. Rincian di `docs/19-ORIGINAL-COLLAR-PHOTOS.md` dan `qa/ORIGINAL-COLLAR-REVIEW.md`.
+- Kendala file kerah pada catatan PR18 di bawah sudah diselesaikan oleh unggahan ZIP ini. Hero, tabel ukuran, About Us, dan halaman lain dipertahankan.
+
 ## Revisi About Us, gambar pengukuran, dan harga kerah
 
 22 November 2026 — branch `feat/size-chart-original-collars`.

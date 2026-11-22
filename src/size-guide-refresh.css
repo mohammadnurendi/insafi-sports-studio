@@ -104,6 +104,12 @@
   color: #111713;
   border-color: #c4ef00;
 }
+.original-collar-hint {
+  margin: 22px 0 0;
+  color: #becbc1;
+  font-size: 12px;
+  line-height: 1.6;
+}
 .original-collar-consult {
   margin-top: 30px;
   border-top: 1px solid #425047;
@@ -195,7 +201,7 @@
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 22px 14px;
-  margin-top: 30px;
+  margin-top: 24px;
 }
 .original-collar-option {
   padding: 0;
@@ -212,12 +218,18 @@
   width: 100%;
   border-radius: 50%;
   background: #fff;
-  padding: 14%;
+  padding: 4%;
+  overflow: hidden;
   outline: 2px solid transparent;
   outline-offset: 5px;
 }
 .original-collar-option[aria-pressed="true"] > span {
   outline-color: #c4ef00;
+}
+.original-collar-option:focus-visible {
+  outline: 2px solid #c4ef00;
+  outline-offset: 7px;
+  border-radius: 8px;
 }
 .original-collar-option img {
   width: 100%;
@@ -230,8 +242,15 @@
   margin-top: 13px;
 }
 .original-collar-dialog .dialog-image {
-  width: min(100%, 600px);
+  width: min(100%, 500px);
+  height: auto;
+  max-height: 45dvh;
   background: #fff;
+}
+.original-collar-dialog .original-collar-button-note {
+  margin: 0;
+  font-size: 13px;
+  color: #5c6b60;
 }
 @media (max-width: 800px) {
   .original-collar-layout {
@@ -269,5 +288,10 @@
   }
   .original-collar-sheet {
     padding: 24px 20px;
+  }
+}
+@media (max-width: 480px) {
+  .original-collar-circles {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }

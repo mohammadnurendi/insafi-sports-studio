@@ -11,7 +11,9 @@ User meminta gambar jersey pengukuran diperbaiki; ilustrasi kerah lama diganti p
 - Harga dari acuan user: Normal/Reguler gratis, Classic tambahan Rp10.000, kancing tambahan Rp2.000. Harga ini adalah tambahan, bukan harga jersey.
 - Kelompok Normal/Reguler dan Classic memiliki selection dan pesan admin yang mengikuti pilihan. Ilustrasi generik 14 tipe sebelumnya dihapus dari halaman.
 
-## Kerah asli: masih menunggu file
+## Kerah asli: status saat PR18
+
+**Pembaruan:** user kemudian mengunggah `Kerah-Jersey-HD-25-Gambar.zip`. Semua 25 gambar asli tersedia dan dipasang pada revisi berikutnya. Lihat `19-ORIGINAL-COLLAR-PHOTOS.md`. Uraian kendala di bawah mencatat kondisi sebelum ZIP diterima.
 
 Gambar inline dapat dibaca secara visual, termasuk lembar lengkap 25 model yang dikirim user, tetapi tidak tersedia sebagai file di `/workspace/attachments`. User telah diminta mengirim PNG/JPG sebagai berkas atau ZIP, atau memberikan tautan unduh.
 

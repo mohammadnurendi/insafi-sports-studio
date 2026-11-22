@@ -34,52 +34,65 @@ export function OriginalCollarOptions({
             ))}
           </div>
           {models.length > 0 ? (
-            <div className="original-collar-circles">
-              {models.map((model) => (
-                <Dialog key={model.id}>
-                  <DialogTrigger asChild>
-                    <button
-                      className="original-collar-option"
-                      type="button"
-                      aria-label={`Perbesar kerah ${model.name}`}
-                      aria-pressed={selectedId === model.id}
-                      onClick={() => onSelect(model.id)}
-                    >
-                      <span>
-                        <img
-                          src={model.image}
-                          alt={`Gambar asli kerah ${model.name}`}
-                          loading="lazy"
-                        />
-                      </span>
-                      <b>{model.name}</b>
-                    </button>
-                  </DialogTrigger>
-                  <DialogContent className="dialog site-dialog original-collar-dialog">
-                    <DialogTitle>{model.name}</DialogTitle>
-                    <DialogDescription>Gambar kerah asli dan detail pilihan.</DialogDescription>
-                    <img
-                      className="dialog-image"
-                      src={model.fullImage}
-                      alt={`Preview besar kerah ${model.name}`}
-                    />
-                    <p>
-                      {model.group === "Normal"
-                        ? "Normal / Reguler · Gratis"
-                        : "Classic · Tambahan Rp10.000"}
-                    </p>
-                    <a
-                      className="pill"
-                      href={whatsappUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Tanya kerah ini ke admin ↗
-                    </a>
-                  </DialogContent>
-                </Dialog>
-              ))}
-            </div>
+            <>
+              <p className="original-collar-hint">
+                {models.length} pilihan · Klik model untuk melihat lebih dekat.
+              </p>
+              <div className="original-collar-circles">
+                {models.map((model) => (
+                  <Dialog key={model.id}>
+                    <DialogTrigger asChild>
+                      <button
+                        className="original-collar-option"
+                        type="button"
+                        aria-label={`Perbesar kerah ${model.name}`}
+                        aria-pressed={selectedId === model.id}
+                        onClick={() => onSelect(model.id)}
+                      >
+                        <span>
+                          <img
+                            src={model.image}
+                            alt={`Gambar asli kerah ${model.name}`}
+                            width={384}
+                            height={384}
+                            loading="lazy"
+                            decoding="async"
+                          />
+                        </span>
+                        <b>{model.name}</b>
+                      </button>
+                    </DialogTrigger>
+                    <DialogContent className="dialog site-dialog original-collar-dialog">
+                      <DialogTitle>{model.name}</DialogTitle>
+                      <DialogDescription>
+                        Lihat bentuk dan detail model kerah pilihanmu.
+                      </DialogDescription>
+                      <img
+                        className="dialog-image"
+                        src={model.fullImage}
+                        alt={`Preview besar kerah ${model.name}`}
+                        width={1500}
+                        height={1500}
+                      />
+                      <p>
+                        {model.group === "Normal"
+                          ? "Normal / Reguler · Gratis"
+                          : "Classic · Tambahan Rp10.000"}
+                      </p>
+                      <p className="original-collar-button-note">Tambahan kancing +Rp2.000.</p>
+                      <a
+                        className="pill"
+                        href={whatsappUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Tanya kerah ini ke admin ↗
+                      </a>
+                    </DialogContent>
+                  </Dialog>
+                ))}
+              </div>
+            </>
           ) : (
             <div className="original-collar-consult">
               <p className="original-collar-consult-title">

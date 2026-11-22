@@ -1,0 +1,219 @@
+{
+  "base": "http://127.0.0.1:3200",
+  "tests": [
+    {
+      "name": "25 distinct original PNGs preserved byte-for-byte, with lightweight thumbnails",
+      "pass": true
+    },
+    {
+      "name": "Normal and Classic keep numeric order and every model opens its matching full-size preview",
+      "pass": true
+    },
+    {
+      "name": "Changing group clears the prior model and synchronizes prices and contextual consultation",
+      "pass": true
+    },
+    {
+      "name": "Circle grid, artwork, preview and consultation remain usable at six viewport widths",
+      "pass": true
+    },
+    {
+      "name": "Approved size table and hero stay intact after the collar update",
+      "pass": true
+    },
+    {
+      "name": "Browser has no JavaScript errors",
+      "pass": true
+    }
+  ],
+  "assets": [
+    {
+      "name": "Normal 1",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Normal 2",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Normal 3",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Normal 4",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Normal 5",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Normal 6",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Normal 7",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Normal 8",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Normal 9",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Normal 10",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Normal 11",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Normal 12",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Normal 13",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Normal 14",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Normal 15",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Normal 16",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Classic 1",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Classic 2",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Classic 3",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Classic 4",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Classic 5",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Classic 6",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Classic 7",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Classic 8",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    },
+    {
+      "name": "Classic 9",
+      "originalHashMatches": true,
+      "thumbnailHashMatches": true
+    }
+  ],
+  "responsive": [
+    {
+      "width": 320,
+      "group": "Normal",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "group": "Classic",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "group": "Normal",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "group": "Classic",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "group": "Normal",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "group": "Classic",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "group": "Normal",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "group": "Classic",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "group": "Normal",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "group": "Classic",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "group": "Normal",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "group": "Classic",
+      "pass": true
+    }
+  ],
+  "errors": []
+}
