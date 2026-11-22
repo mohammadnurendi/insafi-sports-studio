@@ -1,5 +1,14 @@
 # Progress implementasi
 
+## Saran ukuran dan alur pemesanan mengikuti scroll
+
+22 November 2026 — branch `fix/size-advice-order-scroll`.
+
+- Halaman Harga serta tautannya di menu/footer dihapus; URL lama redirect 301 ke teaser harga Home. Penawaran tetap melalui admin.
+- Lebar jersey menghasilkan ukuran terdekat, sorotan baris, dan alternatif lebih longgar berdasarkan tabel Insafi. Dewasa 55 cm → L (54 cm), alternatif XL (56 cm). Kelompok anak, desimal, nilai tidak valid, dan batas tabel ditangani. Label/input/unit/hasil dirapikan.
+- Garis dan ikon lime delapan langkah How to Order mengikuti scroll dua arah, dengan penanda langkah aktif dan reduced motion.
+- Bukti pemeriksaan di `qa/SIZE-ORDER-RESULTS.json`; keputusan di `docs/23-SIZE-ADVICE-ORDER-SCROLL.md`. Revisi disiapkan untuk review, belum digabung ke main.
+
 ## Transisi signature dan marquee penuh selebar layar
 
 22 November 2026 — branch `feat/signature-motion-marquee`.
