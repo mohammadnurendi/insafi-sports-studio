@@ -1,0 +1,579 @@
+{
+  "base": "http://localhost:3210",
+  "viewports": [
+    {
+      "width": 320,
+      "route": "/size-chart",
+      "doc": 320,
+      "viewport": 320,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/katalog",
+      "doc": 320,
+      "viewport": 320,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/",
+      "doc": 320,
+      "viewport": 320,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/material",
+      "doc": 320,
+      "viewport": 320,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/portofolio",
+      "doc": 320,
+      "viewport": 320,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/contact",
+      "doc": 320,
+      "viewport": 320,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/how-to-order",
+      "doc": 320,
+      "viewport": 320,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/about-us",
+      "doc": 320,
+      "viewport": 320,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/size-chart",
+      "doc": 390,
+      "viewport": 390,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/material",
+      "doc": 390,
+      "viewport": 390,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "doc": 390,
+      "viewport": 390,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/katalog",
+      "doc": 390,
+      "viewport": 390,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/how-to-order",
+      "doc": 390,
+      "viewport": 390,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/about-us",
+      "doc": 390,
+      "viewport": 390,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/portofolio",
+      "doc": 390,
+      "viewport": 390,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/contact",
+      "doc": 390,
+      "viewport": 390,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/material",
+      "doc": 768,
+      "viewport": 768,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/katalog",
+      "doc": 768,
+      "viewport": 768,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "doc": 768,
+      "viewport": 768,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/size-chart",
+      "doc": 768,
+      "viewport": 768,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/portofolio",
+      "doc": 768,
+      "viewport": 768,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/about-us",
+      "doc": 768,
+      "viewport": 768,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/how-to-order",
+      "doc": 768,
+      "viewport": 768,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/contact",
+      "doc": 768,
+      "viewport": 768,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "route": "/",
+      "doc": 1024,
+      "viewport": 1024,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "route": "/katalog",
+      "doc": 1024,
+      "viewport": 1024,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "route": "/material",
+      "doc": 1024,
+      "viewport": 1024,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "route": "/size-chart",
+      "doc": 1024,
+      "viewport": 1024,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "route": "/about-us",
+      "doc": 1024,
+      "viewport": 1024,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "route": "/portofolio",
+      "doc": 1024,
+      "viewport": 1024,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "route": "/contact",
+      "doc": 1024,
+      "viewport": 1024,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "route": "/how-to-order",
+      "doc": 1024,
+      "viewport": 1024,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/material",
+      "doc": 1440,
+      "viewport": 1440,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/size-chart",
+      "doc": 1440,
+      "viewport": 1440,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/katalog",
+      "doc": 1440,
+      "viewport": 1440,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "doc": 1440,
+      "viewport": 1440,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/about-us",
+      "doc": 1440,
+      "viewport": 1440,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/portofolio",
+      "doc": 1440,
+      "viewport": 1440,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/contact",
+      "doc": 1440,
+      "viewport": 1440,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/how-to-order",
+      "doc": 1440,
+      "viewport": 1440,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "route": "/",
+      "doc": 1920,
+      "viewport": 1920,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "route": "/material",
+      "doc": 1920,
+      "viewport": 1920,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "route": "/katalog",
+      "doc": 1920,
+      "viewport": 1920,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "route": "/size-chart",
+      "doc": 1920,
+      "viewport": 1920,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "route": "/about-us",
+      "doc": 1920,
+      "viewport": 1920,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "route": "/how-to-order",
+      "doc": 1920,
+      "viewport": 1920,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "route": "/portofolio",
+      "doc": 1920,
+      "viewport": 1920,
+      "footerFits": true,
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "route": "/contact",
+      "doc": 1920,
+      "viewport": 1920,
+      "footerFits": true,
+      "pass": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "Home 6 direct photo previews/Escape and no materials teaser",
+      "pass": true
+    },
+    {
+      "name": "Logo 5 photos, rail arrows/keyboard, photo preview and contextual WA",
+      "pass": true
+    },
+    {
+      "name": "Size recommendation and25 original collar images",
+      "pass": true
+    },
+    {
+      "name": "Catalogue28single featured designs,16sets and18motifs retained",
+      "pass": true
+    },
+    {
+      "name": "About composition has real image narrative, no old card/stat grids",
+      "pass": true
+    },
+    {
+      "name": "Mobile menu keyboard/Escape, reduced-motion navigation and Back clear curtain",
+      "pass": true
+    },
+    {
+      "name": "Material source order and mobile choices precede photograph; WA/zoom retained",
+      "pass": true
+    },
+    {
+      "name": "Logo and Jersey end-card clamping/wrap/keyboard at390and1440",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "materialOrder": {
+    "widths": [
+      {
+        "width": 320,
+        "fit": true,
+        "order": {
+          "picker": 863.421875,
+          "photo": 1189.765625,
+          "send": 1622.046875,
+          "visualBottom": 1594.046875,
+          "source": ["ins-material-picker", "ins-material-visual", "ins-material-send"]
+        },
+        "pass": true
+      },
+      {
+        "width": 390,
+        "fit": true,
+        "order": {
+          "picker": 869.984375,
+          "photo": 1196.328125,
+          "send": 1686.234375,
+          "visualBottom": 1658.234375,
+          "source": ["ins-material-picker", "ins-material-visual", "ins-material-send"]
+        },
+        "pass": true
+      },
+      {
+        "width": 768,
+        "fit": true,
+        "order": {
+          "picker": 669.4375,
+          "photo": 669.4375,
+          "send": 1049.4375,
+          "visualBottom": 1212.5,
+          "source": ["ins-material-picker", "ins-material-visual", "ins-material-send"]
+        },
+        "pass": true
+      },
+      {
+        "width": 1024,
+        "fit": true,
+        "order": {
+          "picker": 772.609375,
+          "photo": 772.609375,
+          "send": 1153.390625,
+          "visualBottom": 1360.859375,
+          "source": ["ins-material-picker", "ins-material-visual", "ins-material-send"]
+        },
+        "pass": true
+      },
+      {
+        "width": 1440,
+        "fit": true,
+        "order": {
+          "picker": 953.234375,
+          "photo": 953.234375,
+          "send": 1347.75,
+          "visualBottom": 1724.8125,
+          "source": ["ins-material-picker", "ins-material-visual", "ins-material-send"]
+        },
+        "pass": true
+      },
+      {
+        "width": 1920,
+        "fit": true,
+        "order": {
+          "picker": 957.375,
+          "photo": 957.375,
+          "send": 1354.96875,
+          "visualBottom": 1725.40625,
+          "source": ["ins-material-picker", "ins-material-visual", "ins-material-send"]
+        },
+        "pass": true
+      }
+    ],
+    "checks": [
+      "Source order picker/photo/send",
+      "Mobile class and fabric selection precedes image",
+      "CTA follows reference image and notes",
+      "Premium4 choices/Airwalk/WA/photo persists/zoomnextEscape"
+    ],
+    "errors": [],
+    "pass": true
+  },
+  "railEndCases": {
+    "results": [
+      {
+        "width": 390,
+        "kind": "logo",
+        "first": 315,
+        "end": {
+          "left": 1205,
+          "max": 1205,
+          "lastLeft": 74.4375,
+          "lastRight": 371.796875,
+          "railLeft": 18,
+          "railRight": 372
+        },
+        "pass": true
+      },
+      {
+        "width": 390,
+        "kind": "jersey",
+        "first": 290,
+        "end": {
+          "left": 7755,
+          "max": 7755,
+          "lastLeft": 95.953125,
+          "lastRight": 372.0625,
+          "railLeft": 18,
+          "railRight": 372
+        },
+        "pass": true
+      },
+      {
+        "width": 1440,
+        "kind": "logo",
+        "first": 408,
+        "end": {
+          "left": 738,
+          "max": 738,
+          "lastLeft": 974.015625,
+          "lastRight": 1359.859375,
+          "railLeft": 80.640625,
+          "railRight": 1359.359375
+        },
+        "pass": true
+      },
+      {
+        "width": 1440,
+        "kind": "jersey",
+        "first": 324,
+        "end": {
+          "left": 7768,
+          "max": 7768,
+          "lastLeft": 1051.78125,
+          "lastRight": 1359.453125,
+          "railLeft": 80.640625,
+          "railRight": 1359.359375
+        },
+        "pass": true
+      }
+    ],
+    "checks": [
+      "Next moves normally",
+      "Near-end next clamps to actual maximum",
+      "Last item fully visible at end",
+      "Next from end wraps0",
+      "Previous from0wrapsmax",
+      "Keyboard right from end wraps0"
+    ],
+    "errors": [],
+    "pass": true
+  }
+}

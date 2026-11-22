@@ -1,63 +1,58 @@
-import { useId, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
+
 type Detail = { id: string; image: string; title: string; text: string };
+
 export function LandingDetailStudio({ details }: { details: Detail[] }) {
-  const [selected, setSelected] = useState(0);
-  const [expanded, setExpanded] = useState(true);
-  const id = useId();
-  const photo = details[selected];
   return (
-    <section className="why theme-home-details" id="detail">
+    <section className="ins-detail" id="detail" aria-labelledby="ins-detail-title">
       <div className="container">
-        <div className="section-head">
+        <header className="ins-detail-heading" data-motion="reveal">
           <div>
-            <h2>
-              Why
+            <span className="ins-section-label">DETAIL JERSEY</span>
+            <h2 id="ins-detail-title">
+              Sampai ke
               <br />
-              Insafi<span>?</span>
+              jahitannya.
             </h2>
           </div>
-          <p>
-            Lihat dari dekat: logo, kerah, bahan, dan jahitan yang melengkapi identitas jersey
-            timmu.
-          </p>
-        </div>
-        <div className="theme-details-grid">
-          <a
-            className="theme-detail-photo"
-            href={`/portofolio?foto=${photo.id}`}
-            aria-label={`Perbesar ${photo.title.toLowerCase()}`}
-          >
-            <img src={photo.image} alt={photo.title} width="1080" height="1350" loading="lazy" />
-            <span aria-hidden="true">
-              <ArrowUpRight size={20} />
-            </span>
-          </a>
-          <div className="theme-detail-options">
-            {details.map((detail, index) => (
-              <div key={detail.id}>
-                <button
-                  type="button"
-                  aria-expanded={selected === index && expanded}
-                  aria-controls={`${id}-${index}`}
-                  onClick={() => {
-                    setExpanded(selected === index ? !expanded : true);
-                    setSelected(index);
-                  }}
-                >
-                  {detail.title}
-                  <span aria-hidden="true">{selected === index && expanded ? "−" : "+"}</span>
-                </button>
-                <div id={`${id}-${index}`} hidden={selected !== index || !expanded}>
-                  <p>{detail.text}</p>
-                  <a href={`/portofolio?foto=${detail.id}`}>Lihat detail foto ↗</a>
-                </div>
-              </div>
-            ))}
-            <a className="theme-all-details" href="/portofolio">
-              Lihat semua detail jersey <ArrowUpRight size={16} aria-hidden="true" />
+          <div className="ins-detail-intro">
+            <p>
+              Logo, kerah, label, dan jalur jahitan. Lihat dari dekat sebelum menentukan detail
+              jersey timmu.
+            </p>
+            <a className="ins-text-link" href="/portofolio">
+              Jelajahi semua detail <ArrowUpRight size={18} aria-hidden="true" />
             </a>
           </div>
+        </header>
+        <div className="ins-detail-spread">
+          {details.map((detail, index) => (
+            <figure
+              className={`ins-detail-frame ins-detail-frame-${index}`}
+              key={detail.id}
+              data-motion="reveal"
+            >
+              <a
+                href={`/portofolio?foto=${detail.id}`}
+                aria-label={`Perbesar foto ${detail.title.toLowerCase()}`}
+              >
+                <img
+                  src={detail.image}
+                  alt={detail.text}
+                  width="1080"
+                  height="1350"
+                  loading="lazy"
+                />
+                <span className="ins-photo-open" aria-hidden="true">
+                  <ArrowUpRight size={20} />
+                </span>
+              </a>
+              <figcaption>
+                <span>{detail.title}</span>
+                <ArrowUpRight size={15} aria-hidden="true" />
+              </figcaption>
+            </figure>
+          ))}
         </div>
       </div>
     </section>

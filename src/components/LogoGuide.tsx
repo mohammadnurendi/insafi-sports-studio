@@ -1,106 +1,154 @@
-import { useState } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { useId, useRef, type KeyboardEvent } from "react";
+import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 
 const techniques = [
   {
     id: "bordir",
     name: "Bordir",
     texture: "Tekstur benang",
-    text: "Logo dibentuk dengan jahitan benang. Ukuran dan kepadatan bordir perlu disesuaikan dengan kain jersey.",
+    photo: "embroidered-gold",
+    text: "Jahitan benang membentuk logo di atas kain. Ukuran dan kepadatannya disesuaikan dengan jersey.",
   },
   {
     id: "dtf",
     name: "DTF",
     texture: "Lapisan di permukaan",
-    text: "Desain dicetak pada film, lalu dipindahkan ke kain menggunakan panas dan tekanan. Bisa memuat logo dengan banyak warna.",
+    photo: "dtf-ivory",
+    text: "Desain dipindahkan dari film ke kain dengan panas dan tekanan. Dapat memuat logo dengan banyak warna.",
   },
   {
     id: "sublimasi",
     name: "Sublimasi",
-    texture: "Warna menyatu dengan serat",
-    text: "Tinta mewarnai serat polyester. Digunakan untuk motif, warna, nama, dan nomor yang menjadi bagian dari desain jersey.",
+    texture: "Warna pada serat",
+    photo: "sublimation-contour",
+    text: "Tinta mewarnai serat polyester. Motif, nama, dan nomor menjadi bagian dari desain jersey.",
   },
   {
     id: "patch",
     name: "Patch / emblem",
     texture: "Lencana terpisah",
-    text: "Logo dibuat sebagai lencana tersendiri, lalu dijahit atau diaplikasikan dengan panas sesuai jenis patch dan bahan.",
+    photo: "woven-patch",
+    text: "Logo dibuat sebagai lencana, lalu dijahit atau diaplikasikan dengan panas sesuai jenis patch dan kain.",
   },
   {
     id: "3d",
     name: "Logo 3D",
-    texture: "Efek timbul",
-    text: "Memberi dimensi pada identitas tim. Bahan, ketebalan, dan cara aplikasinya disesuaikan dengan bentuk logo serta jersey.",
+    texture: "Permukaan timbul",
+    photo: "raised-silicone",
+    text: "Logo memberi dimensi pada permukaan kain. Bahan dan cara aplikasinya mengikuti bentuk logo serta jersey.",
   },
 ];
 
-const photos = [
-  "embroidered-crest",
-  "dtf-ivory",
-  "sublimation-contour",
-  "woven-patch",
-  "raised-silicone",
-];
-
 export function LogoGuide() {
-  const [active, setActive] = useState(0);
-  const selected = techniques[active];
+  const rail = useRef<HTMLDivElement>(null);
+  const id = useId();
+  function move(direction: number) {
+    const element = rail.current;
+    const first = element?.querySelector<HTMLElement>("article");
+    if (!element || !first) return;
+    const second = first.nextElementSibling as HTMLElement | null;
+    const step = second
+      ? second.offsetLeft - first.offsetLeft
+      : first.getBoundingClientRect().width;
+    const max = element.scrollWidth - element.clientWidth;
+    let target = Math.max(0, Math.min(element.scrollLeft + step * direction, max));
+    if (direction > 0 && element.scrollLeft >= max - 2) target = 0;
+    if (direction < 0 && element.scrollLeft <= 2) target = max;
+    element.scrollTo({
+      left: target,
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+    });
+  }
+  function keyboard(event: KeyboardEvent<HTMLDivElement>) {
+    if (event.target !== event.currentTarget) return;
+    if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+      event.preventDefault();
+      move(event.key === "ArrowLeft" ? -1 : 1);
+    }
+  }
   return (
-    <section
-      className="logo-guide theme-logo-guide"
-      id="aplikasi-logo"
-      aria-labelledby="logo-guide-title"
-    >
+    <section className="ins-logo" id="aplikasi-logo" aria-labelledby="ins-logo-title">
       <div className="container">
-        <div className="overview-head">
+        <header className="ins-logo-heading" data-motion="reveal">
           <div>
-            <span className="eyebrow">KENALI APLIKASI LOGO</span>
-            <h2 id="logo-guide-title">
-              LOGO SAMA.
+            <span className="ins-section-label">APLIKASI LOGO</span>
+            <h2 id="ins-logo-title">
+              Bordir sampai
               <br />
-              HASIL BISA BERBEDA.
+              logo 3D.
             </h2>
           </div>
-          <p>Kenali perbedaan tampilannya sebelum menentukan detail jersey timmu.</p>
-        </div>
-        <div className="tabs theme-technique-tabs" role="group" aria-label="Teknik aplikasi logo">
-          {techniques.map((technique, index) => (
-            <button
-              type="button"
-              key={technique.id}
-              className={active === index ? "active" : ""}
-              aria-pressed={active === index}
-              aria-controls="theme-technique-detail"
-              onClick={() => setActive(index)}
-            >
-              {technique.name}
-            </button>
+          <div className="ins-logo-intro">
+            <p>
+              Bandingkan tekstur, tepi, dan hasil aplikasinya. Pilih yang cocok dengan desain jersey
+              timmu.
+            </p>
+            <div className="ins-rail-controls">
+              <button
+                type="button"
+                aria-label="Teknik logo sebelumnya"
+                aria-controls={id}
+                onClick={() => move(-1)}
+              >
+                <ArrowLeft size={19} aria-hidden="true" />
+              </button>
+              <button
+                type="button"
+                aria-label="Teknik logo berikutnya"
+                aria-controls={id}
+                onClick={() => move(1)}
+              >
+                <ArrowRight size={19} aria-hidden="true" />
+              </button>
+            </div>
+          </div>
+        </header>
+        <div
+          className="ins-logo-rail"
+          ref={rail}
+          id={id}
+          role="region"
+          aria-label="Referensi aplikasi logo"
+          tabIndex={0}
+          onKeyDown={keyboard}
+        >
+          {techniques.map((technique) => (
+            <article className="ins-logo-technique" key={technique.id}>
+              <a
+                className="ins-logo-photo"
+                href={`/portofolio?foto=detail-${technique.photo}`}
+                aria-label={`Perbesar contoh ${technique.name.toLowerCase()}`}
+              >
+                <img
+                  src={`/media/jersey-details/${technique.photo}.preview.webp`}
+                  alt={`Referensi ${technique.name.toLowerCase()} pada kain jersey`}
+                  width="1080"
+                  height="1350"
+                  loading="lazy"
+                />
+                <span className="ins-photo-open" aria-hidden="true">
+                  <ArrowUpRight size={20} />
+                </span>
+              </a>
+              <div className="ins-logo-technique-title">
+                <h3>{technique.name}</h3>
+                <span>{technique.texture}</span>
+              </div>
+              <p>{technique.text}</p>
+              <a
+                className="ins-text-link"
+                href={`https://wa.me/6289654269940?text=${encodeURIComponent(`Halo Insafi Sports, saya ingin konsultasi aplikasi logo ${technique.name} untuk jersey. Apakah cocok dengan bahan pilihan saya?`)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Tanya {technique.name} <ArrowUpRight size={15} aria-hidden="true" />
+              </a>
+            </article>
           ))}
         </div>
-        <div className="theme-technique-detail" id="theme-technique-detail">
-          <img
-            key={selected.id}
-            src={`/media/jersey-details/${photos[active]}.preview.webp`}
-            alt={`Referensi ${selected.name.toLowerCase()} pada jersey`}
-            width="1080"
-            height="1350"
-            loading="lazy"
-          />
-          <div>
-            <span className="eyebrow">APLIKASI LOGO</span>
-            <h3>{selected.name}</h3>
-            <p className="theme-technique-texture">{selected.texture}</p>
-            <p>{selected.text}</p>
-            <a
-              className="pill"
-              href={`https://wa.me/6289654269940?text=${encodeURIComponent(`Halo Insafi Sports, saya ingin konsultasi aplikasi logo ${selected.name} untuk jersey. Apakah cocok dengan bahan pilihan saya?`)}`}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Tanya teknik ini <ArrowUpRight size={18} aria-hidden="true" />
-            </a>
-          </div>
-        </div>
+        <p className="ins-logo-note">
+          Pilihan aplikasi disesuaikan dengan logo, bahan, dan penawaran timmu.
+        </p>
       </div>
     </section>
   );

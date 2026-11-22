@@ -38,9 +38,9 @@ export function FeaturedCarousel({
     if (!firstCard || !nextCard) return;
     const distance = nextCard.offsetLeft - firstCard.offsetLeft;
     const requestedPosition = track.scrollLeft + direction * distance;
-    let nextPosition = requestedPosition;
-    if (requestedPosition > maximum + 2) nextPosition = 0;
-    if (requestedPosition < -2) nextPosition = maximum;
+    let nextPosition = Math.max(0, Math.min(requestedPosition, maximum));
+    if (direction > 0 && track.scrollLeft >= maximum - 2) nextPosition = 0;
+    if (direction < 0 && track.scrollLeft <= 2) nextPosition = maximum;
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     track.scrollTo({
       left: Math.max(0, Math.min(nextPosition, maximum)),
