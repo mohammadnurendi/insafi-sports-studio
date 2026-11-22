@@ -126,82 +126,42 @@ export const heroJerseyDetails = [
   ratio: 1.65,
 }));
 
+// Every gallery tile is a close-up; complete products remain in the catalogue.
+export const constructionDetails = [
+  ["hem-square-patch", "Detail patch kotak Insafi Sports dan jahitan hem"],
+  ["neck-woven-label", "Detail label woven pada bagian dalam leher"],
+  ["inside-overlock", "Detail jahitan obras bagian dalam jersey"],
+  ["raglan-join", "Detail sambungan panel dan jahitan bahu"],
+  ["rib-cuff", "Detail rib lengan dan pertemuan kain"],
+  ["collar-v-binding", "Detail sambungan rib pada ujung kerah"],
+  ["hem-bartack", "Detail penguat jahitan pada belahan samping hem"],
+].map(([id, name]) => ({
+  id: `detail-${id}`,
+  image: `/media/jersey-details/${id}.preview.webp`,
+  name,
+  tag: "Detail Jersey",
+  ratio: 0.8,
+}));
+
+// Keep old detail links usable after removing finished-product photographs.
+export const galleryPhotoAliases: Record<string, string> = {
+  "cream-detail": "detail-collar-v-binding",
+  "blue-detail": "detail-raglan-join",
+  "label-detail": "detail-neck-woven-label",
+  "maroon-detail": "detail-rib-cuff",
+  "black-detail": "detail-sublimation-contour",
+  "scarlet-detail": "detail-hem-square-patch",
+};
+
 export const productGallery = [
+  ...constructionDetails,
   ...extraJerseyDetails,
   ...editorialDetails,
-  {
-    id: "cream-detail",
-    image: creamDetail,
-    name: "Kerah dan identitas jersey cream",
-    tag: "Detail Jersey",
-    ratio: 209 / 276,
-  },
-  {
-    id: "cream-front",
-    image: creamFront,
-    name: "Jersey Vintage Cream",
-    tag: "Jersey",
-    ratio: 209 / 222,
-  },
-  {
-    id: "blue-detail",
-    image: blueDetail,
-    name: "Detail logo dan tekstur jersey biru",
-    tag: "Detail Jersey",
-    ratio: 209 / 204,
-  },
-  {
-    id: "maroon-front",
-    image: maroonFront,
-    name: "Jersey Maroon Motion",
-    tag: "Jersey",
-    ratio: 198 / 242,
-  },
-  {
-    id: "label-detail",
-    image: scarletLabel,
-    name: "Detail label pada bagian dalam kerah",
-    tag: "Detail Jersey",
-    ratio: 198 / 264,
-  },
-  {
-    id: "maroon-detail",
-    image: maroonDetail,
-    name: "Finishing lengan dan tekstur kain",
-    tag: "Detail Jersey",
-    ratio: 198 / 215,
-  },
-  {
-    id: "black-detail",
-    image: blackDetail,
-    name: "Detail printing jersey motif gelap",
-    tag: "Detail Jersey",
-    ratio: 206 / 260,
-  },
-  {
-    id: "black-front",
-    image: blackFront,
-    name: "Jersey Arcade Raisey",
-    tag: "Jersey",
-    ratio: 206 / 240,
-  },
-  {
-    id: "scarlet-detail",
-    image: scarletFront,
-    name: "Detail bagian depan Scarlet",
-    tag: "Detail Jersey",
-    ratio: 206 / 177,
-  },
-  {
-    id: "blue-front",
-    image: blueFront,
-    name: "Jersey Blue Prospect",
-    tag: "Jersey",
-    ratio: 206 / 260,
-  },
-  ...heroJerseyDetails,
+  ...heroJerseyDetails.filter((photo) => photo.id !== "hero-detail-order"),
 ].map((photo) => ({
   ...photo,
-  addedAt: "2026-11-21",
+  addedAt: constructionDetails.some((detail) => detail.id === photo.id)
+    ? "2026-11-22"
+    : "2026-11-21",
   fullImage: photo.image.replace(".preview.webp", ".webp"),
 }));

@@ -1,7 +1,7 @@
 import { FeaturedCarousel } from "./FeaturedCarousel";
 import { OrderCardStack } from "./OrderCardStack";
 import {
-  productPhotos,
+  constructionDetails,
   editorialDetails,
   extraJerseyDetails,
   heroJerseyDetails,
@@ -33,8 +33,8 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
       text: "Lihat referensi benang bordir dan penempatan simbol dari dekat.",
     },
     {
-      id: "cream-detail",
-      image: productPhotos.creamDetail,
+      id: constructionDetails[5].id,
+      image: constructionDetails[5].image,
       title: "Kerah & karakter",
       text: "Perhatikan bentuk kerah dan komposisi desain.",
     },

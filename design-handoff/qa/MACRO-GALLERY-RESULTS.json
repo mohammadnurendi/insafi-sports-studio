@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "24 unique close-ups only; no finished-product photographs, overlays or folded outfit; full images available",
+    "All seven new macros open matching full-size images; Escape closes preview",
+    "Newest filter, next/previous, old detail alias and deep link beyond pagination work",
+    "Home detail links and all 25 original collar models retained"
+  ],
+  "widths": [
+    320,
+    390,
+    768,
+    1024,
+    1440
+  ],
+  "errors": []
+}

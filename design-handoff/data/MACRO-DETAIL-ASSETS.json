@@ -1,0 +1,172 @@
+{
+  "assets": [
+    {
+      "id": "hem-square-patch",
+      "brief": "Extreme close photograph of a small square woven brand patch sewn onto the LOWER LEFT HEM corner of an ivory sports jersey, navy patch with neatly woven ivory text exactly 'INSAFI SPORTS' and the three curved ribbon brand symbol from reference, visible perimeter lockstitch and twin needle folded hem, only about 12cm of garment in frame.",
+      "source": "/workspace/generated_images/exec-2cf718f7-3d0a-41bb-bba0-05b658150415.png",
+      "sourceType": "ImageGen concept reference, not documentation of manufactured goods",
+      "files": [
+        {
+          "path": "public/media/jersey-details/hem-square-patch.webp",
+          "sha256": "6fc0d1104f87a22e8fd71f0209f1f172335eb5a465ff4c11f6cfb6a5fe489042",
+          "dimensions": [
+            1122,
+            1402
+          ]
+        },
+        {
+          "path": "public/media/jersey-details/hem-square-patch.preview.webp",
+          "sha256": "099100145816a95ce29404b5ce264643ddb4d91fc7c53d16be9c3c63484a53c8",
+          "dimensions": [
+            640,
+            800
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neck-woven-label",
+      "brief": "Extreme close photograph looking inside back neckline of a navy sports jersey, a small rectangular ivory woven neck label stitched neatly into inner back seam, text exactly 'INSAFI SPORTS' with small three curved ribbon brand symbol from reference, neck binding tape and stitch loops in crisp focus, no whole garment.",
+      "source": "/workspace/generated_images/exec-81793ecc-45c1-43b4-932d-241b037254c1.png",
+      "sourceType": "ImageGen concept reference, not documentation of manufactured goods",
+      "files": [
+        {
+          "path": "public/media/jersey-details/neck-woven-label.webp",
+          "sha256": "ca03a67e24d1e606c3645dd472dc5621d3f82fb6d33f8c78ce776551902e72e7",
+          "dimensions": [
+            1122,
+            1402
+          ]
+        },
+        {
+          "path": "public/media/jersey-details/neck-woven-label.preview.webp",
+          "sha256": "656e51257685b811cf2cb39ff01aec095cd047d0a29ce121be88b8ff21fa3784",
+          "dimensions": [
+            640,
+            800
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inside-overlock",
+      "brief": "Extreme close photograph of the inside SIDE SEAM of a turned inside-out burgundy performance jersey, honest five-thread overlock loops holding two fabric edges with even tension, fine yarn fibres, curved natural fabric, no branding, absolutely no whole garment.",
+      "source": "/workspace/generated_images/exec-6b816120-973e-46ed-9346-bbc465f7b786.png",
+      "sourceType": "ImageGen concept reference, not documentation of manufactured goods",
+      "files": [
+        {
+          "path": "public/media/jersey-details/inside-overlock.webp",
+          "sha256": "f6a83d1137f36bf8b50feb3e966a7df7c25eec0b66d8d804e4ab6c4f51f849fe",
+          "dimensions": [
+            1122,
+            1402
+          ]
+        },
+        {
+          "path": "public/media/jersey-details/inside-overlock.preview.webp",
+          "sha256": "baa104c2f8e8af41ff3aab055237ae82a6735356d8ebdde8bdaf6b9f000328b5",
+          "dimensions": [
+            640,
+            800
+          ]
+        }
+      ]
+    },
+    {
+      "id": "raglan-join",
+      "brief": "Extreme close photograph of an outside raglan shoulder junction on cobalt blue and dark navy technical jersey, two parallel clean topstitch rows, microporous mesh side panel, slight natural fabric folds, no branding or whole garment.",
+      "source": "/workspace/generated_images/exec-80189d5b-4f7c-4f22-928d-d6262b3b4094.png",
+      "sourceType": "ImageGen concept reference, not documentation of manufactured goods",
+      "files": [
+        {
+          "path": "public/media/jersey-details/raglan-join.webp",
+          "sha256": "787f352db93f8479a953d0167fe4dd5db5178e47621e4eadf15614a23b6f5bda",
+          "dimensions": [
+            1122,
+            1402
+          ]
+        },
+        {
+          "path": "public/media/jersey-details/raglan-join.preview.webp",
+          "sha256": "a14931bb34ec5901e444ef0a3fd01638bd507a0f09ae76a772f9a6cc2a5ec4d1",
+          "dimensions": [
+            640,
+            800
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rib-cuff",
+      "brief": "Extreme close photograph of forest green sleeve cuff rib knit with thin ivory stripe, junction of fine polyester jersey body and dense ribbing, visible continuous seam, small natural variations in yarn, no branding or whole garment.",
+      "source": "/workspace/generated_images/exec-b7b853ad-32bb-4b39-b4e5-c32300d9f7e3.png",
+      "sourceType": "ImageGen concept reference, not documentation of manufactured goods",
+      "files": [
+        {
+          "path": "public/media/jersey-details/rib-cuff.webp",
+          "sha256": "586ce676d7b588fe7c3f666be172b73c5b3def21af8f4a4ef1496e71ce31a317",
+          "dimensions": [
+            1122,
+            1402
+          ]
+        },
+        {
+          "path": "public/media/jersey-details/rib-cuff.preview.webp",
+          "sha256": "56916e5abe67ac0df62472a972b1e6d4caf98f1542880f40eb115140421e83fa",
+          "dimensions": [
+            640,
+            800
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collar-v-binding",
+      "brief": "Extreme close photograph of only the tip of a burgundy jersey V neckline, precise mitred overlap of ivory rib binding with thin burgundy edge, detailed stitching visible on the inside and exterior, no branding, not a whole shirt.",
+      "source": "/workspace/generated_images/exec-e6a0de0e-5239-4f78-86f1-ebf13c5d59d3.png",
+      "sourceType": "ImageGen concept reference, not documentation of manufactured goods",
+      "files": [
+        {
+          "path": "public/media/jersey-details/collar-v-binding.webp",
+          "sha256": "e9e9b7df41383fc94fa13d62cc11bc96726eeaae7f637e501f6b559d251678ee",
+          "dimensions": [
+            1122,
+            1402
+          ]
+        },
+        {
+          "path": "public/media/jersey-details/collar-v-binding.preview.webp",
+          "sha256": "3c254a8b520d582d1bb44458b49fe2f3a29db860b6fc5a67c0acb1e17d9c8a3c",
+          "dimensions": [
+            640,
+            800
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hem-bartack",
+      "brief": "Extreme close photograph of navy jersey bottom side slit, reinforced small lime bartack stitching at the slit top, two fine parallel hem stitch lines, inside seam allowance and fine mesh texture visible, no branding or whole shirt.",
+      "source": "/workspace/generated_images/exec-20f81897-81b5-4965-949d-f0ac3b09620d.png",
+      "sourceType": "ImageGen concept reference, not documentation of manufactured goods",
+      "files": [
+        {
+          "path": "public/media/jersey-details/hem-bartack.webp",
+          "sha256": "1262202c8d0ad79e99262170d19935bd8050248e671c725db74ac326233e3a93",
+          "dimensions": [
+            1122,
+            1402
+          ]
+        },
+        {
+          "path": "public/media/jersey-details/hem-bartack.preview.webp",
+          "sha256": "5e7986d0447edbd593bffa83f6cd87e0a0bdf7f26edbeb8e5088d30607169616",
+          "dimensions": [
+            640,
+            800
+          ]
+        }
+      ]
+    }
+  ]
+}

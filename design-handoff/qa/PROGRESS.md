@@ -1,5 +1,14 @@
 # Progress implementasi
 
+## Galeri khusus foto close-up
+
+22 November 2026 — revisi pada branch `fix/original-collar-photos` sebelum produksi.
+
+- Tujuh foto konsep baru: patch hem kotak, label leher, obras dalam, sambungan bahu, rib lengan, ujung kerah, penguat hem samping. Sumber dan hash tercatat di `data/MACRO-DETAIL-ASSETS.json`.
+- Detail Jersey kini 24 close-up; sepuluh foto produk existing dan hero set terlipat dikeluarkan dari galeri. File sumber untuk Katalog/About Us tetap utuh. Tidak ada judul/badge pada tile; alt text tetap deskriptif.
+- Masonry, pagination, preview, navigasi foto, alias detail lama, dan preview detail Home berfungsi. Tujuh foto baru, 24 pasangan aset, lima viewport, empat kelompok interaksi, build/TypeScript/lint lulus; nol error JavaScript.
+- Seluruh 25 kerah asli tetap tersedia. Revisi disiapkan untuk review, belum digabung atau ditayangkan ke produksi. Lihat `docs/20-CLOSEUP-ONLY-GALLERY.md`.
+
 ## 25 gambar kerah asli dari ZIP user
 
 22 November 2026 — branch `fix/original-collar-photos`.
