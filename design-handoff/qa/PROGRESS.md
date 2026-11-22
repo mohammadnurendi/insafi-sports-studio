@@ -1,5 +1,9 @@
 # Progress implementasi
 
+## Koleksi landing yang lebih ringkas
+
+22 November 2026 — `fix/landing-collection-cleanup`. Blok navigasi kotak, enam chip dan CTA ganda dihapus; koleksi memakai switch Desain jersey/Pilihan motif yang fungsional dengan satu CTA sesuai pilihan. Bahan & Ukuran dihapus dari landing, halaman panduannya tetap. Lihat docs/26-LANDING-COLLECTION-CLEANUP.md.
+
 ## Transisi hitam penuh untuk HP
 
 22 November 2026 — `fix/fullscreen-black-transition`. Background transisi menjadi hitam solid tanpa tiga panel; cover/uncover fade seluruh viewport, ukuran signature responsif dan padding safe-area. Enam ukuran portrait/landscape diperiksa. Lihat `docs/25-FULLSCREEN-BLACK-TRANSITION.md`.
