@@ -72,8 +72,8 @@ export function AboutStory() {
             </a>
             <a
               className="about-product-detail"
-              href="/portofolio?foto=cream-detail"
-              aria-label="Lihat detail jersey Vintage Cream"
+              href="/portofolio"
+              aria-label="Lihat referensi detail jersey"
             >
               <img
                 src={productPhotos.creamDetail}

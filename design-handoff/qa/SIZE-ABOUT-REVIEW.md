@@ -1,5 +1,7 @@
 # Review Size Chart dan About Us
 
+Catatan ini merekam pengujian PR18 sebelum ZIP kerah diterima. Status kerah yang dahulu terblokir sudah diselesaikan; lihat `ORIGINAL-COLLAR-REVIEW.md` untuk 25 gambar asli dan pengujian terbaru.
+
 - Build produksi, TypeScript, dan lint lulus. Lint: nol error dan enam peringatan Fast Refresh existing.
 - Empat kelompok interaksi lulus: angka ukuran dewasa/anak; foto pengukuran dengan overlay L/P; input desimal/invalid, kelompok kerah, harga dan pesan admin; About Us dengan hero yang dipertahankan, tautan, accordion, dan gambar yang berhasil dimuat.
 - Dua belas audit route/viewport lulus: Size Chart dan About Us pada 320/360/390/768/1024/1440 px. Tidak ada overflow horizontal halaman.

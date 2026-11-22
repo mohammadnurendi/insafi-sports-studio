@@ -13,7 +13,7 @@ import { FeaturedCarousel } from "./FeaturedCarousel";
 import { HomeOverview } from "./HomeOverview";
 import { PriceGuide } from "./PriceGuide";
 import { LogoGuide } from "./LogoGuide";
-import { productGallery } from "@/lib/product-photos";
+import { productGallery, galleryPhotoAliases } from "@/lib/product-photos";
 import { AboutStory } from "./AboutStory";
 import { catalogueFeaturedProducts } from "@/lib/featured-selection";
 import { pageHeroImages } from "@/lib/hero-images";
@@ -760,7 +760,9 @@ function Portfolio() {
   const items = productGallery;
   useEffect(() => {
     const photoId = new URLSearchParams(window.location.search).get("foto");
-    const index = productGallery.findIndex((photo) => photo.id === photoId);
+    const index = productGallery.findIndex(
+      (photo) => photo.id === (galleryPhotoAliases[photoId || ""] || photoId),
+    );
     if (index >= 0) {
       setLimit(Math.max(18, index + 1));
       setRequestedPhoto(index);
@@ -778,33 +780,27 @@ function Portfolio() {
     }
   }, [requestedPhoto, limit]);
   const filtered =
-    filter === "Detail Jersey"
-      ? items.filter((x) => x.tag === "Detail Jersey")
-      : filter === "Jersey"
-        ? items.filter((x) => x.tag === "Jersey")
-        : filter === "Terbaru"
-          ? [...items].sort((a, b) => b.addedAt.localeCompare(a.addedAt))
-          : items;
+    filter === "Terbaru" ? [...items].sort((a, b) => b.addedAt.localeCompare(a.addedAt)) : items;
   const visible = filtered.slice(0, limit);
 
   return (
     <>
       <Hero
-        eyebrow="FOTO PRODUK & DETAIL"
+        eyebrow="DETAIL & FINISHING"
         title={"DETAIL\nJERSEY"}
-        note="Lihat foto produk Insafi, dari logo dan kerah sampai tekstur dan finishing."
+        note="Lihat lebih dekat: jahitan, kerah, rib, label, dan aplikasi logo jersey."
         image={pageHeroImages.portfolio}
       />
       <Marquee words={["BORDIR", "DTF", "SUBLIM", "PATCH", "LOGO 3D"]} />
       <section className="light-section">
         <div className="container">
           <SectionHeader
-            eyebrow="JERSEY & DETAILS"
+            eyebrow="DETAIL JERSEY"
             title={"LIHAT SAMPAI\nDETAILNYA."}
-            note="Klik foto untuk memperbesar. Jelajahi produk dan detail yang ingin kamu lihat lebih dekat."
+            note="Klik foto untuk melihat tekstur dan finishing lebih dekat."
           />
           <div className="tabs portfolio-tabs">
-            {["Semua", "Terbaru", "Jersey", "Detail Jersey"].map((x) => (
+            {["Semua", "Terbaru"].map((x) => (
               <button
                 key={x}
                 className={filter === x ? "active" : ""}
@@ -848,7 +844,7 @@ function Portfolio() {
             </button>
           )}
           <p className="portfolio-note">
-            Foto produk dan referensi detail jersey. Konsultasikan desain dan spesifikasi pilihanmu
+            Referensi detail dan finishing jersey. Konsultasikan desain dan spesifikasi pilihanmu
             dengan admin.
           </p>
           <a className="instagram-link" href={instagram} target="_blank" rel="noopener noreferrer">
@@ -863,10 +859,7 @@ function Portfolio() {
         note="Kirim referensi desain atau ide tim kamu. Kami bantu wujudkan."
       />
       {active !== null && (
-        <Dialog
-          title={filtered[active]?.name || "Referensi desain"}
-          onClose={() => setActive(null)}
-        >
+        <Dialog title="DETAIL JERSEY" onClose={() => setActive(null)}>
           <div className="lightbox">
             <button
               aria-label="Foto sebelumnya"
@@ -882,7 +875,7 @@ function Portfolio() {
               →
             </button>
           </div>
-          <p>Referensi desain. Hubungi admin untuk detail produk.</p>
+          <p>Referensi detail. Diskusikan pilihan finishing bersama admin.</p>
         </Dialog>
       )}
     </>
