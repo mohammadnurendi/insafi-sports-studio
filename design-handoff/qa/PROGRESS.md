@@ -1,5 +1,15 @@
 # Progress implementasi
 
+## About Us dengan cerita merek interaktif
+
+22 November 2026 — branch `feat/about-brand-story`.
+
+- Pembuka tipografi besar solid/outline, cerita ringkas, empat fakta, dan kolase tiga foto menggantikan susunan sebelumnya.
+- Pilihan desain/bahan/finishing memperbarui gambar, penjelasan dan tautan. Mendukung keyboard, pembaca layar, serta reduced motion. Tidak berpindah otomatis.
+- Bagian konsultasi memakai tiga poin persiapan, empat FAQ native, dan signature Insafi; hero/palette/font yang disetujui tetap.
+- Build, TypeScript, lint, Prettier, dan diff lulus. Empat kelompok interaksi serta tujuh viewport/landscape lulus tanpa overflow atau error JavaScript. Bukti di `qa/ABOUT-BRAND-RESULTS.json`; arahan di `docs/21-ABOUT-BRAND-STORY.md`.
+- PR19 (25 kerah asli dan galeri 24 close-up) sudah digabung dan tayang sebelum revisi About Us ini. Revisi baru disiapkan terpisah untuk review.
+
 ## Galeri khusus foto close-up
 
 22 November 2026 — revisi pada branch `fix/original-collar-photos` sebelum produksi.

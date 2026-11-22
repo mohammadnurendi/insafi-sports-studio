@@ -1,0 +1,46 @@
+{
+  "checks": [
+    "All three image/text/link selections, keyboard arrows/Home/End and pressed state work",
+    "Four native FAQs and contextual catalogue/material/size/price/order links retained",
+    "Seven viewport/landscape checks; no horizontal overflow, all images load, touch controls at least44px",
+    "Reduced-motion honored and no JavaScript errors"
+  ],
+  "viewports": [
+    {
+      "width": 320,
+      "height": 900,
+      "pass": true
+    },
+    {
+      "width": 360,
+      "height": 900,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "height": 900,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "height": 1000,
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "height": 1000,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "pass": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "pass": true
+    }
+  ],
+  "errors": []
+}
