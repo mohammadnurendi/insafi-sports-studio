@@ -1,5 +1,14 @@
 # Progress implementasi
 
+## Transisi signature dan marquee penuh selebar layar
+
+22 November 2026 — branch `feat/signature-motion-marquee`.
+
+- Keempat strip existing menjadi loop ke kanan, memenuhi tepi viewport tanpa batas kontainer; ukuran teks HP minimal 24px. Klik/keyboard dapat menjeda/melanjutkan, dan salinan dekoratif tidak dibacakan berulang.
+- Navigasi memakai cover gelap bertepi lime, hero masuk bertahap, reveal section, parallax desktop ringan, serta preview/gambar yang masuk halus. Konten dan hero tetap utuh.
+- Back/Forward, navigasi cepat, lightbox query, menu HP, reduced motion dan fallback API tetap berfungsi. Lihat `docs/22-SIGNATURE-MOTION-AND-MARQUEE.md` serta `qa/SIGNATURE-MOTION-RESULTS.json`.
+- PR20 About Us sudah tayang pada main sebelum revisi gerak ini; perubahan baru disiapkan terpisah untuk review.
+
 ## About Us dengan cerita merek interaktif
 
 22 November 2026 — branch `feat/about-brand-story`.

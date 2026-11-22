@@ -1,0 +1,120 @@
+{
+  "tests": [
+    "Real departure/curtain/entry and staggered hero animations; SPA document retained and cover clears",
+    "Back/Forward remain visible and usable",
+    "Rapid navigation cancels stale animations without leaving a curtain",
+    "Footer navigation restores top without a long scroll animation",
+    "Gallery deep-link dialog and Escape retain usable content",
+    "All four existing ribbons are edge-to-edge at five widths with equal seamless copies and readable type",
+    "Rightward motion, click-to-pause and keyboard resume work",
+    "Reduced motion disables curtain, hero/section animations and continuous moving text",
+    "No-Web-Animations and no-IntersectionObserver fallback navigates without hidden content",
+    "Mobile menu closes and route animation finishes without horizontal overflow",
+    "Scroll reveal makes below-fold sections visible on entry",
+    "Desktop parallax clears when reduced-motion preference changes",
+    "Changing reduced-motion preference during navigation leaves no pending cover"
+  ],
+  "viewports": [
+    {
+      "width": 320,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/material",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/how-to-order",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/portofolio",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/material",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/how-to-order",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/portofolio",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/material",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/how-to-order",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/portofolio",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/material",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/how-to-order",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/portofolio",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "route": "/material",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "route": "/how-to-order",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "route": "/portofolio",
+      "pass": true
+    }
+  ],
+  "errors": []
+}
