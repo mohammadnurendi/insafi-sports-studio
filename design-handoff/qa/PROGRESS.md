@@ -1,5 +1,13 @@
 # Progress implementasi
 
+## Landing editorial dan motion menyeluruh
+
+22 November 2026 — branch `feat/landing-motion-polish`.
+
+- Home memakai pembuka dan jalur eksplorasi yang lebih jelas, carousel 28 jersey satuan, studio close-up interaktif dengan enam thumbnail/pilihan serta preview galeri, ritme section dan tipografi yang lebih lega. Hero/aset/data produksi tetap.
+- Transisi memakai signature Insafi; reveal judul/kartu bertahap termasuk konten dinamis, progres membaca, parallax desktop terbatas, efek tombol/foto/modal. Konten selalu terlihat sebagai fallback; live reduced motion membersihkan gerakan. Tidak ada scroll hijack.
+- Revisi PR22 ukuran/Harga/scroll pemesanan sudah tayang di main sebelum branch ini. Revisi baru disiapkan terpisah untuk review; keputusan di `docs/24-LANDING-AND-MOTION-POLISH.md`, hasil di `qa/LANDING-MOTION-RESULTS.json`.
+
 ## Saran ukuran dan alur pemesanan mengikuti scroll
 
 22 November 2026 — branch `fix/size-advice-order-scroll`.

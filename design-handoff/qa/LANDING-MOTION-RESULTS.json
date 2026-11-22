@@ -1,0 +1,222 @@
+{
+  "tests": [
+    "Approved hero, six categories and retired Harga route remain intact",
+    "Animated SPA, rapid clicks and Back/Forward clear the curtain and retain the document",
+    "Eight routes at four widths have one primary heading and no horizontal overflow",
+    "Size55 still recommends L/XL and all25 original collars remain",
+    "Reduced motion disables decorative page animations and marquee with content visible",
+    "Without Web Animations or IntersectionObserver, content and navigation remain usable",
+    "Mobile menu navigation closes correctly",
+    "All six detail buttons select distinct images, caption counter and deep preview links",
+    "Native detail controls work with Enter and Space",
+    "Selected detail opens the correct gallery deep-link dialog and Escape closes it",
+    "Seven widths retain legible controls, large detail images, all-details CTA and no horizontal overflow",
+    "Landing uses28 single-jersey designs and carousel next scrolls",
+    "Masked hero820/CTA650 entry, staggered760 card reveal and increasing reading progress are active",
+    "Desktop parallax remains bounded\u00b118px/model32px and clears when reduced motion changes live",
+    "Mobile disables parallax; changing reduced motion during route cover clears safely",
+    "Home detail anchor scrolls to the studio without a page curtain",
+    "Existing lime order-step progress remains tied to scroll",
+    "Server-rendered Home content remains visible with JavaScript disabled"
+  ],
+  "viewports": [
+    {
+      "width": 320,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/katalog",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/material",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/size-chart",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/how-to-order",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/portofolio",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/contact",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/katalog",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/material",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/size-chart",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/how-to-order",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/portofolio",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/contact",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/katalog",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/material",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/size-chart",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/how-to-order",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/portofolio",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/contact",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/katalog",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/material",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/size-chart",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/how-to-order",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/portofolio",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/contact",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 360,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "approvedHomeHeroSHA256": "8cd123d2868c96dacd09be06ccb4fc7f240f53dd48e6f13304e86ab0221e10d8",
+  "screenshots": [
+    "home-full-390.png",
+    "home-full-1440.png",
+    "detail-390.png",
+    "detail-1440.png",
+    "intro-390.png",
+    "intro-1440.png"
+  ]
+}

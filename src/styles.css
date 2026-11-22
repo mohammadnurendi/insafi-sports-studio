@@ -7,6 +7,7 @@
 @import "./size-guide-refresh.css";
 @import "./signature-motion.css";
 @import "./size-order-refinements.css";
+@import "./landing-polish.css";
 
 @custom-variant dark (&:is(.dark *));
 

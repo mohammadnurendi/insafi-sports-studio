@@ -1,12 +1,13 @@
 import { FeaturedCarousel } from "./FeaturedCarousel";
 import { OrderCardStack } from "./OrderCardStack";
+import { LandingDetailStudio } from "./LandingDetailStudio";
 import {
   constructionDetails,
   editorialDetails,
   extraJerseyDetails,
   heroJerseyDetails,
 } from "@/lib/product-photos";
-import { mixedFeaturedProducts } from "@/lib/featured-selection";
+import { catalogueFeaturedProducts } from "@/lib/featured-selection";
 import { startingJerseyPriceLabel } from "@/lib/quotation";
 import { materialTextures } from "@/lib/material-textures";
 
@@ -65,23 +66,29 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
   ];
   return (
     <div className="home-overview">
-      <nav className="overview-paths container" aria-label="Jelajahi isi Home">
-        {[
-          ["#koleksi", "Pilih desain", "Jersey untuk timmu"],
-          ["#detail", "Lihat detail", "Logo sampai jahitan"],
-          ["#bahan", "Kenali bahan", "Bahan & panduan ukuran"],
-          ["#harga", "Cek harga", "Susun kebutuhan tim"],
-        ].map(([href, title, note], index) => (
-          <a href={href} key={href}>
-            <span className="overview-path-number">0{index + 1}</span>
-            <span>
-              <b>{title}</b>
-              <small>{note}</small>
-            </span>
-            <span aria-hidden="true">↘</span>
-          </a>
-        ))}
-      </nav>
+      <div className="landing-intro container">
+        <div className="landing-intro-heading" data-motion="reveal">
+          <span className="eyebrow">BUAT VERSI TIMMU.</span>
+          <p>Dari pilihan desain sampai detail terakhir.</p>
+        </div>
+        <nav className="overview-paths" data-motion="stagger" aria-label="Jelajahi isi Home">
+          {[
+            ["#koleksi", "Pilih desain", "Jersey untuk timmu"],
+            ["#detail", "Lihat detail", "Logo sampai jahitan"],
+            ["#bahan", "Kenali bahan", "Bahan & panduan ukuran"],
+            ["#harga", "Cek harga", "Susun kebutuhan tim"],
+          ].map(([href, title, note], index) => (
+            <a href={href} key={href}>
+              <span className="overview-path-number">0{index + 1}</span>
+              <span>
+                <b>{title}</b>
+                <small>{note}</small>
+              </span>
+              <span aria-hidden="true">↘</span>
+            </a>
+          ))}
+        </nav>
+      </div>
 
       <section className="overview-section overview-collection" id="koleksi">
         <div className="container">
@@ -107,7 +114,7 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
               </a>
             ))}
           </div>
-          <FeaturedCarousel products={mixedFeaturedProducts} />
+          <FeaturedCarousel products={catalogueFeaturedProducts} />
           <div className="overview-section-end">
             <p>Mulai dari desain jersey atau jelajahi motif untuk dikembangkan bersama admin.</p>
             <MoreLink href="/katalog?jenis=motif#pilihan-desain">Jelajahi pilihan motif</MoreLink>
@@ -116,58 +123,13 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
         </div>
       </section>
 
-      <section className="overview-section overview-details" id="detail">
-        <div className="container">
-          <div className="overview-head">
-            <div>
-              <span className="eyebrow">LIHAT LEBIH DEKAT</span>
-              <h2>
-                BUKAN CUMA DESAIN.
-                <br />
-                DETAIL JUGA BICARA.
-              </h2>
-            </div>
-            <p>Mulai dari logo, kerah, hingga finishing. Klik foto untuk membuka detailnya.</p>
-          </div>
-          <div className="overview-detail-grid" aria-label="Preview detail jersey">
-            {previews.map((item) => (
-              <a
-                className="overview-detail-card"
-                key={item.id}
-                href={`/portofolio?foto=${item.id}`}
-              >
-                <div className="overview-photo">
-                  <img
-                    src={item.image}
-                    alt={item.title}
-                    width="1080"
-                    height="1350"
-                    loading="lazy"
-                  />
-                </div>
-                <div>
-                  <h3>{item.title}</h3>
-                  <p>{item.text}</p>
-                  <span className="overview-text-link">
-                    Lihat lebih dekat <span aria-hidden="true">↗</span>
-                  </span>
-                </div>
-              </a>
-            ))}
-          </div>
-          <div className="overview-section-end">
-            <a className="overview-text-link" href="/portofolio#aplikasi-logo">
-              Bordir, DTF, atau sublimasi? Kenali bedanya <span aria-hidden="true">↗</span>
-            </a>
-            <MoreLink href="/portofolio">Lihat semua detail jersey</MoreLink>
-          </div>
-        </div>
-      </section>
+      <LandingDetailStudio details={previews} />
 
       <section className="overview-section overview-material" id="bahan">
         <div className="container overview-material-grid">
           <a
             className="overview-material-photo"
+            data-motion="parallax"
             href="/material?tekstur=texture-07"
             aria-label="Lihat detail tekstur bahan"
           >
@@ -179,7 +141,7 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
               loading="lazy"
             />
           </a>
-          <div className="overview-material-copy">
+          <div className="overview-material-copy" data-motion="reveal">
             <span className="eyebrow">BAHAN & UKURAN</span>
             <h2>
               NYAMAN DIPAKAI.
@@ -216,7 +178,7 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
 
       <section className="overview-section overview-next" id="harga">
         <div className="container overview-next-grid">
-          <div className="overview-price">
+          <div className="overview-price" data-motion="reveal">
             <span className="eyebrow">HARGA JERSEY CUSTOM</span>
             <h2>
               JERSEY
