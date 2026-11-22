@@ -1,0 +1,90 @@
+/* Motion layers never intercept links, scrolling, or dialog controls. */
+.route-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 990;
+  pointer-events: none;
+  background: #111613;
+  transform: translateY(103%);
+  visibility: hidden;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.route-curtain[data-active] {
+  visibility: visible;
+}
+.route-curtain::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 7px;
+  background: #c4ef00;
+}
+.route-curtain > span {
+  border-right: 1px solid #26372c;
+  background: linear-gradient(160deg, #111613, #18231b);
+}
+.route-curtain > span:nth-child(2) {
+  background: #111613;
+}
+[data-reveal] {
+  transition:
+    opacity 0.7s ease,
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+[data-reveal="pending"] {
+  transform: translateY(28px);
+}
+.dialog.site-dialog[data-state="open"],
+.material-zoom-dialog[data-state="open"] {
+  animation: insafi-detail-enter 0.3s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.dialog.site-dialog[data-state="closed"],
+.material-zoom-dialog[data-state="closed"] {
+  animation: insafi-detail-exit 0.15s ease-in both;
+}
+.material-texture-image img {
+  animation: insafi-photo-focus 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+@keyframes insafi-detail-enter {
+  from {
+    opacity: 0;
+    scale: 0.96;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+@keyframes insafi-detail-exit {
+  to {
+    opacity: 0;
+    scale: 0.98;
+  }
+}
+@keyframes insafi-photo-focus {
+  from {
+    opacity: 0.35;
+    scale: 1.025;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .route-curtain {
+    display: none;
+  }
+  [data-reveal],
+  [data-reveal="pending"] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .dialog.site-dialog[data-state],
+  .material-zoom-dialog[data-state],
+  .material-texture-image img {
+    animation: none;
+  }
+}
