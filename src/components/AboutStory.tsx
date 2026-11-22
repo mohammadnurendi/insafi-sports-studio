@@ -1,229 +1,152 @@
-import { useRef, useState } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { productPhotos } from "@/lib/product-photos";
 
-const consult = `https://wa.me/6289654269940?text=${encodeURIComponent("Halo Insafi Sports, saya ingin ngobrol soal jersey untuk tim saya. Bisa dibantu dari pilihan desain dan bahannya?")}`;
-const chapters = [
-  {
-    title: "Warna yang mewakili.",
-    label: "Desain & karakter",
-    text: "Mulai dari warna tim, lalu susun motif, nama, nomor, dan logo. Referensi menjadi awal untuk menemukan tampilan yang terasa milik kalian.",
-    image: "/media/collection-2026/cobalt-atlas.webp",
-    alt: "Referensi jersey biru dengan motif kontur dan aksen ivory",
-    href: "/katalog#pilihan-desain",
-    link: "Temukan arah desainmu",
-  },
-  {
-    title: "Kenali dari teksturnya.",
-    label: "Bahan & kenyamanan",
-    text: "Setiap tim punya kebutuhan pemakaian yang berbeda. Kenali pilihan bahan dari Reguler hingga Microcool, lalu bahas bahan dan ukuran yang sesuai bersama admin.",
-    image: "/media/page-heroes/material-jacquard.webp",
-    alt: "Tampilan dekat tekstur tenunan jacquard jersey",
-    href: "/material",
-    link: "Jelajahi pilihan bahan",
-  },
-  {
-    title: "Identitas sampai detail.",
-    label: "Logo & finishing",
-    text: "Dari bordir dan DTF sampai sublim, patch, atau logo 3D. Perhatikan juga rib, label, kerah, dan jahitan untuk melengkapi karakter jersey timmu.",
-    image: "/media/jersey-details/hem-square-patch.webp",
-    alt: "Patch kotak Insafi Sports dan dua jalur jahitan pada hem ivory",
-    href: "/portofolio?foto=detail-hem-square-patch",
-    link: "Lihat detail lebih dekat",
-  },
-];
+const facts = ["12 pcs", "4 kelas", "Full print", "Bandung"];
 
 export function AboutStory() {
-  const [chapter, setChapter] = useState(0);
-  const buttons = useRef<(HTMLButtonElement | null)[]>([]);
-  const selected = chapters[chapter];
-
   return (
-    <div className="about-story">
-      <section className="brand-origin">
-        <div className="container brand-origin-layout">
-          <div className="brand-origin-photos" data-motion="reveal">
-            <a className="brand-origin-jersey" href="/katalog?desain=d-25">
-              <img
-                src="/media/collection-2026/forest-pinstripe.webp"
-                alt="Jersey Forest Pinstripe dengan aksen ivory"
-                width="1254"
-                height="1254"
-                loading="lazy"
-              />
-            </a>
-            <a className="brand-origin-label" href="/portofolio?foto=detail-neck-woven-label">
-              <img
-                src="/media/jersey-details/neck-woven-label.webp"
-                alt="Label Insafi Sports pada bagian dalam leher jersey navy"
-                width="1122"
-                height="1402"
-                loading="lazy"
-              />
-            </a>
-          </div>
-          <div className="brand-origin-copy" data-motion="reveal">
-            <span className="eyebrow">INSAFI SPORTS / BANDUNG</span>
+    <>
+      <section className="about-dark theme-about-dark">
+        <div className="container">
+          <header className="theme-about-heading">
             <h2>
-              DIBUAT
+              KENALI INSAFI,
               <br />
-              UNTUK
-              <br />
-              <em>TIMMU.</em>
+              MULAI DARI DETAILNYA.
             </h2>
-            <p className="brand-origin-lead">
-              Warna yang sama.
-              <br />
-              Rasa memiliki yang sama.
-            </p>
-            <p>
-              Insafi Sports membantu tim, sekolah, dan komunitas membuat jersey custom. Dari
-              Bandung, kami membahas desain, bahan, ukuran, hingga detail logo bersama kamu.
-            </p>
-            <p>
-              Atasan atau satu set baju dan celana. Mulai dari referensi yang kamu suka, lalu
-              sesuaikan untuk identitas timmu.
-            </p>
-            <a className="edit-link" href={consult} target="_blank" rel="noopener noreferrer">
-              Kenalkan timmu ke kami <ArrowUpRight size={20} aria-hidden="true" />
-            </a>
-            <div className="brand-origin-footnote">Custom jersey · Mulai 12 pcs</div>
+          </header>
+          <div className="facts dark-facts">
+            {facts.map((n, i) => (
+              <div key={n}>
+                <span className="fact-label">
+                  {["MINIMUM ORDER", "PILIHAN BAHAN", "CUSTOM JERSEY", "BERBASIS DI"][i]}
+                </span>
+                <strong className="fact-value">{n}</strong>
+                <span className="fact-note">
+                  {
+                    [
+                      "Untuk kebutuhan jersey tim.",
+                      "Reguler sampai Microcool.",
+                      "Desain sesuai identitas tim.",
+                      "Melayani tim dan komunitas.",
+                    ][i]
+                  }
+                </span>
+              </div>
+            ))}
           </div>
-        </div>
-      </section>
-
-      <section className="about-explore">
-        <div className="container">
-          <h2>
-            DARI IDE.
-            <br />
-            SAMPAI DETAIL.
-          </h2>
-          <div className="about-explore-grid">
-            <div className="about-focus-photo" id="about-focus-photo">
+          <div className="story-grid">
+            <div className="story-photos">
               <img
-                key={selected.image}
-                src={selected.image}
-                alt={selected.alt}
-                width="1122"
-                height="1402"
+                className="story-primary"
+                src={productPhotos.scarletLabel}
+                alt="Detail label dan identitas pada jersey Insafi"
+                width="1086"
+                height="1448"
+                loading="lazy"
+              />
+              <img
+                className="story-secondary"
+                src={productPhotos.creamDetail}
+                alt="Detail kerah jersey cream"
+                width="1086"
+                height="1448"
                 loading="lazy"
               />
             </div>
-            <div className="about-explore-copy">
-              <p className="about-explore-intro">
-                Satu jersey, banyak pilihan kecil yang membentuk keseluruhannya. Mulai jelajahi dari
-                sini.
-              </p>
-              <div className="about-chapters" role="group" aria-label="Jelajahi karakter jersey">
-                {chapters.map((item, index) => (
-                  <button
-                    key={item.label}
-                    ref={(node) => {
-                      buttons.current[index] = node;
-                    }}
-                    type="button"
-                    aria-pressed={chapter === index}
-                    aria-controls="about-chapter-detail"
-                    onClick={() => setChapter(index)}
-                    onKeyDown={(event) => {
-                      let next = index;
-                      if (["ArrowRight", "ArrowDown"].includes(event.key))
-                        next = (index + 1) % chapters.length;
-                      else if (["ArrowLeft", "ArrowUp"].includes(event.key))
-                        next = (index + chapters.length - 1) % chapters.length;
-                      else if (event.key === "Home") next = 0;
-                      else if (event.key === "End") next = chapters.length - 1;
-                      else return;
-                      event.preventDefault();
-                      setChapter(next);
-                      buttons.current[next]?.focus();
-                    }}
-                  >
-                    <b>{item.label}</b>
-                    <span aria-hidden="true">{chapter === index ? "↗" : "+"}</span>
-                  </button>
-                ))}
-              </div>
-              <div
-                className="about-chapter-detail"
-                id="about-chapter-detail"
-                aria-live="polite"
-                aria-atomic="true"
-              >
-                <h3>{selected.title}</h3>
-                <p>{selected.text}</p>
-                <a className="about-text-link" href={selected.href}>
-                  {selected.link} <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="brand-invitation">
-        <div className="container">
-          <div className="brand-invitation-banner" data-motion="reveal">
             <div>
-              <span className="eyebrow">SUDAH ADA GAMBARAN?</span>
+              <span className="eyebrow">WHY INSAFI</span>
               <h2>
-                BAWA IDEMU.
+                IDENTITAS TIM,
                 <br />
-                KITA BIKIN
+                DIPERHATIKAN
                 <br />
-                <em>JERSEY TIMMU.</em>
+                SAMPAI DETAIL.
               </h2>
               <p>
-                Kirim referensi, jumlah pesanan, dan kebutuhan tim. Detail desain dan penawarannya
-                kita bahas bersama.
+                Insafi Sports membantu tim menemukan jersey yang mewakili karakter mereka. Dari
+                pilihan bahan, warna, sampai detail desain, semuanya dibicarakan sejak awal.
               </p>
-            </div>
-            <a
-              href={consult}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="brand-invitation-link"
-            >
-              <ArrowUpRight aria-hidden="true" />
-              <span>Mulai percakapan</span>
-            </a>
-          </div>
-          <div className="brand-before-order">
-            <h3>Sebelum pesan.</h3>
-            <div className="brand-answer-grid">
-              <article>
-                <h4>Belum punya desain?</h4>
-                <p>
-                  Mulai dari pilihan jersey dan motif yang tersedia, lalu sesuaikan warna, nama,
-                  nomor, serta logo.
-                </p>
-                <a href="/katalog#pilihan-desain">Buka katalog ↗</a>
-              </article>
-              <article>
-                <h4>Ingin satu set?</h4>
-                <p>INS-01–INS-16 menampilkan referensi baju dan celana yang serasi untuk tim.</p>
-                <a href="/katalog?jenis=set#pilihan-desain">Pilihan set jersey ↗</a>
-              </article>
-              <article>
-                <h4>Masih ragu ukuran?</h4>
-                <p>
-                  Gunakan lebar dan panjang jersey yang nyaman sebagai acuan, lalu cek tabel dewasa
-                  atau anak.
-                </p>
-                <a href="/size-chart">Panduan ukuran ↗</a>
-              </article>
-              <article>
-                <h4>Berapa harganya?</h4>
-                <p>
-                  Penawaran mengikuti jumlah, bahan, dan detail jersey. Sampaikan kebutuhanmu kepada
-                  admin.
-                </p>
-                <a href="/how-to-order">Lihat cara pesan ↗</a>
-              </article>
+              <div className="values-grid">
+                {["DESAIN PERSONAL", "PILIHAN BAHAN", "DETAIL YANG RAPI", "KOMUNIKASI JELAS"].map(
+                  (x, i) => (
+                    <div key={x}>
+                      <b>{x}</b>
+                      <p>
+                        {
+                          [
+                            "Berangkat dari identitas dan kebutuhan tim.",
+                            "Sesuaikan tekstur dan kelas bahan.",
+                            "Perhatikan kerah, jahitan, dan finishing.",
+                            "Spesifikasi dan tahapan dibahas bersama.",
+                          ][i]
+                        }
+                      </p>
+                    </div>
+                  ),
+                )}
+              </div>
+              <blockquote>Bukan sekadar seragam. Ini cara tim kamu tampil sebagai satu.</blockquote>
             </div>
           </div>
         </div>
       </section>
-    </div>
+      <section className="light-section theme-about-light">
+        <div className="container">
+          <header className="theme-services-heading">
+            <span className="eyebrow">WHAT WE DO</span>
+            <h2>
+              SATU PARTNER,
+              <br />
+              BANYAK KEBUTUHAN.
+            </h2>
+          </header>
+          <div className="service-grid">
+            {[
+              [
+                "Jersey Olahraga",
+                "Jersey untuk berbagai cabang olahraga, dengan pilihan bahan yang sesuai.",
+              ],
+              [
+                "Tim & Komunitas",
+                "Untuk tim, komunitas, atau pendukung dengan desain yang solid dan khas.",
+              ],
+              ["Instansi & Event", "Jersey untuk kegiatan instansi, acara, atau komunitas."],
+            ].map(([x, y]) => (
+              <div key={x}>
+                <h3>{x}</h3>
+                <p>{y}</p>
+              </div>
+            ))}
+          </div>
+          <div className="vision-grid">
+            <div>
+              <span className="eyebrow">OUR VISION</span>
+              <h2>
+                Membantu setiap tim tampil percaya diri melalui jersey yang nyaman, berkarakter, dan
+                mewakili identitas mereka.
+              </h2>
+            </div>
+            <img
+              src={productPhotos.blackFront}
+              alt="Jersey Arcade Raisey dari koleksi produk Insafi"
+            />
+          </div>
+          <span className="eyebrow">OUR VALUES</span>
+          <div className="service-grid values-four">
+            {[
+              ["KUALITAS DI SETIAP DETAIL", "Dari bahan sampai finishing."],
+              ["TERUS BELAJAR", "Terbuka pada ide dan kebutuhan baru."],
+              ["PELANGGAN DIDENGAR", "Konsultasi yang jelas sejak awal."],
+              ["TIM MAKIN PERCAYA DIRI", "Jersey yang terasa seperti milikmu."],
+            ].map(([x, y]) => (
+              <div key={x}>
+                <h3>{x}</h3>
+                <p>{y}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    </>
   );
 }
