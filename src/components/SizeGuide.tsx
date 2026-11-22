@@ -2,7 +2,7 @@ import { useState } from "react";
 import { JerseyMeasurement } from "./JerseyMeasurement";
 import { OriginalCollarOptions } from "./OriginalCollarOptions";
 import { originalCollars, collarPriceLabel, type CollarGroup } from "@/lib/original-collars";
-import { sizeCharts, type SizeGroup } from "@/lib/size-chart";
+import { sizeCharts, getSizeSuggestion, type SizeGroup } from "@/lib/size-chart";
 import { pageHeroImages } from "@/lib/hero-images";
 
 export function SizeGuide() {
@@ -14,15 +14,17 @@ export function SizeGuide() {
   const hasWidth = normalizedWidth !== "";
   const validWidth =
     !hasWidth || (/^\d+(?:\.\d+)?$/.test(normalizedWidth) && Number(normalizedWidth) > 0);
+  const suggestion =
+    hasWidth && validWidth ? getSizeSuggestion(Number(normalizedWidth), group) : null;
   const resultMessage = !validWidth
     ? "Masukkan angka lebar yang valid, misalnya 51 atau 51,5."
-    : hasWidth
-      ? `Lebar acuan ${normalizedWidth} cm siap dikonsultasikan. Cocokkan dengan tabel ${group.toLowerCase()} di atas, lalu diskusikan pilihanmu dengan admin.`
-      : "Masukkan lebar jersey acuanmu untuk menyiapkan konsultasi ukuran.";
+    : hasWidth && !suggestion
+      ? `Lebar ${normalizedWidth} cm berada di luar tabel ${group.toLowerCase()} (${sizeCharts[group][0].width}–${sizeCharts[group][sizeCharts[group].length - 1].width} cm). Konsultasikan ukuran ini dengan admin.`
+      : "Isi lebar jersey acuanmu untuk melihat saran ukuran.";
   const selectedReference = originalCollars.find((collar) => collar.id === selectedCollar);
   const selectedCollarName =
     selectedReference?.name || (collarGroup === "Normal" ? "Normal / Reguler" : "Classic");
-  const message = `Halo Insafi Sports, saya ingin konsultasi ukuran ${group.toLowerCase()}${hasWidth && validWidth ? ` dengan lebar jersey acuan ${normalizedWidth} cm` : ""} dan kerah ${selectedCollarName} (${collarPriceLabel(collarGroup)}). Bisa dibantu pilihan model dan detailnya?`;
+  const message = `Halo Insafi Sports, saya ingin konsultasi ukuran ${group.toLowerCase()}${hasWidth && validWidth ? ` dengan lebar jersey acuan ${normalizedWidth} cm` : ""}${suggestion ? `, saran terdekat ${suggestion.row.size} (lebar ${suggestion.row.width} cm)` : ""} dan kerah ${selectedCollarName} (${collarPriceLabel(collarGroup)}). Bisa dibantu pilihan model dan detailnya?`;
   const whatsappUrl = `https://wa.me/6289654269940?text=${encodeURIComponent(message)}`;
 
   return (
@@ -81,7 +83,10 @@ export function SizeGuide() {
                   </thead>
                   <tbody>
                     {sizeCharts[group].map((row) => (
-                      <tr key={row.size}>
+                      <tr
+                        key={row.size}
+                        aria-current={suggestion?.row.size === row.size ? "true" : undefined}
+                      >
                         <th scope="row">{row.size}</th>
                         <td>{row.width} cm</td>
                         <td>{row.length} cm</td>
@@ -101,15 +106,41 @@ export function SizeGuide() {
                   inputMode="decimal"
                   value={width}
                   onChange={(event) => setWidth(event.target.value)}
-                  placeholder="mis. 51"
+                  placeholder="mis. 55"
                   aria-invalid={!validWidth}
                   aria-describedby="size-result size-data-note"
                 />
                 <span>cm</span>
               </div>
-              <p id="size-result" aria-live="polite">
-                {resultMessage}
-              </p>
+              <div
+                id="size-result"
+                className="size-recommendation"
+                role="status"
+                aria-live="polite"
+                aria-atomic="true"
+              >
+                {suggestion ? (
+                  <>
+                    <p>
+                      Paling mendekati: <strong>{suggestion.row.size}</strong> (lebar{" "}
+                      {suggestion.row.width} cm).
+                    </p>
+                    <p>
+                      {suggestion.looser ? (
+                        <>
+                          Kalau suka lebih longgar, pilih <strong>{suggestion.looser.size}</strong>{" "}
+                          (lebar {suggestion.looser.width} cm).
+                        </>
+                      ) : (
+                        "Butuh lebih longgar dari ukuran ini? Konsultasikan dengan admin."
+                      )}
+                    </p>
+                    <small>Cek juga panjang jersey dan toleransi jahit ±1–2 cm.</small>
+                  </>
+                ) : (
+                  <p>{resultMessage}</p>
+                )}
+              </div>
             </div>
             <div className="measure-panel">
               <div className="measure-visual measure-visual-photo">

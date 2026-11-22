@@ -239,8 +239,8 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
             >
               Chat admin untuk penawaran
             </MoreLink>
-            <a className="overview-text-link" href="/harga">
-              Susun kebutuhan tim lebih dulu <span aria-hidden="true">↗</span>
+            <a className="overview-text-link" href="/how-to-order">
+              Lihat alur pemesanan <span aria-hidden="true">↗</span>
             </a>
           </div>
           <div className="overview-order">

@@ -11,7 +11,6 @@ import { MaterialGuide } from "./MaterialGuide";
 import { SizeGuide } from "./SizeGuide";
 import { FeaturedCarousel } from "./FeaturedCarousel";
 import { HomeOverview } from "./HomeOverview";
-import { PriceGuide } from "./PriceGuide";
 import { LogoGuide } from "./LogoGuide";
 import { productGallery, galleryPhotoAliases } from "@/lib/product-photos";
 import { AboutStory } from "./AboutStory";
@@ -19,16 +18,7 @@ import { catalogueFeaturedProducts } from "@/lib/featured-selection";
 import { pageHeroImages } from "@/lib/hero-images";
 import { startingJerseyPriceLabel } from "@/lib/quotation";
 import { Marquee } from "./Marquee";
-import {
-  MessageCircle,
-  SlidersHorizontal,
-  ClipboardCheck,
-  PenTool,
-  CreditCard,
-  Scissors,
-  CheckCheck,
-  Truck,
-} from "lucide-react";
+import { OrderTimeline } from "./OrderTimeline";
 import logo from "@/assets/logo.png";
 import logoWhite from "@/assets/logo-white.png";
 
@@ -36,20 +26,10 @@ const phone = "6289654269940";
 const instagram = "https://www.instagram.com/insafisports/";
 const wa = (message: string) => `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
 const consult = wa("Halo Insafi Sports, saya ingin konsultasi jersey custom.");
-type Page =
-  | "home"
-  | "katalog"
-  | "material"
-  | "size"
-  | "order"
-  | "portfolio"
-  | "about"
-  | "contact"
-  | "pricing";
+type Page = "home" | "katalog" | "material" | "size" | "order" | "portfolio" | "about" | "contact";
 const nav: { page: Page; href: string; label: string }[] = [
   { page: "home", href: "/", label: "Home" },
   { page: "katalog", href: "/katalog", label: "Katalog" },
-  { page: "pricing", href: "/harga", label: "Harga" },
   { page: "material", href: "/material", label: "Material" },
   { page: "size", href: "/size-chart", label: "Size Chart" },
   { page: "order", href: "/how-to-order", label: "How to Order" },
@@ -706,32 +686,7 @@ function Order() {
             </dl>
             <ButtonLink href={consult}>Mulai dari langkah 1</ButtonLink>
           </div>
-          <div className="timeline">
-            {orderSteps.map(([name, desc], i) => (
-              <article key={name}>
-                <span className="step-icon" aria-hidden="true">
-                  {(() => {
-                    const Icon = [
-                      MessageCircle,
-                      SlidersHorizontal,
-                      ClipboardCheck,
-                      PenTool,
-                      CreditCard,
-                      Scissors,
-                      CheckCheck,
-                      Truck,
-                    ][i];
-                    return <Icon size={18} />;
-                  })()}
-                </span>
-                <div>
-                  <small className="step-number">{String(i + 1).padStart(2, "0")}</small>
-                  <h3>{name.toUpperCase()}</h3>
-                  <p>{desc}</p>
-                </div>
-              </article>
-            ))}
-          </div>
+          <OrderTimeline steps={orderSteps} />
         </div>
       </section>
       <section className="light-section faq">
@@ -1040,8 +995,6 @@ export function SitePage({ page }: { page: Page }) {
           <Home />
         ) : page === "katalog" ? (
           <Katalog />
-        ) : page === "pricing" ? (
-          <PriceGuide />
         ) : page === "material" ? (
           <MaterialGuide />
         ) : page === "size" ? (

@@ -285,7 +285,10 @@ export function AboutStory() {
                 <summary>Bagaimana dengan harganya?</summary>
                 <p>
                   Penawaran mengikuti jumlah, bahan, dan detail jersey pilihanmu. Susun kebutuhan
-                  tim, lalu konsultasikan dengan admin. <a href="/harga">Lihat panduan harga ↗</a>
+                  tim, lalu konsultasikan dengan admin.{" "}
+                  <a href={consult} target="_blank" rel="noopener noreferrer">
+                    Tanya penawaran ke admin ↗
+                  </a>
                 </p>
               </details>
             </div>

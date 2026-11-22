@@ -11,7 +11,6 @@ const routeHeroes: Record<string, string> = {
   "/portofolio": pageHeroImages.portfolio,
   "/about-us": pageHeroImages.about,
   "/contact": pageHeroImages.contact,
-  "/harga": pageHeroImages.pricing,
 };
 const images = new Map<string, Promise<unknown>>();
 function prepareImage(path: string) {

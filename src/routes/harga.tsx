@@ -1,15 +1,8 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { SitePage } from "@/components/SitePage";
+import { createFileRoute, redirect } from "@tanstack/react-router";
+
+// Retired page: keep old bookmarks usable without retaining a price page/menu.
 export const Route = createFileRoute("/harga")({
-  head: () => ({
-    meta: [
-      { title: "Harga & Penawaran Jersey — Insafi Sports" },
-      {
-        name: "description",
-        content:
-          "Susun kebutuhan jersey tim berdasarkan jumlah, bahan, dan detail. Minta penawaran custom Insafi Sports.",
-      },
-    ],
-  }),
-  component: () => <SitePage page="pricing" />,
+  beforeLoad: () => {
+    throw redirect({ href: "/#harga", statusCode: 301 });
+  },
 });

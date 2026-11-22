@@ -1,0 +1,86 @@
+{
+  "tests": [
+    "Adult exact widths, nearest sizes, decimal comma, midpoint tie and largest-size fallback",
+    "Empty, invalid and out-of-range input never invent a size",
+    "Child recommendations, group changes and WhatsApp consultation use the current input",
+    "Fourteen responsive checks: input, label and unit stay separate; highlight has dark text on a light row; no retired page links",
+    "Scroll fills the lime rail and completed circles, tracks the current step, reverses upward and updates geometry on resize",
+    "Reduced motion removes circle and card transitions",
+    "Retired Harga route redirects to the existing Home price teaser and admin CTA",
+    "All sixteen Normal and nine Classic collar photos remain available",
+    "Desktop and mobile SPA navigation retains the document, clears the route curtain, and shows the eight order steps"
+  ],
+  "viewports": [
+    {
+      "width": 320,
+      "route": "/size-chart",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "route": "/how-to-order",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "route": "/size-chart",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "route": "/how-to-order",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/size-chart",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "route": "/how-to-order",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/size-chart",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "route": "/how-to-order",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "route": "/size-chart",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "route": "/how-to-order",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/size-chart",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "route": "/how-to-order",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "route": "/size-chart",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "route": "/how-to-order",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

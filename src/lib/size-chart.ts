@@ -21,3 +21,16 @@ export const sizeCharts = {
 } as const;
 
 export type SizeGroup = keyof typeof sizeCharts;
+
+export function getSizeSuggestion(width: number, group: SizeGroup) {
+  const rows = sizeCharts[group];
+  if (!Number.isFinite(width) || width < rows[0].width || width > rows[rows.length - 1].width)
+    return null;
+  let closest = 0;
+  for (let index = 1; index < rows.length; index++) {
+    // Equal distance keeps the smaller size, as in the user's interaction example.
+    if (Math.abs(rows[index].width - width) < Math.abs(rows[closest].width - width))
+      closest = index;
+  }
+  return { row: rows[closest], looser: rows[closest + 1] ?? null };
+}
