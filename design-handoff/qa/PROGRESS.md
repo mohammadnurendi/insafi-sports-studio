@@ -1,5 +1,9 @@
 # Progress implementasi
 
+## Komposisi foto untuk empat bagian
+
+22 November 2026 — `feat/editorial-section-remake`. Galeri detail Home mengganti menu enam thumbnail; Material memakai buku sampel dengan kontrol kain native; teknik logo memakai perbandingan foto; About memakai portrait jersey/inset label dan penutup lime. Badge/counter dan pola kartu berulang dihapus. Hero/aset/data tetap. Tujuh kelompok QA, 24 kombinasi viewport dan empat ukuran modal lulus. Lihat docs/27-PHOTO-LED-SECTION-REMAKE.md dan qa/EDITORIAL-REMAKE-RESULTS.json.
+
 ## Koleksi landing yang lebih ringkas
 
 22 November 2026 — `fix/landing-collection-cleanup`. Blok navigasi kotak, enam chip dan CTA ganda dihapus; koleksi memakai switch Desain jersey/Pilihan motif yang fungsional dengan satu CTA sesuai pilihan. Bahan & Ukuran dihapus dari landing, halaman panduannya tetap. Lihat docs/26-LANDING-COLLECTION-CLEANUP.md.

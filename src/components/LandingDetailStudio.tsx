@@ -1,79 +1,87 @@
-import { useId, useState } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { useRef, type KeyboardEvent } from "react";
+import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 
 type Detail = { id: string; image: string; title: string; text: string };
 
 export function LandingDetailStudio({ details }: { details: Detail[] }) {
-  const [selected, setSelected] = useState(0);
-  const previewId = useId();
-  const detail = details[selected];
+  const track = useRef<HTMLDivElement>(null);
+  const move = (direction: number) => {
+    const element = track.current;
+    if (!element) return;
+    element.scrollBy({
+      left: direction * element.clientWidth * 0.7,
+      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+    });
+  };
+  const onKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
+    if (event.target !== event.currentTarget) return;
+    if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
+      event.preventDefault();
+      move(event.key === "ArrowRight" ? 1 : -1);
+    }
+  };
   return (
-    <section className="landing-detail-studio" id="detail">
-      <div className="container landing-detail-layout">
-        <div className="landing-detail-copy" data-motion="reveal">
-          <span className="eyebrow">INSAFI, DARI DEKAT</span>
-          <h2>
-            BUKAN CUMA
-            <br />
-            DESAIN.
-            <br />
-            <em>DETAIL</em>
-            <br />
-            JUGA BICARA.
-          </h2>
-          <p>
-            Karakter timmu terasa sampai ke detail terkecil. Pilih bagian yang ingin kamu lihat.
-          </p>
-          <a className="pill" href="/portofolio">
-            Jelajahi semua detail <ArrowUpRight size={18} aria-hidden="true" />
-          </a>
-          <a className="landing-technique-link" href="/portofolio#aplikasi-logo">
-            Bordir, DTF, sublim, patch, atau logo 3D <ArrowUpRight size={17} aria-hidden="true" />
-          </a>
+    <section className="landing-detail-studio detail-edit" id="detail">
+      <div className="container">
+        <div className="detail-edit-heading" data-motion="reveal">
+          <div>
+            <span className="eyebrow">INSAFI SPORTS</span>
+            <h2>
+              DARI
+              <br />
+              <em>DEKAT.</em>
+            </h2>
+          </div>
+          <div>
+            <p>
+              Benang, rib, logo, dan jahitan.
+              <br />
+              Lihat jersey sampai ke detailnya.
+            </p>
+            <a className="edit-link" href="/portofolio">
+              Semua detail jersey <ArrowUpRight size={19} aria-hidden="true" />
+            </a>
+          </div>
         </div>
-        <div className="landing-detail-viewer" data-motion="reveal">
-          <div className="landing-detail-image">
+        <div
+          className="detail-edit-track"
+          ref={track}
+          role="region"
+          aria-label="Galeri detail jersey"
+          tabIndex={0}
+          onKeyDown={onKeyDown}
+        >
+          {details.map((detail) => (
             <a
+              className="detail-edit-photo"
+              key={detail.id}
               href={`/portofolio?foto=${detail.id}`}
-              aria-label={`Perbesar detail ${detail.title.toLowerCase()}`}
-              id={previewId}
+              aria-label={`Perbesar ${detail.title.toLowerCase()}`}
             >
               <img
-                key={detail.id}
                 src={detail.image}
                 alt={detail.title}
                 width="1080"
                 height="1350"
                 loading="lazy"
               />
-              <span className="landing-detail-zoom" aria-hidden="true">
-                <ArrowUpRight size={24} />
+              <span aria-hidden="true">
+                <ArrowUpRight size={23} />
               </span>
             </a>
-          </div>
-          <div className="landing-detail-caption" aria-live="polite" aria-atomic="true">
-            <span aria-hidden="true">
-              0{selected + 1} / 0{details.length}
-            </span>
-            <div>
-              <h3>{detail.title}</h3>
-              <p>{detail.text}</p>
-            </div>
-          </div>
-          <div className="landing-detail-choices" role="group" aria-label="Pilih detail jersey">
-            {details.map((item, index) => (
-              <button
-                type="button"
-                key={item.id}
-                aria-pressed={selected === index}
-                aria-controls={previewId}
-                onClick={() => setSelected(index)}
-              >
-                <img src={item.image} alt="" width="48" height="48" loading="lazy" />
-                {item.title}
-                <ArrowUpRight size={16} aria-hidden="true" />
-              </button>
-            ))}
+          ))}
+        </div>
+        <div className="detail-edit-bottom">
+          <a href="/portofolio#aplikasi-logo">
+            Temukan finishing untuk identitas timmu <ArrowUpRight size={16} aria-hidden="true" />
+          </a>
+          <div className="edit-arrows">
+            <button type="button" onClick={() => move(-1)} aria-label="Detail sebelumnya">
+              <ArrowLeft size={22} />
+            </button>
+            <button type="button" onClick={() => move(1)} aria-label="Detail berikutnya">
+              <ArrowRight size={22} />
+            </button>
           </div>
         </div>
       </div>
