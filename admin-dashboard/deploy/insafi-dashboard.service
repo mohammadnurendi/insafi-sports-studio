@@ -1,0 +1,20 @@
+# /etc/systemd/system/insafi-dashboard.service
+[Unit]
+Description=Insafi Order Dashboard
+After=network.target
+
+[Service]
+Type=simple
+User=insafi
+WorkingDirectory=/opt/insafi-dashboard
+EnvironmentFile=/etc/insafi-dashboard.env
+ExecStart=/usr/bin/npm start
+Restart=always
+RestartSec=3
+# Pengerasan dasar
+NoNewPrivileges=true
+ProtectSystem=full
+ReadWritePaths=/var/lib/insafi-dashboard
+
+[Install]
+WantedBy=multi-user.target

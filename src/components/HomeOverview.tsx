@@ -172,9 +172,6 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
       </section>
       <div className="overview-about container">
         <p>Kenali partner di balik jersey timmu.</p>
-        <a href="/about-us">
-          Tentang Insafi <span aria-hidden="true">↗</span>
-        </a>
         <a href="/contact">
           Hubungi kami <span aria-hidden="true">↗</span>
         </a>

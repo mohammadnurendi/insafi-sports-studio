@@ -9,7 +9,6 @@
 @import "./landing-polish.css";
 @import "./design-refined.css";
 @import "./material-refined.css";
-@import "./about-refined.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -376,12 +375,6 @@ main[data-page="portfolio"] .page-hero h1 {
   max-width: 850px;
   font-size: clamp(38px, 5.4vw, 78px);
 }
-main[data-page="about"] .page-hero {
-  height: min(30.6vw, 450px);
-}
-main[data-page="about"] .page-hero h1 {
-  font-size: clamp(30px, 4.8vw, 70px);
-}
 main[data-page="contact"] .page-hero {
   height: min(28.6vw, 420px);
 }
@@ -588,7 +581,7 @@ main[data-page="contact"] .page-hero h1 {
 .home-hero h1 {
   margin: 25px 0 22px;
   font-family: var(--font-condensed);
-  font-size: clamp(55px, 7.75vw, 112px);
+  font-size: clamp(52px, 7vw, 100px);
   font-weight: 400;
   letter-spacing: 0;
   line-height: 1.02;
@@ -597,12 +590,31 @@ main[data-page="contact"] .page-hero h1 {
 .home-hero p {
   max-width: 540px;
   margin-bottom: 28px;
-  font-size: clamp(14px, 1.85vw, 24px);
-  line-height: 1.35;
+  font-size: clamp(14px, 1.3vw, 18px);
+  line-height: 1.55;
+}
+.home-hero .home-hero-tagline {
+  margin: -4px 0 14px;
+  font-size: clamp(15px, 1.5vw, 22px);
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1.3;
 }
 .home-hero .eyebrow {
-  font-size: clamp(10px, 1.35vw, 18px);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #cfd6d2;
+  font-size: clamp(11px, 1.05vw, 15px);
+  font-weight: 400;
   letter-spacing: 0;
+  text-transform: none;
+}
+.home-hero .eyebrow::before {
+  width: 40px;
+  height: 1px;
+  background: currentColor;
+  content: "";
 }
 .home-hero .pill {
   min-height: 44px;
@@ -1582,76 +1594,6 @@ main[data-page="katalog"] .page-hero + .light-section .section-head p {
   font-size: clamp(13px, 1.45vw, 19px);
   line-height: 1.5;
 }
-.timeline {
-  padding-left: 35px;
-  border-left: 1px solid #b0b9b2;
-}
-.timeline article {
-  position: relative;
-  display: flex;
-  align-items: flex-start;
-  gap: 15px;
-  min-height: 117px;
-  margin-bottom: 17px;
-  padding: 20px 25px;
-  border-radius: 14px;
-  background: #fff;
-  box-shadow: 0 8px 18px #1a2d211a;
-}
-.timeline article::before {
-  position: absolute;
-  top: 27px;
-  left: -43px;
-  width: 14px;
-  height: 14px;
-  border: 1px solid #111;
-  border-radius: 50%;
-  background: var(--lime);
-  content: "";
-}
-.timeline article > span {
-  font-size: 11px;
-  font-weight: 700;
-}
-.timeline h3 {
-  margin-bottom: 7px;
-  font-size: clamp(15px, 1.72vw, 24px);
-  line-height: 1;
-}
-.timeline p {
-  margin-bottom: 0;
-  font-size: clamp(12px, 1.28vw, 17px);
-  line-height: 1.4;
-}
-.step-icon {
-  position: absolute;
-  top: 10px;
-  left: -66px;
-  display: grid;
-  place-items: center;
-  width: 58px;
-  height: 58px;
-  border-radius: 50%;
-  background: #090c0a;
-  color: #fff;
-}
-.timeline article:first-child .step-icon {
-  background: var(--lime);
-  color: #111;
-}
-.step-icon svg {
-  width: 24px;
-  height: 24px;
-}
-.timeline article:has(.step-icon)::before {
-  content: none;
-}
-.step-number {
-  display: block;
-  margin-bottom: 5px;
-  font-size: 11px;
-  font-weight: 700;
-}
 .faq {
   padding-top: 15px;
 }
@@ -1865,18 +1807,6 @@ main[data-page="katalog"] .page-hero + .light-section .section-head p {
   border-left: 3px solid var(--lime);
   font-size: 15px;
   line-height: 1.4;
-}
-main[data-page="about"] > .light-section > .container > .section-head {
-  display: block;
-  text-align: center;
-}
-main[data-page="about"] > .light-section > .container > .section-head > div {
-  max-width: 100%;
-}
-main[data-page="about"] > .light-section > .container > .section-head h2 {
-  max-width: 1040px;
-  margin-inline: auto;
-  font-size: clamp(30px, 3.65vw, 53px);
 }
 .service-grid {
   display: grid;
@@ -2158,6 +2088,12 @@ main[data-page="about"] > .light-section > .container > .section-head h2 {
     min-height: 29px;
     padding: 7px 14px;
   }
+  /* The revised hero copy is taller than 48.6vw on tablets: let content set the height. */
+  .home-hero {
+    height: auto;
+    min-height: min(48.6vw, 740px);
+    padding-block: 48px;
+  }
   .home-hero h1 {
     margin-block: 20px 17px;
   }
@@ -2325,27 +2261,6 @@ main[data-page="about"] > .light-section > .container > .section-head h2 {
   }
   .order-grid {
     gap: 75px;
-  }
-  .timeline {
-    padding-left: 26px;
-  }
-  .timeline article {
-    min-height: 95px;
-    gap: 9px;
-    margin-bottom: 13px;
-    padding: 15px 18px;
-  }
-  .timeline article::before {
-    left: -34px;
-  }
-  .step-icon {
-    left: -51px;
-    width: 47px;
-    height: 47px;
-  }
-  .step-icon svg {
-    width: 20px;
-    height: 20px;
   }
   .faq .container {
     max-width: 80%;
@@ -2535,7 +2450,6 @@ main[data-page="about"] > .light-section > .container > .section-head h2 {
   main[data-page="material"] .page-hero,
   main[data-page="size"] .page-hero,
   main[data-page="portfolio"] .page-hero,
-  main[data-page="about"] .page-hero,
   main[data-page="contact"] .page-hero {
     height: 350px;
     min-height: 0;
@@ -2546,7 +2460,6 @@ main[data-page="about"] > .light-section > .container > .section-head h2 {
   .page-hero h1,
   main[data-page="size"] .page-hero h1,
   main[data-page="order"] .page-hero h1,
-  main[data-page="about"] .page-hero h1,
   main[data-page="contact"] .page-hero h1 {
     max-width: 100%;
     font-size: clamp(28px, 7.6vw, 46px);
@@ -2598,9 +2511,11 @@ main[data-page="about"] > .light-section > .container > .section-head h2 {
     font-size: 14px;
     line-height: 1.5;
   }
+  /* +50px and a lower model keep the longer revised copy clear of the model's head. */
   .home-hero {
-    height: 755px;
+    height: 805px;
     min-height: 0;
+    padding-block: 0;
   }
   .home-hero-inner {
     align-items: flex-start;
@@ -2611,19 +2526,18 @@ main[data-page="about"] > .light-section > .container > .section-head h2 {
     padding-bottom: 0;
   }
   .home-hero .eyebrow {
-    font-size: 11px;
-    letter-spacing: 0.06em;
+    font-size: 12px;
   }
   .home-hero h1 {
     margin-block: 23px 20px;
-    font-size: clamp(46px, 12.6vw, 74px);
+    font-size: clamp(36px, 11.8vw, 74px);
     line-height: 1.05;
   }
   .home-hero p {
     max-width: 350px;
     margin-bottom: 23px;
-    font-size: 16px;
-    line-height: 1.4;
+    font-size: 15px;
+    line-height: 1.5;
   }
   .home-hero .actions {
     gap: 10px;
@@ -2635,7 +2549,7 @@ main[data-page="about"] > .light-section > .container > .section-head h2 {
   }
   .hero-model {
     right: -12%;
-    bottom: -55px;
+    bottom: -105px;
     width: auto;
     height: 445px;
     max-width: none;
@@ -2979,35 +2893,6 @@ main[data-page="about"] > .light-section > .container > .section-head h2 {
   .order-grid dl div {
     font-size: 13px;
   }
-  .timeline {
-    margin-left: 19px;
-    padding-left: 28px;
-  }
-  .timeline article {
-    min-height: 120px;
-    padding: 18px;
-    border-radius: 12px;
-  }
-  .timeline article::before {
-    left: -36px;
-  }
-  .timeline h3 {
-    font-size: 17px;
-    line-height: 1.05;
-  }
-  .timeline p {
-    font-size: 12px;
-    line-height: 1.5;
-  }
-  .step-icon {
-    left: -51px;
-    width: 44px;
-    height: 44px;
-  }
-  .step-icon svg {
-    width: 19px;
-    height: 19px;
-  }
   .faq .container {
     max-width: none;
   }
@@ -3110,10 +2995,6 @@ main[data-page="about"] > .light-section > .container > .section-head h2 {
   }
   .story-grid blockquote {
     font-size: 13px;
-  }
-  main[data-page="about"] > .light-section > .container > .section-head h2 {
-    font-size: 30px;
-    line-height: 0.95;
   }
   .service-grid {
     grid-template-columns: minmax(0, 1fr);
@@ -3266,10 +3147,7 @@ main[data-page="about"] > .light-section > .container > .section-head h2 {
     margin-left: auto;
   }
   .home-hero {
-    height: 745px;
-  }
-  .home-hero h1 {
-    font-size: 46px;
+    height: 795px;
   }
   .home-hero .pill {
     padding-inline: 12px;
@@ -3799,36 +3677,6 @@ main[data-page="about"] > .light-section > .container > .section-head h2 {
   .order-grid > div > p {
     font-size: 1.45vw;
   }
-  .timeline {
-    padding-left: 2.4vw;
-  }
-  .timeline article {
-    gap: 1vw;
-    min-height: 9.1vw;
-    margin-bottom: 1.2vw;
-    padding: 1.4vw 1.7vw;
-  }
-  .timeline h3 {
-    margin-bottom: 0.5vw;
-    font-size: 1.72vw;
-  }
-  .timeline p {
-    font-size: 1.28vw;
-  }
-  .step-icon {
-    top: 0.7vw;
-    left: -4.7vw;
-    width: 4.1vw;
-    height: 4.1vw;
-  }
-  .step-icon svg {
-    width: 1.7vw;
-    height: 1.7vw;
-  }
-  .step-number {
-    margin-bottom: 0.35vw;
-    font-size: 0.8vw;
-  }
   .faq {
     padding-block: 1vw 3vw;
   }
@@ -4090,15 +3938,6 @@ main[data-page="about"] > .light-section > .container > .section-head h2 {
   }
   .story-grid blockquote {
     font-size: 1.2vw;
-  }
-  main[data-page="about"] > .light-section {
-    padding-block: 3.5vw;
-  }
-  main[data-page="about"] > .light-section > .container > .section-head {
-    margin-bottom: 2vw;
-  }
-  main[data-page="about"] > .light-section > .container > .section-head h2 {
-    font-size: 3.3vw;
   }
   .service-grid > div {
     padding: 1.8vw;

@@ -9,7 +9,6 @@ const routeHeroes: Record<string, string> = {
   "/size-chart": pageHeroImages.size,
   "/how-to-order": pageHeroImages.order,
   "/portofolio": pageHeroImages.portfolio,
-  "/about-us": pageHeroImages.about,
   "/contact": pageHeroImages.contact,
 };
 const images = new Map<string, Promise<unknown>>();
@@ -175,6 +174,8 @@ export function SiteExperience() {
       cancelMotion();
       setPending(true);
       const crossPage = url.pathname !== location.pathname;
+      const href = url.pathname + url.search + url.hash;
+      const panel = curtain.current;
       let departure: Animation | undefined;
       let cover: Animation | undefined;
       try {
@@ -187,32 +188,49 @@ export function SiteExperience() {
             ],
             { duration: 160, easing: "ease-out", fill: "forwards" },
           );
-          cover = animate(curtain.current, [{ opacity: 0 }, { opacity: 1 }], {
-            duration: 280,
-            easing: "cubic-bezier(.65,0,.35,1)",
-            fill: "forwards",
-          });
+          cover = animate(
+            panel,
+            [{ transform: "translateX(-101%)" }, { transform: "translateX(0)" }],
+            { duration: 180, easing: "cubic-bezier(.65,0,.35,1)", fill: "forwards" },
+          );
         }
         await Promise.all([
           Promise.race([
             prepareImage(url.pathname),
-            new Promise((resolve) => setTimeout(resolve, reduceMotion() ? 0 : 350)),
+            new Promise((resolve) => setTimeout(resolve, cover ? 180 : 0)),
           ]),
           cover?.finished.catch(() => undefined),
         ]);
         if (ticket !== navigation) return;
-        await router.navigate({
-          href: url.pathname + url.search + url.hash,
-          viewTransition: false,
-        });
-        if (ticket !== navigation) return;
-        departure?.cancel();
-        cover?.cancel();
-        if (crossPage) {
-          const uncover = animate(curtain.current, [{ opacity: 1 }, { opacity: 0 }], {
-            duration: 460,
-            easing: smoothEase,
+        if (cover && panel && "startViewTransition" in document) {
+          // The covering curtain is captured only in the old snapshot; CSS sweeps it off as the new page shows.
+          panel.style.viewTransitionName = "route-curtain";
+          document.documentElement.dataset.transition = "route";
+          const transition = document.startViewTransition(async () => {
+            panel.style.viewTransitionName = "";
+            departure?.cancel();
+            cover?.cancel();
+            await router.navigate({ href, viewTransition: false });
           });
+          void transition.ready.catch(() => undefined);
+          void transition.finished
+            .catch(() => undefined)
+            .finally(() => {
+              if (document.documentElement.dataset.transition === "route")
+                delete document.documentElement.dataset.transition;
+            });
+          await transition.updateCallbackDone;
+        } else {
+          await router.navigate({ href, viewTransition: false });
+          if (ticket !== navigation) return;
+          departure?.cancel();
+          cover?.cancel();
+          const uncover = cover
+            ? animate(panel, [{ transform: "translateX(0)" }, { transform: "translateX(101%)" }], {
+                duration: 280,
+                easing: "cubic-bezier(.76,0,.24,1)",
+              })
+            : undefined;
           await uncover?.finished.catch(() => undefined);
         }
         if (ticket !== navigation) return;

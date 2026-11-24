@@ -15,6 +15,7 @@ export default tseslint.config(
       "design-handoff",
       "work",
       "public/kalkulator",
+      "admin-dashboard",
     ],
   },
   {

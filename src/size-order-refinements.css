@@ -65,67 +65,6 @@
   color: #b5c1b8;
   font: 400 12px/1.7 var(--font-sans);
 }
-.order-timeline.timeline {
-  position: relative;
-  border-left: 0;
-  list-style: none;
-  margin-block: 0;
-}
-.order-timeline::before,
-.order-timeline::after {
-  content: "";
-  position: absolute;
-  top: var(--order-rail-top, 29px);
-  left: var(--order-rail-x, 0px);
-  width: 3px;
-  height: var(--order-rail-length, 0px);
-  border-radius: 3px;
-  background: #c4cfc6;
-  pointer-events: none;
-}
-.order-timeline::after {
-  background: var(--lime);
-  transform: scaleY(var(--order-progress, 0));
-  transform-origin: top;
-}
-.order-timeline > li {
-  position: relative;
-  z-index: 1;
-}
-.order-timeline > li > article {
-  border: 1px solid transparent;
-  transition:
-    border-color 0.25s,
-    box-shadow 0.25s;
-}
-.order-timeline > li.is-current > article {
-  border-color: #a6c900;
-  box-shadow: 0 8px 24px #253d1719;
-}
-.order-timeline > li .step-icon {
-  transition:
-    background-color 0.25s,
-    color 0.25s,
-    box-shadow 0.25s,
-    scale 0.25s;
-}
-.order-timeline > li.is-reached .step-icon {
-  background: var(--lime);
-  color: #111613;
-}
-.order-timeline.timeline > li:not(.is-reached) .step-icon {
-  background: #090c0a;
-  color: #fff;
-}
-.order-timeline > li.is-current .step-icon {
-  scale: 1.06;
-  box-shadow: 0 0 0 6px #c4ef0024;
-}
-.order-grid .order-timeline h3 {
-  font-size: clamp(15px, 1.5vw, 22px);
-  line-height: 1.3;
-  overflow-wrap: anywhere;
-}
 .order-grid > div > h2 {
   line-height: 1.08;
   font-size: clamp(28px, 3vw, 44px);
@@ -134,20 +73,324 @@
   .size-section .width-input input {
     font-size: 32px;
   }
-  .order-grid .order-timeline h3 {
-    font-size: 15px;
+}
+
+/* How to Order: intro row, sticky phase photo (desktop) beside the phase list. */
+.order-flow .order-grid {
+  align-items: end;
+  margin-bottom: clamp(40px, 6vw, 88px);
+}
+.order-flow .order-grid > div > p {
+  max-width: 46ch;
+  margin: 0;
+}
+.order-flow .order-grid dl {
+  margin-block: 22px 26px;
+}
+.order-journey {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: clamp(40px, 6vw, 96px);
+  align-items: start;
+}
+/* Clean photo (no text over it); a quiet progress line and label sit below. */
+.order-stage {
+  position: sticky;
+  top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  height: min(78vh, 660px);
+}
+.order-stage-photos {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #e3e9e6;
+  isolation: isolate;
+}
+.order-stage-photos img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  scale: 1.06;
+  transition:
+    opacity 0.5s ease,
+    scale 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.order-stage-photos img.is-active {
+  opacity: 1;
+  scale: 1;
+}
+.order-stage-progress {
+  display: flex;
+  gap: 6px;
+}
+.order-stage-progress span {
+  position: relative;
+  flex: 1;
+  height: 3px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: #d5ddd8;
+}
+.order-stage-progress span::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--ink);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+.order-stage-progress span.is-reached::after {
+  transform: scaleX(1);
+}
+.order-stage-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0;
+  color: var(--ink);
+  font: 700 14px/1.4 var(--font-sans);
+}
+.order-stage-label span {
+  color: var(--muted-text);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+.order-phases,
+.order-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.order-phases > li {
+  position: relative;
+  padding: 6px 0 clamp(48px, 8vh, 88px) 30px;
+}
+/* Rail per phase; the lime fill grows down while that phase is current. */
+.order-phases > li::before,
+.order-phases > li::after {
+  content: "";
+  position: absolute;
+  top: 12px;
+  bottom: 0;
+  left: 0;
+  width: 2px;
+  background: #cfd8d2;
+}
+.order-phases > li::after {
+  background: var(--lime);
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.order-phases > li.is-active::after {
+  transform: scaleY(1);
+}
+.order-phases header {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+.order-phase-number {
+  color: #7f8a84;
+  font: 400 clamp(46px, 4.6vw, 66px) / 0.9 var(--font-condensed);
+  font-variant-numeric: tabular-nums;
+}
+.order-phases > li.is-active .order-phase-number {
+  color: var(--ink);
+}
+.order-phases h3 {
+  margin: 0 0 8px;
+  font: 400 clamp(28px, 2.6vw, 38px) / 1 var(--font-condensed);
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+.order-phases header p {
+  max-width: 42ch;
+  margin: 0;
+  color: var(--muted-text);
+  font: 400 15px/1.55 var(--font-sans);
+}
+.order-steps > li {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 14px;
+  padding-block: 18px;
+  border-top: 1px solid #d5ddd8;
+}
+.order-step-number {
+  padding-top: 3px;
+  color: var(--muted-text);
+  font: 700 13px/1.4 var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}
+.order-steps h4 {
+  margin: 0 0 4px;
+  font: 700 clamp(16px, 1.3vw, 19px) / 1.3 var(--font-sans);
+}
+.order-steps p {
+  margin: 0;
+  color: #3d4643;
+  font: 400 15px/1.55 var(--font-sans);
+}
+.order-phase-photo {
+  display: none;
+}
+/* FAQ: heading and help link stay in view beside the questions. */
+/* Drop the FAQ-only width caps so it lines up with every other .container on the page. */
+.faq .container.faq-grid {
+  max-width: revert-layer;
+}
+.faq .faq-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: start;
+}
+.faq-head {
+  position: sticky;
+  top: 28px;
+}
+.faq .faq-head h2 {
+  margin-bottom: 14px;
+  font-size: clamp(24px, 2.2vw, 32px);
+  text-align: left;
+}
+/* Hairline rows instead of boxed cards; only the open answer becomes a soft card. */
+.faq .faq-list {
+  border-top: 1px solid #cfd8d2;
+}
+.faq .faq-list details {
+  margin: 0;
+  border: 0;
+  border-bottom: 1px solid #cfd8d2;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+.faq .faq-list details[open] {
+  border-bottom-color: transparent;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow:
+    0 1px 2px #1020160a,
+    0 10px 28px #10201612;
+}
+.faq .faq-list summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 20px;
+  font: 600 clamp(15px, 1.15vw, 17px) / 1.4 var(--font-sans);
+}
+.faq .faq-list summary::after {
+  content: "+";
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  float: none;
+  border: 1px solid #b9c3bd;
+  border-radius: 50%;
+  font: 400 20px/1 var(--font-sans);
+  transition: transform 0.2s ease;
+}
+.faq .faq-list details[open] summary::after {
+  content: "+";
+  border-color: var(--lime);
+  background: var(--lime);
+  transform: rotate(45deg);
+}
+.faq .faq-list details p {
+  max-width: 62ch;
+  margin: 0;
+  padding: 0 72px 22px 20px;
+  color: #3d4643;
+  font: 400 15px/1.65 var(--font-sans);
+}
+@media (hover: hover) and (pointer: fine) {
+  .faq .faq-list summary:hover::after {
+    border-color: var(--ink);
   }
-  .order-timeline > li.is-current .step-icon {
-    scale: 1.03;
-    box-shadow: 0 0 0 4px #c4ef0024;
+}
+@media (max-width: 680px) {
+  .faq .faq-list summary {
+    padding: 16px 14px;
+  }
+  .faq .faq-list details p {
+    padding: 0 14px 18px;
+  }
+}
+.faq-head p {
+  margin: 0 0 22px;
+  color: var(--muted-text);
+  font: 400 15px/1.6 var(--font-sans);
+}
+.faq details[open] p {
+  animation: insafi-faq-in 0.24s ease-out;
+}
+@keyframes insafi-faq-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+@media (max-width: 900px) {
+  .order-journey,
+  .faq .faq-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .order-stage {
+    display: none;
+  }
+  .faq-head {
+    position: static;
+  }
+  .order-phase-photo {
+    display: block;
+    aspect-ratio: 4 / 3;
+    margin-bottom: 20px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #121416;
+  }
+  .order-phase-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .order-phases > li {
+    padding: 0 0 52px;
+  }
+  .order-phases > li::before,
+  .order-phases > li::after {
+    display: none;
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .order-timeline > li > article,
-  .order-timeline > li .step-icon {
+  .order-stage img,
+  .order-stage-progress span::after,
+  .order-phases > li::after {
     transition: none;
   }
-  .order-timeline > li.is-current .step-icon {
+  .order-stage img {
     scale: 1;
+  }
+  .faq details[open] p {
+    animation: none;
+  }
+  .faq .faq-list summary::after {
+    transition: none;
   }
 }

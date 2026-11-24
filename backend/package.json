@@ -1,0 +1,39 @@
+{
+  "name": "insafi-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node --env-file=.env --watch src/server.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node --env-file=.env dist/server.js",
+    "migrate": "node --env-file=.env src/migrate.ts",
+    "migrate:prod": "node --env-file=.env dist/migrate.js",
+    "create-super-admin": "node --env-file=.env src/cli/create-super-admin.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --env-file=.env.test --test --test-concurrency=1 \"test/**/*.test.ts\" \"test/**/*.test.js\"",
+    "unlock-user": "node --env-file=.env src/cli/unlock-user.ts",
+    "reset-super-admin-2fa": "node --env-file=.env src/cli/reset-super-admin-2fa.ts",
+    "unlock-user:prod": "node --env-file=.env dist/cli/unlock-user.js",
+    "reset-super-admin-2fa:prod": "node --env-file=.env dist/cli/reset-super-admin-2fa.js",
+    "create-super-admin:prod": "node --env-file=.env dist/cli/create-super-admin.js"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.1.5",
+    "@fastify/multipart": "^10.1.9",
+    "@fastify/rate-limit": "^11.3.0",
+    "@node-rs/argon2": "^2.2.2",
+    "fastify": "^5.12.8",
+    "mysql2": "^3.24.6",
+    "otplib": "^13.6.0",
+    "sharp": "^0.35.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "typescript": "^7.0.2"
+  }
+}

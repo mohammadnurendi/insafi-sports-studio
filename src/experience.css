@@ -377,18 +377,6 @@ main h1[tabindex="-1"]:focus {
     font-size: 24px;
     overflow-wrap: anywhere;
   }
-  main[data-page="about"] .section-head h2 {
-    font-size: 26px;
-    overflow-wrap: anywhere;
-  }
-  main[data-page="about"] .dark-facts .fact-value {
-    font-size: 16px;
-    overflow-wrap: anywhere;
-  }
-  main[data-page="about"] .values-grid b {
-    font-size: 12px;
-    overflow-wrap: anywhere;
-  }
   main[data-page="contact"] .contact-cards a:first-child b {
     font-size: 16px;
     white-space: normal;
@@ -470,24 +458,47 @@ main h1[tabindex="-1"]:focus {
   padding-block: 32px;
   border-block: 1px solid #465048;
 }
+/* Condensed caps, the same voice as the Home hero headline. */
 .footer-top h2 {
-  font-size: clamp(32px, 4vw, 56px);
+  font-family: var(--font-condensed);
+  font-size: clamp(40px, 5.4vw, 78px);
+  font-weight: 400;
   line-height: 1;
-  letter-spacing: -0.045em;
+  letter-spacing: 0;
   margin: 0;
-  overflow-wrap: anywhere;
 }
 .footer-top em {
   color: var(--lime);
   font-style: normal;
 }
-.footer-top p {
-  width: auto;
+.footer-intro {
   max-width: 45ch;
-  margin: 0;
   padding-left: 32px;
   border-left: 1px solid #465048;
   font: 400 15px/1.7 var(--font-sans);
+}
+.footer-intro p {
+  margin: 0 0 14px;
+}
+/* One continuous lime rule under text and arrow (text-decoration would split at the arrow). */
+.footer-intro a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0 6px;
+  border-bottom: 2px solid var(--lime);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+.footer-intro a:hover {
+  color: var(--lime);
+}
+.footer-about p {
+  max-width: 30ch;
+  margin: 18px 0 0;
+  color: #b9c5bc;
+  font: 400 14px/1.6 var(--font-sans);
 }
 .footer-grid {
   display: grid;
@@ -549,13 +560,13 @@ main h1[tabindex="-1"]:focus {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 24px;
   }
-  .footer-brand {
+  .footer-about {
     grid-column: 1/-1;
   }
   .footer-top {
     gap: 30px;
   }
-  .footer-top p {
+  .footer-intro {
     padding-left: 24px;
     font-size: 14px;
   }
@@ -567,10 +578,10 @@ main h1[tabindex="-1"]:focus {
     padding-block: 28px;
   }
   .footer-top h2 {
-    font-size: clamp(32px, 9vw, 44px);
+    font-size: clamp(40px, 11vw, 56px);
     max-width: 100%;
   }
-  .footer-top p {
+  .footer-intro {
     padding: 0;
     border: 0;
     font-size: 14px;
@@ -581,7 +592,7 @@ main h1[tabindex="-1"]:focus {
     gap: 28px 22px;
     padding-block: 32px;
   }
-  .footer-brand {
+  .footer-about {
     grid-column: 1/-1;
   }
   .footer-grid img {

@@ -1,0 +1,4 @@
+export const DEFAULT_NUMBERING={prefix:'INV',separator:'/',dateFormat:'YYYYMMDD',digits:3};
+export function numberingSettings(value={}){return {...DEFAULT_NUMBERING,...value};}
+export function validNumbering(value){if(!value||typeof value!=='object'||Array.isArray(value))return false;const c=numberingSettings(value);return typeof c.prefix==='string'&&/^[A-Za-z0-9._-]{1,20}$/.test(c.prefix)&&['/','-'].includes(c.separator)&&['YYYYMMDD','YYMMDD','DDMMYYYY'].includes(c.dateFormat)&&Number.isInteger(c.digits)&&c.digits>=3&&c.digits<=8;}
+export function formatInvoiceNumber(date,sequence,settings){const c=numberingSettings(settings),[year,month,day]=date.split('-');const stamp=c.dateFormat==='YYMMDD'?year.slice(2)+month+day:c.dateFormat==='DDMMYYYY'?day+month+year:year+month+day;return c.prefix+c.separator+stamp+'-'+String(sequence).padStart(Math.min(8,Math.max(3,Math.trunc(Number(c.digits)||3))),'0');}

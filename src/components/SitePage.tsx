@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import { useRouterState } from "@tanstack/react-router";
 import { catalogue } from "@/lib/catalogue";
 import {
@@ -13,7 +14,6 @@ import { FeaturedCarousel } from "./FeaturedCarousel";
 import { HomeOverview } from "./HomeOverview";
 import { LogoGuide } from "./LogoGuide";
 import { productGallery, galleryPhotoAliases } from "@/lib/product-photos";
-import { AboutStory } from "./AboutStory";
 import { catalogueFeaturedProducts } from "@/lib/featured-selection";
 import { pageHeroImages } from "@/lib/hero-images";
 import { startingJerseyPriceLabel } from "@/lib/quotation";
@@ -26,16 +26,52 @@ const phone = "6289654269940";
 const instagram = "https://www.instagram.com/insafisports/";
 const wa = (message: string) => `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
 const consult = wa("Halo Insafi Sports, saya ingin konsultasi jersey custom.");
-type Page = "home" | "katalog" | "material" | "size" | "order" | "portfolio" | "about" | "contact";
-const nav: { page: Page; href: string; label: string }[] = [
-  { page: "home", href: "/", label: "Home" },
-  { page: "katalog", href: "/katalog", label: "Katalog" },
-  { page: "material", href: "/material", label: "Material" },
-  { page: "size", href: "/size-chart", label: "Size Chart" },
-  { page: "order", href: "/how-to-order", label: "How to Order" },
-  { page: "portfolio", href: "/portofolio", label: "Detail Jersey" },
-  { page: "about", href: "/about-us", label: "About Us" },
-  { page: "contact", href: "/contact", label: "Contact" },
+// Shared-element morph: `from` is named in the old snapshot, `to()` in the new one. Plain update elsewhere.
+function morphPhoto(
+  from: HTMLElement | null | undefined,
+  update: () => void,
+  to: () => HTMLElement | null | undefined,
+) {
+  if (
+    !from ||
+    !("startViewTransition" in document) ||
+    matchMedia("(prefers-reduced-motion: reduce)").matches
+  )
+    return update();
+  const root = document.documentElement;
+  let target: HTMLElement | null | undefined;
+  from.style.viewTransitionName = "product-photo";
+  root.dataset.transition = "photo";
+  const transition = document.startViewTransition(() => {
+    from.style.viewTransitionName = "";
+    flushSync(update);
+    target = to();
+    if (target) target.style.viewTransitionName = "product-photo";
+  });
+  void transition.ready.catch(() => undefined);
+  void transition.finished
+    .catch(() => undefined)
+    .finally(() => {
+      if (target) target.style.viewTransitionName = "";
+      if (root.dataset.transition === "photo") delete root.dataset.transition;
+    });
+}
+const gridPhoto = (id: string | null) => {
+  const photo = id ? document.getElementById(id)?.querySelector("img") : null;
+  const box = photo?.getBoundingClientRect();
+  return box && box.bottom > 0 && box.top < innerHeight ? photo : null;
+};
+const dialogPhoto = () => document.querySelector<HTMLElement>(".site-dialog .dialog-image");
+type Page = "home" | "katalog" | "material" | "size" | "order" | "portfolio" | "contact";
+// `cta` is the footer link text when this page is the next stop (footer follows menu order).
+const nav: { page: Page; href: string; label: string; cta: string }[] = [
+  { page: "home", href: "/", label: "Home", cta: "Kembali ke Home" },
+  { page: "katalog", href: "/katalog", label: "Katalog", cta: "Jelajahi katalog" },
+  { page: "material", href: "/material", label: "Material", cta: "Lihat pilihan material" },
+  { page: "size", href: "/size-chart", label: "Size Chart", cta: "Cek size chart" },
+  { page: "order", href: "/how-to-order", label: "How to Order", cta: "Lihat cara pesan" },
+  { page: "portfolio", href: "/portofolio", label: "Detail Jersey", cta: "Lihat detail jersey" },
+  { page: "contact", href: "/contact", label: "Contact", cta: "Hubungi kami" },
 ];
 const orderSteps: [string, string][] = [
   ["Hubungi Admin", "Chat WhatsApp atau DM Instagram. Ceritakan kebutuhan tim kamu."],
@@ -159,22 +195,37 @@ function Header({ page }: { page: Page }) {
     </header>
   );
 }
-function Footer() {
+function Footer({ page }: { page: Page }) {
+  const next = nav[(nav.findIndex((item) => item.page === page) + 1) % nav.length];
   return (
     <footer className="footer">
       <div className="container">
         <div className="footer-top">
           <h2>
-            Desain. Jahit.
+            MADE FOR TEAMS.
             <br />
-            <em>Kirim.</em>
+            <em>BUILT FOR IDENTITY.</em>
           </h2>
-          <p>Custom jersey untuk tim, sekolah, komunitas, dan setiap cerita di lapangan.</p>
+          <div className="footer-intro">
+            <p>
+              Dari jersey pertandingan sampai seragam komunitas, semuanya bisa kamu sesuaikan. Pilih
+              model, bahan, dan desainnya—kami bantu wujudkan untuk timmu.
+            </p>
+            <a href={next.href}>
+              {next.cta} <span aria-hidden="true">→</span>
+            </a>
+          </div>
         </div>
         <div className="footer-grid">
-          <a className="footer-brand" href="/" aria-label="Insafi Sports, Home">
-            <img src={logoWhite} alt="Insafi Sports" />
-          </a>
+          <div className="footer-about">
+            <a className="footer-brand" href="/" aria-label="Insafi Sports, Home">
+              <img src={logoWhite} alt="Insafi Sports" />
+            </a>
+            <p>
+              Workshop jersey custom di Bandung. Desain, printing, sampai jahit kami kerjakan
+              sendiri.
+            </p>
+          </div>
           <div>
             <b>Navigasi</b>
             {nav.slice(0, 4).map((n) => (
@@ -274,13 +325,17 @@ function Home() {
       <section className="home-hero">
         <div className="container home-hero-inner">
           <div className="home-hero-copy">
-            <span className="eyebrow">CUSTOM JERSEY · BANDUNG</span>
+            <span className="eyebrow">Workshop jersey custom di Bandung</span>
             <h1>
-              IDENTITAS TIM.
+              CUSTOM JERSEY &amp;
               <br />
-              KUALITAS <em>INSAFI.</em>
+              APPAREL <em>SPECIALIST</em>
             </h1>
-            <p>Jersey custom untuk tim, sekolah, komunitas, dan kantor.</p>
+            <p className="home-hero-tagline">“Represent Your Identity”</p>
+            <p>
+              Jersey dan apparel custom untuk tim, sekolah, komunitas, hingga perusahaan. Pilihan
+              bahan dan desain yang bisa disesuaikan dengan kebutuhan serta karakter timmu.
+            </p>
             <div className="actions">
               <ButtonLink href={consult}>Konsultasi WhatsApp</ButtonLink>
               <ButtonLink href="/katalog" outline>
@@ -361,6 +416,7 @@ function Katalog() {
   );
   const visible = matchingProducts.slice(0, limit);
   const categoryTotal = matchingProducts.length;
+  const openDetail = (id: string) => morphPhoto(gridPhoto(id), () => setDetail(id), dialogPhoto);
   const selectedDesign = catalogue.find((p) => p.id === detail);
   const pairedDesign = catalogue.find((p) => p.id === selectedDesign?.pairedId);
   const saved = catalogue.filter((p) => favorites.includes(p.id));
@@ -449,7 +505,7 @@ function Katalog() {
                 <div className="catalogue-image">
                   <button
                     className="catalogue-preview"
-                    onClick={() => setDetail(p.id)}
+                    onClick={() => openDetail(p.id)}
                     aria-label={`Perbesar ${p.name}`}
                   >
                     <img
@@ -474,7 +530,7 @@ function Katalog() {
                     <b>{p.code}</b>
                     <h3>{p.name}</h3>
                   </div>
-                  <button onClick={() => setDetail(p.id)} aria-label={`Lihat detail ${p.name}`}>
+                  <button onClick={() => openDetail(p.id)} aria-label={`Lihat detail ${p.name}`}>
                     Lihat detail
                   </button>
                 </div>
@@ -553,7 +609,16 @@ function Katalog() {
         </Dialog>
       )}
       {selectedDesign && (
-        <Dialog title={selectedDesign.name} onClose={() => setDetail(null)}>
+        <Dialog
+          title={selectedDesign.name}
+          onClose={() =>
+            morphPhoto(
+              dialogPhoto(),
+              () => setDetail(null),
+              () => gridPhoto(detail),
+            )
+          }
+        >
           <img
             className="dialog-image"
             src={selectedDesign.fullImage || selectedDesign.image}
@@ -657,19 +722,13 @@ function Order() {
         image={pageHeroImages.order}
       />
       <Marquee words={["KONSULTASI", "DESAIN", "DEAL", "PRODUKSI", "KIRIM"]} />
-      <section className="light-section">
+      <section className="light-section order-flow">
         <div className="container order-grid">
           <div>
-            <span className="eyebrow">8 LANGKAH</span>
-            <h2>
-              DARI CHAT
-              <br />
-              PERTAMA
-              <br />
-              SAMPAI PAKET
-              <br />
-              DI TANGAN.
-            </h2>
+            <span className="eyebrow">8 LANGKAH, 4 FASE</span>
+            <h2>DARI CHAT PERTAMA SAMPAI PAKET DI TANGAN.</h2>
+          </div>
+          <div>
             <p>
               Proses jelas dari awal. Mulai dari kebutuhan tim, persetujuan desain, sampai
               pengiriman.
@@ -690,18 +749,28 @@ function Order() {
             </dl>
             <ButtonLink href={consult}>Mulai dari langkah 1</ButtonLink>
           </div>
+        </div>
+        <div className="container">
           <OrderTimeline steps={orderSteps} />
         </div>
       </section>
       <section className="light-section faq">
-        <div className="container">
-          <h2>YANG SERING DITANYAKAN</h2>
-          {faqs.map(([q, a]) => (
-            <details key={q}>
-              <summary>{q}</summary>
-              <p>{a}</p>
-            </details>
-          ))}
+        <div className="container faq-grid">
+          <div className="faq-head">
+            <h2>YANG SERING DITANYAKAN</h2>
+            <p>Belum terjawab? Tanya langsung ke admin.</p>
+            <ButtonLink href={consult} outline>
+              Tanya admin
+            </ButtonLink>
+          </div>
+          <div className="faq-list">
+            {faqs.map(([q, a], index) => (
+              <details key={q} open={index === 0}>
+                <summary>{q}</summary>
+                <p>{a}</p>
+              </details>
+            ))}
+          </div>
         </div>
       </section>
       <Cta
@@ -837,20 +906,6 @@ function Portfolio() {
           <p>Referensi detail. Diskusikan pilihan finishing bersama admin.</p>
         </Dialog>
       )}
-    </>
-  );
-}
-function About() {
-  return (
-    <>
-      <Hero
-        eyebrow="ABOUT INSAFI"
-        title="TENTANG INSAFI"
-        note="Custom jersey dari Bandung untuk tim, komunitas, sekolah, dan setiap cerita di lapangan."
-        image={pageHeroImages.about}
-      />
-      <AboutStory />
-      <Cta title="MAU NGOBROL DULU SOAL JERSEY TIM KAMU?" />
     </>
   );
 }
@@ -1007,13 +1062,11 @@ export function SitePage({ page }: { page: Page }) {
           <Order />
         ) : page === "portfolio" ? (
           <Portfolio />
-        ) : page === "about" ? (
-          <About />
         ) : (
           <Contact />
         )}
       </main>
-      <Footer />
+      <Footer page={page} />
       <a
         className="floating-wa"
         href={consult}

@@ -6,7 +6,6 @@ export const pageHeroImages = {
   size: "/media/remake/fabric-hero.webp",
   order: "/media/page-heroes/order-folded.webp",
   portfolio: "/media/page-heroes/size-hem.webp",
-  about: "/media/page-heroes/material-jacquard.webp",
   contact: "/media/page-heroes/contact-green-rib.webp",
   pricing: "/media/page-heroes/price-blue-print.webp",
 } as const;
