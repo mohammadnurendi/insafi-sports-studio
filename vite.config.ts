@@ -6,10 +6,24 @@
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
-export default defineConfig({
-  nitro: {
-    preset: "vercel",
+const nitroHosting = {
+  preset: "vercel",
+  vercel: {
+    config: {
+      routes: [
+        {
+          src: "/kalkulator(?:/.*)?",
+          headers: { "X-Robots-Tag": "noindex, nofollow, noarchive" },
+          continue: true,
+        },
+        { src: "/kalkulator/?", dest: "/kalkulator/index.html" },
+      ],
+    },
   },
+};
+
+export default defineConfig({
+  nitro: nitroHosting,
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
