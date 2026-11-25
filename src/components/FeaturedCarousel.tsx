@@ -1,19 +1,21 @@
 import { useId, useRef, useState, type KeyboardEvent } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 
-import { featuredProducts } from "@/lib/catalogue";
+import type { CmsProduct } from "@/lib/site-content";
+import { ApiImage, imageByRole, useContactLinks } from "./site-content-context";
 
 export function FeaturedCarousel({
   variant = "home",
-  products = featuredProducts,
+  products,
   label = "Pilihan jersey unggulan",
   imageKind = "Jersey",
 }: {
   variant?: "home" | "catalogue";
-  products?: typeof featuredProducts;
+  products: CmsProduct[];
   label?: string;
   imageKind?: string;
 }) {
+  const { wa } = useContactLinks();
   const trackId = useId();
   const trackRef = useRef<HTMLDivElement>(null);
   const [firstProduct, setFirstProduct] = useState(0);
@@ -89,22 +91,25 @@ export function FeaturedCarousel({
         tabIndex={0}
         onKeyDown={handleKeyboard}
       >
-        {orderedProducts.map((product) => (
+        {orderedProducts.map((product) => {
+          const image = imageByRole(product.images, "main");
+          return (
           <article className="featured-card" key={product.sourceIndex}>
-            <a href={`/katalog?desain=${product.id}`} aria-label={`Lihat desain ${product.name}`}>
-              <img
-                src={product.image}
-                alt={`${imageKind} ${product.name}`}
-                width="800"
-                height="800"
-                loading="lazy"
-              />
-              <b>{variant === "home" ? product.homeLabel : `${product.code} / ${product.name}`}</b>
+            <a href={`/katalog?desain=${product.slug}`} aria-label={`Lihat desain ${product.name}`}>
+              {image && (
+                <ApiImage
+                  image={image}
+                  alt={`${imageKind} ${product.name}`}
+                  sizes="(max-width: 680px) 80vw, 25vw"
+                  loading="lazy"
+                />
+              )}
+              <b>{variant === "home" ? product.homeLabel || product.name : `${product.code} / ${product.name}`}</b>
             </a>
             {variant === "catalogue" && (
               <a
                 className="text-link"
-                href={`https://wa.me/6289654269940?text=${encodeURIComponent(`Halo Insafi Sports, saya ingin tanya desain ${product.name}.`)}`}
+                href={wa(`Halo Insafi Sports, saya ingin tanya desain ${product.name}.`)}
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -112,7 +117,8 @@ export function FeaturedCarousel({
               </a>
             )}
           </article>
-        ))}
+          );
+        })}
       </div>
       <span className="sr-only" aria-live="polite">
         {announcement}

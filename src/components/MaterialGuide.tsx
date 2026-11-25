@@ -7,50 +7,49 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog";
-import { materials } from "@/lib/insafi-data";
 import { Marquee } from "./Marquee";
-import { materialTextures } from "@/lib/material-textures";
-import { pageHeroImages } from "@/lib/hero-images";
+import { ApiImage, heroBackground, useContactLinks, useOrigin, useSiteContent } from "./site-content-context";
 
-type Selection =
-  { kind: "fabric"; tier: number; fabric: number } | { kind: "texture"; index: number };
-const summaries = [
-  "Pilihan ekonomis",
-  "Tekstur emboss",
-  "Pilihan berkarakter",
-  "Microcool / Ultracool",
-];
+type Selection = { kind: "fabric"; tier: number; fabric: number } | { kind: "texture"; index: number };
+// ids keep the old ?tekstur=texture-05.. links working (the gallery order is the CMS order).
+const textureId = (index: number) => `texture-${String(index + 5).padStart(2, "0")}`;
+
 export function MaterialGuide() {
+  const { materials: allMaterials, cmsPage } = useSiteContent();
+  const { wa } = useContactLinks();
+  const origin = useOrigin();
+  const materials = allMaterials.filter((m) => m.fabrics.length > 0);
+  // Texture photos: the CMS material page gallery; caption "Name. Description".
+  const materialTextures = (cmsPage?.gallery ?? []).map((image, index) => {
+    const caption = (image.caption ?? "").trim();
+    const dot = caption.indexOf(". ");
+    // Never empty: the name labels the thumbnail button and the description is the photo's alt text.
+    const name = (dot > 0 ? caption.slice(0, dot) : caption) || image.alt.trim() || `Tekstur ${index + 1}`;
+    return {
+      id: textureId(index),
+      image,
+      name,
+      description: (dot > 0 ? caption.slice(dot + 2).trim() : image.alt.trim()) || `Foto tekstur ${name}`,
+    };
+  });
   const [selection, setSelection] = useState<Selection>({ kind: "texture", index: 0 });
   const [zoomOpen, setZoomOpen] = useState(false);
   const [referenceIndex, setReferenceIndex] = useState(0);
   const [activeTier, setActiveTier] = useState(0);
   const tierIndex = selection.kind === "fabric" ? selection.tier : activeTier;
   const tier = materials[tierIndex];
-  const fabric = selection.kind === "fabric" ? tier.items[selection.fabric] : null;
-  const texture =
-    selection.kind === "texture"
-      ? materialTextures[selection.index]
-      : materialTextures.find((t) => t.fabricName === fabric);
+  const fabric = selection.kind === "fabric" ? (tier?.fabrics[selection.fabric] ?? null) : null;
+  const texture = selection.kind === "texture" ? materialTextures[selection.index] : undefined;
   const previewTexture = texture || materialTextures[referenceIndex];
   function chooseTexture(index: number) {
     setReferenceIndex(index);
-    const name = materialTextures[index].fabricName;
-    for (let ti = 0; name && ti < materials.length; ti++) {
-      const fi = materials[ti].items.indexOf(name);
-      if (fi >= 0) {
-        setActiveTier(ti);
-        setSelection({ kind: "fabric", tier: ti, fabric: fi });
-        return;
-      }
-    }
     setSelection({ kind: "texture", index });
   }
   useEffect(() => {
     const query = new URLSearchParams(window.location.search);
     const name = query.get("bahan");
     for (let ti = 0; name && ti < materials.length; ti++) {
-      const fi = materials[ti].items.indexOf(name);
+      const fi = materials[ti].fabrics.indexOf(name);
       if (fi >= 0) {
         setActiveTier(ti);
         setSelection({ kind: "fabric", tier: ti, fabric: fi });
@@ -59,20 +58,20 @@ export function MaterialGuide() {
     }
     const index = materialTextures.findIndex((t) => t.id === query.get("tekstur"));
     if (index >= 0) chooseTexture(index);
+    // Read once on arrival; the content of this page does not change while it is open.
   }, []);
-  const share = fabric ? `bahan=${encodeURIComponent(fabric)}` : `tekstur=${texture!.id}`;
+  const share = fabric ? `bahan=${encodeURIComponent(fabric)}` : previewTexture ? `tekstur=${previewTexture.id}` : "";
+  const link = `${origin}/material${share ? `?${share}` : ""}`;
   const message = fabric
-    ? `Halo Insafi Sports, saya ingin konsultasi bahan ${fabric} pada kelas ${tier.name}. Mohon kirimkan foto sampel bahan ini.\n\nhttps://insafisports.vercel.app/material?${share}`
-    : `Halo Insafi Sports, saya tertarik foto referensi ${texture!.name}. Mohon bantu cocokkan dengan nama bahan dan sampel yang tersedia.\n\nhttps://insafisports.vercel.app/material?${share}`;
-  const whatsappUrl = `https://wa.me/6289654269940?text=${encodeURIComponent(message)}`;
-  const textureIndex = materialTextures.findIndex((t) => t.id === previewTexture.id);
+    ? `Halo Insafi Sports, saya ingin konsultasi bahan ${fabric} pada kelas ${tier.name}. Mohon kirimkan foto sampel bahan ini.\n\n${link}`
+    : `Halo Insafi Sports, saya tertarik foto referensi ${previewTexture?.name ?? "bahan"}. Mohon bantu cocokkan dengan nama bahan dan sampel yang tersedia.\n\n${link}`;
+  const whatsappUrl = wa(message);
+  const textureIndex = previewTexture ? materialTextures.findIndex((t) => t.id === previewTexture.id) : -1;
   return (
     <>
       <section
         className="page-hero material-hero"
-        style={{
-          backgroundImage: `linear-gradient(90deg, rgba(0,0,0,.48), rgba(0,0,0,.04)), url('${pageHeroImages.material}')`,
-        }}
+        style={heroBackground("linear-gradient(90deg, rgba(0,0,0,.48), rgba(0,0,0,.04))", cmsPage?.hero)}
       >
         <div className="container">
           <span className="eyebrow">MATERIAL GUIDE</span>
@@ -84,7 +83,7 @@ export function MaterialGuide() {
           <p>Kenali tekstur dan pilihan bahan sebelum menentukan jersey tim kamu.</p>
         </div>
       </section>
-      <Marquee words={["REGULER", "PREMIUM", "TOP TIER", "MICROCOOL"]} />
+      <Marquee words={materials.map((m) => m.name.toUpperCase())} />
       <section className="ins-material" aria-labelledby="material-selection-title">
         <div className="container">
           <header className="ins-material-heading" data-motion="reveal">
@@ -100,7 +99,7 @@ export function MaterialGuide() {
           <div className="ins-material-classes" role="group" aria-label="Kelas bahan">
             {materials.map((item, i) => (
               <button
-                key={item.name}
+                key={item.id}
                 type="button"
                 aria-pressed={tierIndex === i}
                 onClick={() => {
@@ -108,10 +107,11 @@ export function MaterialGuide() {
                   setSelection({ kind: "fabric", tier: i, fabric: 0 });
                 }}
               >
-                <span>{i === 3 ? "Microcool" : item.name}</span>
+                <span>{item.name}</span>
               </button>
             ))}
           </div>
+          {tier && (
           <div className="ins-material-workbench">
             <div className="ins-material-picker">
               <div className="ins-material-current" aria-live="polite">
@@ -119,20 +119,20 @@ export function MaterialGuide() {
                   {fabric ? `KELAS ${tier.name.toUpperCase()}` : "KELAS PILIHAN"}
                 </span>
                 <h3 key={`${tierIndex}-${fabric || "class"}`}>
-                  {fabric || (tierIndex === 3 ? "Microcool" : tier.name)}
+                  {fabric || tier.name}
                 </h3>
                 <p>
                   {fabric
                     ? `Pilihanmu: ${fabric}. Bahas sampel, warna, dan kebutuhan timmu bersama admin.`
-                    : summaries[tierIndex]}
+                    : tier.description || `${tier.fabrics.length} pilihan kain di kelas ini.`}
                 </p>
               </div>
               <div className="ins-material-fabric-heading">
                 <span>PILIH KAIN</span>
-                <span>{tier.items.length} pilihan</span>
+                <span>{tier.fabrics.length} pilihan</span>
               </div>
               <div className="ins-material-fabrics" role="group" aria-label="Pilihan kain">
-                {tier.items.map((item, i) => (
+                {tier.fabrics.map((item, i) => (
                   <button
                     key={item}
                     type="button"
@@ -149,6 +149,7 @@ export function MaterialGuide() {
                 ))}
               </div>
             </div>
+            {previewTexture && (
             <div className="ins-material-visual" data-motion="reveal">
               <Dialog open={zoomOpen} onOpenChange={setZoomOpen}>
                 <DialogTrigger asChild>
@@ -157,12 +158,11 @@ export function MaterialGuide() {
                     className="ins-material-photo material-texture-image"
                     aria-label={`Perbesar ${previewTexture.name}`}
                   >
-                    <img
+                    <ApiImage
                       key={previewTexture.id}
-                      src={previewTexture.image}
+                      image={previewTexture.image}
                       alt={previewTexture.description}
-                      width={previewTexture.width}
-                      height={previewTexture.height}
+                      sizes="(max-width: 680px) 100vw, 50vw"
                     />
                     <span className="ins-material-magnify" aria-hidden="true">
                       <Search size={22} />
@@ -177,12 +177,11 @@ export function MaterialGuide() {
                   <DialogDescription>
                     {previewTexture.description} Cocokkan nama bahan dan sampelnya dengan admin.
                   </DialogDescription>
-                  <img
+                  <ApiImage
                     className="dialog-image"
-                    src={previewTexture.image}
+                    image={previewTexture.image}
                     alt={previewTexture.description}
-                    width={previewTexture.width}
-                    height={previewTexture.height}
+                    sizes="(max-width: 880px) 100vw, 850px"
                   />
                   <div className="texture-dialog-controls">
                     <button
@@ -195,7 +194,7 @@ export function MaterialGuide() {
                     >
                       ←
                     </button>
-                    <a href={previewTexture.image} target="_blank" rel="noopener noreferrer">
+                    <a href={previewTexture.image.variants.at(-1)!.webp} target="_blank" rel="noopener noreferrer">
                       Buka resolusi penuh ↗
                     </a>
                     <button
@@ -219,8 +218,8 @@ export function MaterialGuide() {
                     aria-pressed={previewTexture.id === item.id}
                     onClick={() => chooseTexture(i)}
                   >
-                    <img src={item.thumbnail} alt="" width="320" height="164" loading="lazy" />
-                    <span>{item.fabricName || item.name}</span>
+                    <ApiImage image={item.image} alt="" sizes="160px" loading="lazy" />
+                    <span>{item.name}</span>
                   </button>
                 ))}
               </div>
@@ -229,6 +228,7 @@ export function MaterialGuide() {
                 bersama admin.
               </p>
             </div>
+            )}
             <div className="ins-material-send">
               <p>
                 {fabric
@@ -242,6 +242,7 @@ export function MaterialGuide() {
               <small>Harga disesuaikan dengan spesifikasi pesanan.</small>
             </div>
           </div>
+          )}
           <div className="ins-material-next">
             <p>Setelah bahan, temukan ukuran yang pas.</p>
             <a href="/size-chart">

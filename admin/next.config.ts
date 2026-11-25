@@ -16,7 +16,11 @@ const nextConfig: NextConfig = {
     ? {
         async rewrites() {
           const api = process.env.API_ORIGIN ?? "http://127.0.0.1:3200";
-          return [{ source: "/api/:path*", destination: `${api}/api/:path*`, basePath: false as const }];
+          // /media: public images, shown in the content editor (nginx serves the same folder in production).
+          return [
+            { source: "/api/:path*", destination: `${api}/api/:path*`, basePath: false as const },
+            { source: "/media/:path*", destination: `${api}/media/:path*`, basePath: false as const },
+          ];
         },
       }
     : { output: "export" as const }),

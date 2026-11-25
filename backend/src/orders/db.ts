@@ -36,7 +36,8 @@ export class Statement {
   }
 }
 
-export type Tx = { prepare: (sql: string) => Statement };
+/** Inside a transaction: prepared statements, plus raw `query` for helpers that write history/audit on the same connection. */
+export type Tx = { prepare: (sql: string) => Statement; query: Pool['query'] };
 
 /**
  * Thin D1-style wrapper over a MariaDB pool, so the ported order logic reads like the original.
@@ -64,7 +65,7 @@ export class OrderDb {
       await conn.beginTransaction();
       try {
         if (lockOrderId) await conn.query('SELECT id FROM orders WHERE id = ? FOR UPDATE', [lockOrderId]);
-        const result = await work({ prepare: (sql) => new Statement(conn, sql) });
+        const result = await work({ prepare: (sql) => new Statement(conn, sql), query: conn.query.bind(conn) as Pool['query'] });
         await conn.commit();
         return result;
       } catch (error) {

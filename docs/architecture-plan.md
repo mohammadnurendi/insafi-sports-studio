@@ -19,6 +19,8 @@ Kerjakan **satu tahap per sesi**; tahap berikutnya dimulai hanya setelah kriteri
 | Isi website | Semua bagian dapat diatur super admin (katalog, bahan, harga, size chart, portofolio, kontak, teks halaman, foto) |
 | Data lama | Tidak ada yang dimigrasi (data dashboard dan kalkulator kosong) |
 | Di luar lingkup v1 | Halaman cek status pesanan untuk pelanggan, 2FA untuk CS, multi-bahasa, peran selain dua di atas, email/SMTP |
+| Sumber harga (keputusan pemilik, Tahap 5) | **Konfigurasi harga pesanan** ("Pricelist Juni 2026": 3 kelas Reguler/Premium/Pro, satu harga tetap per pcs) adalah satu-satunya sumber untuk pesanan dan situs. Harga bertingkat dan kelas Top Tier / Microcool dari website lama **tidak dipakai**. Harga diubah di Pengaturan, langsung berlaku, tanpa draf; riwayat dan pemulihan lewat `settings_revisions`. |
+| WhatsApp publik (keputusan pemilik, Tahap 5) | `6289654269940`. Profil usaha (invoice) memakai nomor yang sama; admin memperingatkan bila keduanya berbeda. |
 
 ## 2. Arsitektur
 
@@ -141,7 +143,68 @@ Dua jalur terpisah, keduanya disimpan di backend:
 
 **Tahap 5 — CMS konten.** Tabel dan endpoint untuk katalog, bahan, aturan harga, size chart, portofolio, kontak, teks halaman; draf → publikasi dengan riwayat versi; UI super admin; perpustakaan foto. Data awal (seed) diambil dari konten yang kini ada di `src/lib/*` supaya situs tidak kosong.
 
+> **Status Tahap 5: selesai, direview (security-auditor + code-reviewer), temuan diperbaiki dengan tes.** Migrasi
+> `006_content` (content_items, content_revisions dan settings_revisions append-only) dan `007_content_unpublished`.
+> Enam jenis konten dengan draf → terbit → riwayat/pulihkan, teks biasa saja (HTML, `javascript:`, `on…=` ditolak, juga
+> di alt gambar dan nama di konfigurasi harga), harga satu sumber (konfigurasi pesanan; riwayat + pulihkan hanya field
+> harga; audit nilai lama/baru termasuk profil usaha dan rekening, satu transaksi), endpoint publik `GET /api/public/content`
+> (hanya terbit, tanpa field internal, tanpa cookie, cache di memori + ETag/304, batas ukuran 1,5 MB saat terbit),
+> gambar yang dipakai konten tidak bisa dihapus, seed `npm run seed-content` (134 entri, 176 gambar, hanya membaca
+> `src/lib` dan `public/media`, idempoten, melanjutkan terbit yang gagal). UI "Konten website" (super admin) dengan
+> pratinjau draf, pemilih/unggah media, riwayat versi, tab Harga, dan peringatan WhatsApp di Pengaturan.
+> **192 tes backend lulus**, admin build berhasil, uji browser 11/11 (CMS) + 12/12 (regresi alur pesanan).
+> Pemilik menjalankan sendiri di database dev: `npm run migrate` lalu `npm run seed-content`.
+
 **Tahap 6 — Website dan kalkulator.** Ubah website ke target Node; konten dibaca dari `/api/public/*` (cache memori + invalidasi saat publikasi; cadangan konten seed jika API mati). Kalkulator dipindah menjadi rute `/kalkulator` yang membaca harga dari API (satu sumber kebenaran), tetap tidak ditautkan dan noindex.
+
+> **Masukan dari Tahap 5 untuk Tahap 6:**
+> - **Tampilan tabel harga website harus disesuaikan** (bukan harganya): API memberi 3 kelas dengan satu harga tetap per pcs,
+>   sedangkan `PriceGuide`/`HomeOverview` sekarang menampilkan 5 tingkat jumlah dan 4 kelas. `collarPrices` (Classic 10.000,
+>   kancing 2.000) dan `startingJerseyPrice` 70.000 di `src/lib` juga sumber harga lama; ganti dengan `pricing.collars` / harga API.
+> - Semua teks dari CMS adalah teks biasa: render sebagai teks (escape), jangan pernah sebagai HTML. Baris baru = paragraf.
+> - Gambar: pakai `src`, `variants` (srcset WebP/AVIF), `width`/`height`, `alt` dari API. `vectorFile` adalah SVG statis website.
+> - 4 produk kategori lama memakai gambar dari situs pihak ketiga (pesmaster.com, CDN Shopee, nike.com); tidak di-seed
+>   dan sebaiknya diganti foto milik sendiri.
+> - `GET /api/public/content` di-cache publik 60 detik (`max-age=60, stale-while-revalidate=300`) dan punya `ETag`:
+>   perubahan yang diterbitkan terlihat paling lambat ±1 menit kecuali cache website/Cloudflare diinvalidasi saat publikasi.
+> - Pratinjau di website sungguhan memakai token berumur pendek (admin dan website beda subdomain).
+
+> **Status Tahap 6: selesai dan terverifikasi** (backend 198 tes, website 28 tes `npm run test:website`, uji browser Edge
+> 4 lebar). Yang dibangun:
+> - **Konten dari API.** Server website (`src/server/content-cache.ts`) mengambil `GET {API_ORIGIN}/api/public/content`
+>   paling sering sekali per 10 detik dengan `If-None-Match` (304 = salinan tetap), memvalidasi bentuknya dengan zod
+>   (`src/lib/site-content.ts`; bentuk tak dikenal ditolak, salinan lama dipakai), tanpa cookie. Tiap halaman hanya
+>   menerima potongan konten yang ia tampilkan (server function `getPageContent`). Browser tidak pernah memanggil backend.
+> - **Keputusan cadangan (menggantikan "cadangan konten seed"):** tidak ada salinan konten di kode. Salinan terakhir yang
+>   baik ditulis atomik ke `.cache/content.json` (gitignore). Backend mati → salinan memori, setelah restart → salinan
+>   disk. Tidak ada salinan sama sekali (start pertama + backend mati) → halaman 503 berbahasa Indonesia, tanpa detail backend.
+> - **Jeda terbit → tampil:** server website ≤10 detik; ditambah cache browser HTML `max-age=60`, jadi pengunjung yang
+>   sedang membuka halaman melihatnya paling lambat ±70 detik. Tidak ada webhook. Pratinjau tidak terkena jeda ini.
+> - **Harga satu sumber:** 3 kelas harga flat + `pricing.collars` dari API; tabel harga di beranda (`#harga`), "mulai dari"
+>   = kelas termurah. Tidak ada angka harga atau nomor WhatsApp di kode website (dijaga tes `source-rules`).
+> - **Pratinjau draf:** `POST /api/admin/content/preview-token` (super admin, HMAC, ≤10 menit, diaudit) → tombol admin
+>   "Lihat di website" membuka `/<halaman>?preview=<token>` di tab baru. Website meneruskan token sebagai header
+>   `x-preview-token` ke `GET /api/public/content/preview`; respons `no-store`, `noindex`, `Referrer-Policy: no-referrer`,
+>   tidak mengisi salinan publik. Token salah/kedaluwarsa → halaman normal.
+> - **Target Node:** preset Nitro `node-server`, `vercel.json` dan rute Vercel dihapus. `npm run build` →
+>   `.output/server/index.mjs`; `npm run start` (HOST 127.0.0.1, PORT 3000). Header di semua respons: `nosniff`,
+>   `strict-origin-when-cross-origin`, `X-Frame-Options: DENY`; aset ber-hash `immutable`.
+> - **Kalkulator `/kalkulator`:** harga, kelas, kain, tambahan, biaya ukuran, kerah dari `/kalkulator/harga.json`
+>   (salinan konten yang sama); identitas invoice tetap di browser. Kunci localStorage baru (`v3`); harga lama 4 kelas ×
+>   5 tingkat diabaikan. API mati → harga terakhir tersimpan dengan tanda "mungkin sudah usang"; tanpa salinan → diblokir
+>   dengan pesan. Tes `calculator-parity` memastikan hitungannya identik dengan `backend/src/orders/lib/domain.js`.
+> - Dihapus: data `src/lib` yang kini di CMS, `PriceGuide`, `CollarGuide`, `quotation.ts`, `ui/chart.tsx` + `recharts`,
+>   4 produk "Kategori" bergambar pihak ketiga (juga dari `backend/seed/content.json`).
+>
+> **Teks yang masih tertanam di kode (tidak punya slot CMS, tidak dibuat tipe konten baru):** judul/eyebrow/teks bagian
+> tiap halaman bila judul/pembuka halaman CMS kosong; FAQ (angka minimum dan nama kelas kini dari API); 4 fase cara
+> pesan + fotonya (`OrderTimeline`); keterangan 6 foto detail beranda; 5 teknik aplikasi logo (`LogoGuide`); teks footer,
+> CTA, formulir kontak; label kelompok kerah Normal/Classic; cara mengukur di size chart.
+>
+> **Yang perlu dilakukan pemilik di CMS dev:** halaman "order" masih berisi 5 langkah lama; seed baru berisi 8 langkah
+> situs lama, salin bila ingin sama. Arsipkan 4 produk "Kategori" (tidak tampil di situs). Biaya kancing (dulu +2.000)
+> tidak punya slot harga: tambahkan sebagai kerah di Pengaturan harga bila masih berlaku. Kelas Reguler kini berisi kain
+> sesuai Pengaturan (Milano, Brazil, Waffle); dulu situs menampilkan 6.
 
 **Tahap 7 — Deploy dan pengerasan.** nginx, HTTPS, Cloudflare (mode Full strict), tiga unit systemd (website, admin, backend), `ufw`/`fail2ban`, backup (bagian 7), uji pemulihan, daftar periksa keamanan, uji beban ringan. DNS `insafisports.com` **dan `admin.insafisports.com`** → `76.13.192.117` lewat Cloudflare.
 
@@ -156,12 +219,34 @@ Dua jalur terpisah, keduanya disimpan di backend:
 > - Super admin pertama di VPS dibuat dengan `npm run create-super-admin:prod`; pemulihan akun lewat
 >   `unlock-user:prod` dan `reset-super-admin-2fa:prod` (lihat `backend/README.md`).
 >
+> - Dari Tahap 5: blok nginx `admin.insafisports.com` juga melayani `/media/` (gambar publik untuk editor konten);
+>   `/api/public/` di `insafisports.com` dengan `proxy_set_header Cookie "";` dan tanpa `Set-Cookie` di cache.
+>   Isi situs pertama kali dengan `npm run seed-content:prod -- --website-dir <folder website>` (sekali; aman diulang).
+> - Dari Tahap 6:
+>   - Log akses nginx mencatat `$uri`, **bukan** `$request_uri` (token pratinjau ada di query `?preview=`).
+>   - `/media/`: foto unggahan (`DATA_DIR/media/public/<hash>/…`) dan file statis website (`public/media/…`) berbagi
+>     awalan. Pakai `try_files` ke `DATA_DIR/media/public` lalu teruskan ke website (127.0.0.1:3000).
+>   - Website: unit systemd `node .output/server/index.mjs` dengan `HOST=127.0.0.1`, `PORT=3000`,
+>     `API_ORIGIN=http://127.0.0.1:3200`, direktori kerja yang bisa ditulis untuk `.cache/`. Admin dibangun dengan
+>     `NEXT_PUBLIC_SITE_ORIGIN=https://insafisports.com`; backend butuh `PREVIEW_TOKEN_SECRET`.
+>   - Sumber CSP website (`Content-Security-Policy` dipasang di nginx): `default-src 'self'; script-src 'self'
+>     'unsafe-inline'` (skrip hidrasi TanStack inline; ganti dengan nonce bila didukung); `style-src 'self' 'unsafe-inline'`
+>     (atribut `style` React); `img-src 'self' data: blob:` (logo invoice kalkulator, ikon select); `font-src 'self'`;
+>     `connect-src 'self'`; `object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'`. Tidak ada
+>     sumber pihak ketiga.
+>
 > **Daftar tunda** (ditunda dengan sengaja di Tahap 0, dikerjakan di Tahap 7):
 > - Kuota/rate limit unggahan file privat per pengguna, cek ruang disk, dan urutan tulis (baris DB dulu, atau bersihkan
 >   file yatim bila insert gagal).
 > - Masa berlaku password sementara (mis. 72 jam) untuk akun yang dibuat/di-reset super admin.
 > - 4 error lint React Compiler `set-state-in-effect` di `admin/` (rute awal dan buka pelanggan di `AdminApp`,
 >   pemuatan di `FinanceDialog` dan `OrderEditor`): perlu menulis ulang pola pemuatan data, bukan perbaikan kecil.
+> - Dari Tahap 6: `@lovable.dev/vite-tanstack-config` tetap dipakai (di dalam build Lovable ia memaksa target
+>   Cloudflare; build kita sendiri memakai `node-server`). `src/lib/lovable-error-reporting.ts` dibiarkan: hanya
+>   memanggil `window.__lovableEvents` bila ada (editor Lovable), tanpa permintaan keluar. Endpoint
+>   `/kalkulator/harga.json` dan proxy `/media` di `src/server.ts` hanya untuk menjalankan website sendiri; di produksi
+>   nginx melayani `/media`. Cabang ini **tidak boleh** di-push ke cabang yang terhubung ke Vercel/Lovable sebelum deploy
+>   VPS siap (build Vercel akan rusak).
 
 ## 7. Backup (data produksi hanya ada di VPS)
 

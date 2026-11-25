@@ -31,3 +31,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Website: last good copy of the CMS content (src/server/content-cache.ts)
+.cache

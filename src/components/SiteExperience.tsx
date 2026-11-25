@@ -1,21 +1,30 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useRouter, useRouterState } from "@tanstack/react-router";
-import { pageHeroImages } from "@/lib/hero-images";
+import type { LoadedPage } from "@/lib/content.functions";
 
-const routeHeroes: Record<string, string> = {
-  "/": "/assets/heroes/insafi-hero-model.png",
-  "/katalog": pageHeroImages.katalog,
-  "/material": pageHeroImages.material,
-  "/size-chart": pageHeroImages.size,
-  "/how-to-order": pageHeroImages.order,
-  "/portofolio": pageHeroImages.portfolio,
-  "/contact": pageHeroImages.contact,
+// Page routes and the CMS page whose hero photo they show ("/" uses the site's own model photo).
+const routeHeroes: Record<string, string | null> = {
+  "/": null,
+  "/katalog": "katalog",
+  "/material": "material",
+  "/size-chart": "size",
+  "/how-to-order": "order",
+  "/portofolio": "portfolio",
+  "/contact": "contact",
+};
+// Hero photos of every page arrive with each page's content; kept here to warm the next page's photo.
+let heroSources: LoadedPage["heroes"] = {};
+const heroFor = (path: string) => {
+  const page = routeHeroes[path];
+  return page === null ? "/assets/heroes/insafi-hero-model.png" : page ? heroSources[page]?.src : undefined;
 };
 const images = new Map<string, Promise<unknown>>();
 function prepareImage(path: string) {
+  const src = heroFor(path);
+  if (!src) return Promise.resolve();
   if (!images.has(path)) {
     const image = new Image();
-    image.src = routeHeroes[path];
+    image.src = src;
     images.set(
       path,
       image.decode().catch(() => undefined),
@@ -39,6 +48,12 @@ export function SiteExperience() {
   const readingProgress = useRef<HTMLSpanElement>(null);
   const [motionEnabled, setMotionEnabled] = useState(false);
   const [pending, setPending] = useState(false);
+  const heroes = useRouterState({
+    select: (state) => (state.matches.at(-1)?.loaderData as LoadedPage | undefined)?.heroes,
+  });
+  useEffect(() => {
+    if (heroes) heroSources = heroes;
+  }, [heroes]);
 
   useEffect(() => {
     const preference = matchMedia("(prefers-reduced-motion: reduce)");

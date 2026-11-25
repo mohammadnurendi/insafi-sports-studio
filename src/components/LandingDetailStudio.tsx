@@ -1,6 +1,8 @@
 import { ArrowUpRight } from "lucide-react";
+import type { ApiImage as ApiImageData } from "@/lib/site-content";
+import { ApiImage } from "./site-content-context";
 
-type Detail = { id: string; image: string; title: string; text: string };
+type Detail = { id: string; image: ApiImageData; title: string; text: string };
 
 export function LandingDetailStudio({ details }: { details: Detail[] }) {
   return (
@@ -36,13 +38,7 @@ export function LandingDetailStudio({ details }: { details: Detail[] }) {
                 href={`/portofolio?foto=${detail.id}`}
                 aria-label={`Perbesar foto ${detail.title.toLowerCase()}`}
               >
-                <img
-                  src={detail.image}
-                  alt={detail.text}
-                  width="1080"
-                  height="1350"
-                  loading="lazy"
-                />
+                <ApiImage image={detail.image} alt={detail.text} sizes="(max-width: 680px) 50vw, 33vw" loading="lazy" />
                 <span className="ins-photo-open" aria-hidden="true">
                   <ArrowUpRight size={20} />
                 </span>

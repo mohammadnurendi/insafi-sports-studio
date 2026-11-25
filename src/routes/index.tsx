@@ -1,21 +1,18 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SitePage } from "@/components/SitePage";
+import { loadPage, pageHead, previewDeps } from "@/lib/page-route";
+import { formatRupiah, startingPrice } from "@/lib/site-content";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Insafi Sports — Custom Jersey & Apparel Bandung" },
-      {
-        name: "description",
-        content:
-          "Custom jersey mulai Rp70.000/pcs. Lihat foto produk, detail logo, bahan, ukuran, dan konsultasikan kebutuhan tim. Minimum order 12 pcs.",
-      },
-      { property: "og:title", content: "Insafi Sports — Custom Jersey & Apparel" },
-      {
-        property: "og:description",
-        content: "Custom jersey premium untuk tim, komunitas, sekolah, dan brand.",
-      },
-    ],
-  }),
-  component: () => <SitePage page="home" />,
+  loaderDeps: previewDeps,
+  loader: loadPage("home"),
+  head: ({ loaderData }) =>
+    pageHead(loaderData, (data) => {
+      const from = data && startingPrice(data.pricing);
+      return {
+        title: "Insafi Sports — Custom Jersey & Apparel Bandung",
+        description: `Custom jersey${from ? ` mulai ${formatRupiah(from)}/pcs` : ""}. Lihat foto produk, detail logo, bahan, ukuran, dan konsultasikan kebutuhan tim.${data ? ` Minimum order ${data.pricing.minOrder} pcs.` : ""}`,
+      };
+    }),
+  component: () => <SitePage content={Route.useLoaderData()} />,
 });

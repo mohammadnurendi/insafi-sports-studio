@@ -1,0 +1,658 @@
+{
+ "contact": {
+  "whatsapp": "6289654269940",
+  "instagram": "insafisports",
+  "email": "insafi.id@gmail.com",
+  "address": "Jl. Manisi No. 240A, Cipadung, Cibiru - Bandung\nKota Bandung\nJawa Barat",
+  "hours": ""
+ },
+ "pages": {
+  "order": {
+   "name": "Cara pesan",
+   "title": "",
+   "intro": "",
+   "hero": {
+    "role": "main",
+    "alt": "Foto utama halaman Cara pesan",
+    "width": 2172,
+    "height": 724,
+    "src": "/media/b489c4da80d38447/2172.webp",
+    "variants": [
+     {
+      "width": 480,
+      "webp": "/media/b489c4da80d38447/480.webp",
+      "avif": "/media/b489c4da80d38447/480.avif"
+     },
+     {
+      "width": 960,
+      "webp": "/media/b489c4da80d38447/960.webp",
+      "avif": "/media/b489c4da80d38447/960.avif"
+     },
+     {
+      "width": 1600,
+      "webp": "/media/b489c4da80d38447/1600.webp",
+      "avif": "/media/b489c4da80d38447/1600.avif"
+     },
+     {
+      "width": 2172,
+      "webp": "/media/b489c4da80d38447/2172.webp",
+      "avif": "/media/b489c4da80d38447/2172.avif"
+     }
+    ]
+   },
+   "sections": [
+    {
+     "key": "langkah-01",
+     "heading": "Konsultasi",
+     "body": "Cerita kebutuhan, jumlah pcs, referensi, dan target pemakaian."
+    },
+    {
+     "key": "langkah-02",
+     "heading": "Pilih Bahan",
+     "body": "Kami bantu rekomendasi kain dan add-on sesuai budget."
+    },
+    {
+     "key": "langkah-03",
+     "heading": "Desain",
+     "body": "Tim menyiapkan layout jersey sampai siap masuk produksi."
+    },
+    {
+     "key": "langkah-04",
+     "heading": "Produksi",
+     "body": "Proses jahit dan finishing sesuai antrian."
+    },
+    {
+     "key": "langkah-05",
+     "heading": "Kirim",
+     "body": "Setelah pelunasan, pesanan dikirim atau diambil."
+    }
+   ],
+   "gallery": []
+  },
+  "beranda": {
+   "name": "Beranda",
+   "title": "",
+   "intro": "",
+   "hero": null,
+   "sections": [],
+   "gallery": []
+  }
+ },
+ "products": [
+  {
+   "slug": "vintage-cream",
+   "code": "REF-02",
+   "name": "Vintage Cream",
+   "kind": "Produk Jadi",
+   "category": "Basket",
+   "tagline": "Look vintage dengan garis klasik.",
+   "description": "Desain cream dengan garis vertikal, aksen gold, dan collar hijau tua. Tampilan clean untuk tim yang ingin identitas elegan.",
+   "features": [
+    "Sublim full body",
+    "Kerah polo custom",
+    "Aksen stripe klasik",
+    "Badge & sponsor custom"
+   ],
+   "colors": [],
+   "palette": [
+    "#efe4cf",
+    "#123c35",
+    "#c89b2c"
+   ],
+   "homeLabel": "Vintage Cream",
+   "featured": true,
+   "fullKit": false,
+   "pairedSlug": "",
+   "materialId": "",
+   "vectorFile": "",
+   "images": [
+    {
+     "role": "main",
+     "alt": "Vintage Cream",
+     "width": 896,
+     "height": 1194,
+     "src": "/media/baacff35c576b165/896.webp",
+     "variants": [
+      {
+       "width": 480,
+       "webp": "/media/baacff35c576b165/480.webp",
+       "avif": "/media/baacff35c576b165/480.avif"
+      },
+      {
+       "width": 896,
+       "webp": "/media/baacff35c576b165/896.webp",
+       "avif": "/media/baacff35c576b165/896.avif"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "d-17",
+   "code": "D-17",
+   "name": "Cobalt Atlas",
+   "kind": "Pilihan Desain",
+   "category": "",
+   "tagline": "",
+   "description": "Garis kontur biru yang mengalir di seluruh badan. Aksen ivory memberi batas yang bersih pada lengan.",
+   "features": [],
+   "colors": [],
+   "palette": [
+    "#123e85",
+    "#081b39",
+    "#ece5ce"
+   ],
+   "homeLabel": "Cobalt Atlas",
+   "featured": true,
+   "fullKit": false,
+   "pairedSlug": "m-07",
+   "materialId": "",
+   "vectorFile": "",
+   "images": [
+    {
+     "role": "main",
+     "alt": "Cobalt Atlas",
+     "width": 800,
+     "height": 800,
+     "src": "/media/7e191a67ef79f937/800.webp",
+     "variants": [
+      {
+       "width": 480,
+       "webp": "/media/7e191a67ef79f937/480.webp",
+       "avif": "/media/7e191a67ef79f937/480.avif"
+      },
+      {
+       "width": 800,
+       "webp": "/media/7e191a67ef79f937/800.webp",
+       "avif": "/media/7e191a67ef79f937/800.avif"
+      }
+     ]
+    },
+    {
+     "role": "full",
+     "alt": "Cobalt Atlas (gambar penuh)",
+     "width": 1254,
+     "height": 1254,
+     "src": "/media/83cca52f1cd54a7f/1254.webp",
+     "variants": [
+      {
+       "width": 480,
+       "webp": "/media/83cca52f1cd54a7f/480.webp",
+       "avif": "/media/83cca52f1cd54a7f/480.avif"
+      },
+      {
+       "width": 960,
+       "webp": "/media/83cca52f1cd54a7f/960.webp",
+       "avif": "/media/83cca52f1cd54a7f/960.avif"
+      },
+      {
+       "width": 1254,
+       "webp": "/media/83cca52f1cd54a7f/1254.webp",
+       "avif": "/media/83cca52f1cd54a7f/1254.avif"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "m-07",
+   "code": "M-07",
+   "name": "Cobalt Atlas Pattern",
+   "kind": "Pilihan Motif",
+   "category": "",
+   "tagline": "",
+   "description": "Motif Cobalt Atlas untuk dikembangkan pada jersey tim. Warna, skala motif, serta penempatan logo dan nomor bisa dibahas dengan admin.",
+   "features": [],
+   "colors": [],
+   "palette": [
+    "#123e85",
+    "#081b39",
+    "#ece5ce"
+   ],
+   "homeLabel": "",
+   "featured": false,
+   "fullKit": false,
+   "pairedSlug": "d-17",
+   "materialId": "",
+   "vectorFile": "/media/collection-2026/motifs/cobalt-atlas.svg",
+   "images": []
+  },
+  {
+   "slug": "kerah-normal-01",
+   "code": "",
+   "name": "Normal 1",
+   "kind": "Referensi Kerah",
+   "category": "Normal",
+   "tagline": "",
+   "description": "Kerah Normal 1, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+   "features": [],
+   "colors": [],
+   "palette": [],
+   "homeLabel": "",
+   "featured": false,
+   "fullKit": false,
+   "pairedSlug": "",
+   "materialId": "",
+   "vectorFile": "",
+   "images": [
+    {
+     "role": "main",
+     "alt": "Kerah Normal 1",
+     "width": 384,
+     "height": 384,
+     "src": "/media/e0af1961284d19d1/384.webp",
+     "variants": [
+      {
+       "width": 384,
+       "webp": "/media/e0af1961284d19d1/384.webp",
+       "avif": "/media/e0af1961284d19d1/384.avif"
+      }
+     ]
+    },
+    {
+     "role": "full",
+     "alt": "Kerah Normal 1 (gambar penuh)",
+     "width": 1500,
+     "height": 1500,
+     "src": "/media/bc5a7ff96d1e7d93/1500.webp",
+     "variants": [
+      {
+       "width": 480,
+       "webp": "/media/bc5a7ff96d1e7d93/480.webp",
+       "avif": "/media/bc5a7ff96d1e7d93/480.avif"
+      },
+      {
+       "width": 960,
+       "webp": "/media/bc5a7ff96d1e7d93/960.webp",
+       "avif": "/media/bc5a7ff96d1e7d93/960.avif"
+      },
+      {
+       "width": 1500,
+       "webp": "/media/bc5a7ff96d1e7d93/1500.webp",
+       "avif": "/media/bc5a7ff96d1e7d93/1500.avif"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "id": "reguler",
+   "name": "Reguler",
+   "fabrics": [
+    "Milano",
+    "Brazil",
+    "Waffle"
+   ],
+   "jersey": 87000,
+   "pants": 34000,
+   "description": "Pilihan ekonomis dengan kualitas standar produksi tim.",
+   "highlights": [],
+   "images": []
+  },
+  {
+   "id": "premium",
+   "name": "Premium",
+   "fabrics": [
+    "Dropneedle",
+    "Embosh Straw",
+    "Embosh Topo",
+    "Rabbit",
+    "Smash"
+   ],
+   "jersey": 92000,
+   "pants": 37000,
+   "description": "Tekstur emboss yang memberi karakter ekstra.",
+   "highlights": [],
+   "images": []
+  },
+  {
+   "id": "pro",
+   "name": "Pro",
+   "fabrics": [
+    "Oscar",
+    "Jacquard Plankton",
+    "Microcool",
+    "Microzen"
+   ],
+   "jersey": 102000,
+   "pants": 43000,
+   "description": "",
+   "highlights": [],
+   "images": []
+  },
+  {
+   "id": "lotto",
+   "name": "Lotto Training Panjang",
+   "fabrics": [],
+   "jersey": null,
+   "pants": 72000,
+   "description": "",
+   "highlights": [],
+   "images": []
+  }
+ ],
+ "sizeCharts": [
+  {
+   "slug": "dewasa",
+   "group": "Dewasa",
+   "unit": "cm",
+   "note": "Ukuran kaos diukur dalam posisi rata (flat).",
+   "rows": [
+    {
+     "size": "S",
+     "width": 50,
+     "length": 69
+    },
+    {
+     "size": "M",
+     "width": 52,
+     "length": 71
+    },
+    {
+     "size": "L",
+     "width": 54,
+     "length": 73
+    },
+    {
+     "size": "XL",
+     "width": 56,
+     "length": 74
+    },
+    {
+     "size": "2XL",
+     "width": 58,
+     "length": 76
+    },
+    {
+     "size": "3XL",
+     "width": 60,
+     "length": 78
+    }
+   ]
+  },
+  {
+   "slug": "anak",
+   "group": "Anak",
+   "unit": "cm",
+   "note": "Ukuran kaos diukur dalam posisi rata (flat).",
+   "rows": [
+    {
+     "size": "XS",
+     "width": 37,
+     "length": 50
+    },
+    {
+     "size": "S",
+     "width": 39,
+     "length": 52
+    },
+    {
+     "size": "M",
+     "width": 41,
+     "length": 55
+    },
+    {
+     "size": "L",
+     "width": 43,
+     "length": 58
+    },
+    {
+     "size": "XL",
+     "width": 45,
+     "length": 61
+    },
+    {
+     "size": "2XL",
+     "width": 47,
+     "length": 64
+    }
+   ]
+  }
+ ],
+ "portfolio": [
+  {
+   "slug": "detail-hem-square-patch",
+   "title": "Detail patch kotak Insafi Sports dan jahitan hem",
+   "sport": "",
+   "tag": "Detail Jersey",
+   "description": "",
+   "date": "2026-11-22",
+   "images": [
+    {
+     "role": "main",
+     "alt": "Detail patch kotak Insafi Sports dan jahitan hem",
+     "width": 640,
+     "height": 800,
+     "src": "/media/099100145816a95c/640.webp",
+     "variants": [
+      {
+       "width": 480,
+       "webp": "/media/099100145816a95c/480.webp",
+       "avif": "/media/099100145816a95c/480.avif"
+      },
+      {
+       "width": 640,
+       "webp": "/media/099100145816a95c/640.webp",
+       "avif": "/media/099100145816a95c/640.avif"
+      }
+     ]
+    },
+    {
+     "role": "full",
+     "alt": "Detail patch kotak Insafi Sports dan jahitan hem (gambar penuh)",
+     "width": 1122,
+     "height": 1402,
+     "src": "/media/6fc0d1104f87a22e/1122.webp",
+     "variants": [
+      {
+       "width": 480,
+       "webp": "/media/6fc0d1104f87a22e/480.webp",
+       "avif": "/media/6fc0d1104f87a22e/480.avif"
+      },
+      {
+       "width": 960,
+       "webp": "/media/6fc0d1104f87a22e/960.webp",
+       "avif": "/media/6fc0d1104f87a22e/960.avif"
+      },
+      {
+       "width": 1122,
+       "webp": "/media/6fc0d1104f87a22e/1122.webp",
+       "avif": "/media/6fc0d1104f87a22e/1122.avif"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "detail-neck-woven-label",
+   "title": "Detail label woven pada bagian dalam leher",
+   "sport": "",
+   "tag": "Detail Jersey",
+   "description": "",
+   "date": "2026-11-22",
+   "images": [
+    {
+     "role": "main",
+     "alt": "Detail label woven pada bagian dalam leher",
+     "width": 640,
+     "height": 800,
+     "src": "/media/656e51257685b811/640.webp",
+     "variants": [
+      {
+       "width": 480,
+       "webp": "/media/656e51257685b811/480.webp",
+       "avif": "/media/656e51257685b811/480.avif"
+      },
+      {
+       "width": 640,
+       "webp": "/media/656e51257685b811/640.webp",
+       "avif": "/media/656e51257685b811/640.avif"
+      }
+     ]
+    },
+    {
+     "role": "full",
+     "alt": "Detail label woven pada bagian dalam leher (gambar penuh)",
+     "width": 1122,
+     "height": 1402,
+     "src": "/media/ca03a67e24d1e606/1122.webp",
+     "variants": [
+      {
+       "width": 480,
+       "webp": "/media/ca03a67e24d1e606/480.webp",
+       "avif": "/media/ca03a67e24d1e606/480.avif"
+      },
+      {
+       "width": 960,
+       "webp": "/media/ca03a67e24d1e606/960.webp",
+       "avif": "/media/ca03a67e24d1e606/960.avif"
+      },
+      {
+       "width": 1122,
+       "webp": "/media/ca03a67e24d1e606/1122.webp",
+       "avif": "/media/ca03a67e24d1e606/1122.avif"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pricing": {
+  "priceLabel": "Pricelist Juni 2026",
+  "minOrder": 12,
+  "materials": [
+   {
+    "id": "reguler",
+    "name": "Reguler",
+    "fabrics": [
+     "Milano",
+     "Brazil",
+     "Waffle"
+    ],
+    "jersey": 87000,
+    "pants": 34000
+   },
+   {
+    "id": "premium",
+    "name": "Premium",
+    "fabrics": [
+     "Dropneedle",
+     "Embosh Straw",
+     "Embosh Topo",
+     "Rabbit",
+     "Smash"
+    ],
+    "jersey": 92000,
+    "pants": 37000
+   },
+   {
+    "id": "pro",
+    "name": "Pro",
+    "fabrics": [
+     "Oscar",
+     "Jacquard Plankton",
+     "Microcool",
+     "Microzen"
+    ],
+    "jersey": 102000,
+    "pants": 43000
+   },
+   {
+    "id": "lotto",
+    "name": "Lotto Training Panjang",
+    "fabrics": [],
+    "jersey": null,
+    "pants": 72000
+   }
+  ],
+  "extras": [
+   {
+    "id": "long",
+    "label": "Tangan panjang",
+    "price": 10000
+   },
+   {
+    "id": "raglan",
+    "label": "Pola raglan",
+    "price": 3000
+   },
+   {
+    "id": "tatami",
+    "label": "Logo tatami",
+    "price": 15000
+   },
+   {
+    "id": "logo3d",
+    "label": "Logo 3D",
+    "price": 18000
+   },
+   {
+    "id": "printing",
+    "label": "Celana printing",
+    "price": 15000
+   }
+  ],
+  "sizeFees": [
+   {
+    "size": "XS",
+    "price": 0
+   },
+   {
+    "size": "S",
+    "price": 0
+   },
+   {
+    "size": "M",
+    "price": 0
+   },
+   {
+    "size": "L",
+    "price": 0
+   },
+   {
+    "size": "XL",
+    "price": 0
+   },
+   {
+    "size": "XXL",
+    "price": 5000
+   },
+   {
+    "size": "3XL",
+    "price": 10000
+   },
+   {
+    "size": "4XL",
+    "price": 15000
+   },
+   {
+    "size": "5XL",
+    "price": 20000
+   }
+  ],
+  "collars": [
+   {
+    "id": "o-neck",
+    "name": "O-neck",
+    "fee": 0
+   },
+   {
+    "id": "v-neck",
+    "name": "V-neck",
+    "fee": 0
+   },
+   {
+    "id": "polo",
+    "name": "Polo / kerah kain",
+    "fee": 10000
+   },
+   {
+    "id": "custom",
+    "name": "Kerah custom",
+    "fee": 18000
+   }
+  ]
+ }
+}

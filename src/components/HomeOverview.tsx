@@ -2,10 +2,19 @@ import { useState } from "react";
 import { FeaturedCarousel } from "./FeaturedCarousel";
 import { OrderCardStack } from "./OrderCardStack";
 import { LandingDetailStudio } from "./LandingDetailStudio";
-import { constructionDetails, extraJerseyDetails } from "@/lib/product-photos";
-import { catalogueFeaturedProducts } from "@/lib/featured-selection";
-import { startingJerseyPriceLabel } from "@/lib/quotation";
-import { catalogue } from "@/lib/catalogue";
+import { PriceTable } from "./PriceTable";
+import { formatRupiah, startingPrice } from "@/lib/site-content";
+import { imageByRole, useContactLinks, useSiteContent } from "./site-content-context";
+
+// Short captions for the detail photos on the home page (portfolio slugs; photos come from the CMS).
+const detailCaptions: [slug: string, title: string, text: string][] = [
+  ["detail-hem-square-patch", "Patch & label", "Patch kotak Insafi dan jalur jahitan pada tepi bawah jersey."],
+  ["detail-neck-woven-label", "Label leher", "Label woven pada bagian dalam leher jersey."],
+  ["detail-collar-v-binding", "Detail kerah", "Pertemuan rib dan sambungan jahitan pada kerah."],
+  ["detail-raised-silicone", "Logo 3D", "Permukaan logo timbul pada kain jersey hitam."],
+  ["detail-dtf-ivory", "Aplikasi DTF", "Aplikasi logo hijau pada kain jersey ivory."],
+  ["detail-inside-overlock", "Jahitan dalam", "Jalur jahitan obras di sisi dalam jersey."],
+];
 
 function MoreLink({ href, children }: { href: string; children: React.ReactNode }) {
   return (
@@ -23,52 +32,18 @@ function MoreLink({ href, children }: { href: string; children: React.ReactNode 
 
 export function HomeOverview({ steps }: { steps: [string, string][] }) {
   const [collection, setCollection] = useState<"jersey" | "motif">("jersey");
-  const products =
-    collection === "jersey"
-      ? catalogueFeaturedProducts
-      : catalogue
-          .filter((product) => product.kind === "Pilihan Motif")
-          .map((product) => ({ ...product, homeLabel: product.name }));
+  const { products: catalogue, portfolio, pricing } = useSiteContent();
+  const { wa } = useContactLinks();
+  const from = startingPrice(pricing);
+  const catalogueFeaturedProducts = catalogue.filter((p) => p.kind === "Pilihan Desain" && !p.fullKit);
+  const motifs = catalogue.filter((p) => p.kind === "Pilihan Motif");
+  const products = collection === "jersey" ? catalogueFeaturedProducts : motifs;
   const catalogueLink =
     collection === "jersey" ? "/katalog" : "/katalog?jenis=motif#pilihan-desain";
-  const previews = [
-    {
-      id: constructionDetails[0].id,
-      image: constructionDetails[0].image,
-      title: "Patch & label",
-      text: "Patch kotak Insafi dan jalur jahitan pada tepi bawah jersey.",
-    },
-    {
-      id: constructionDetails[1].id,
-      image: constructionDetails[1].image,
-      title: "Label leher",
-      text: "Label woven pada bagian dalam leher jersey.",
-    },
-    {
-      id: constructionDetails[5].id,
-      image: constructionDetails[5].image,
-      title: "Detail kerah",
-      text: "Pertemuan rib dan sambungan jahitan pada kerah.",
-    },
-    {
-      id: extraJerseyDetails[0].id,
-      image: extraJerseyDetails[0].image,
-      title: "Logo 3D",
-      text: "Permukaan logo timbul pada kain jersey hitam.",
-    },
-    {
-      id: extraJerseyDetails[1].id,
-      image: extraJerseyDetails[1].image,
-      title: "Aplikasi DTF",
-      text: "Aplikasi logo hijau pada kain jersey ivory.",
-    },
-    {
-      id: constructionDetails[2].id,
-      image: constructionDetails[2].image,
-      title: "Jahitan dalam",
-      text: "Jalur jahitan obras di sisi dalam jersey.",
-    },
-  ];
+  const previews = detailCaptions.flatMap(([slug, title, text]) => {
+    const image = imageByRole(portfolio.find((p) => p.slug === slug)?.images ?? [], "main");
+    return image ? [{ id: slug, image, title, text }] : [];
+  });
   return (
     <div className="home-overview">
       <section className="overview-section overview-collection ins-collection" id="koleksi">
@@ -91,11 +66,7 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
               {(
                 [
                   ["jersey", "Desain jersey", catalogueFeaturedProducts.length],
-                  [
-                    "motif",
-                    "Pilihan motif",
-                    catalogue.filter((product) => product.kind === "Pilihan Motif").length,
-                  ],
+                  ["motif", "Pilihan motif", motifs.length],
                 ] as const
               ).map(([value, label, count]) => (
                 <button
@@ -139,18 +110,29 @@ export function HomeOverview({ steps }: { steps: [string, string][] }) {
           <div className="overview-price" data-motion="reveal">
             <span className="eyebrow">JERSEY CUSTOM</span>
             <h2 className="overview-price-number ins-price-title">
-              <span>Mulai dari</span>
-              <strong>
-                {startingJerseyPriceLabel}
-                <small>/pcs</small>
-              </strong>
+              {from !== null ? (
+                <>
+                  <span>Mulai dari</span>
+                  <strong>
+                    {formatRupiah(from)}
+                    <small>/pcs</small>
+                  </strong>
+                </>
+              ) : (
+                <span>Harga jersey</span>
+              )}
             </h2>
             <p>
-              Minimum order 12 pcs. Harga menyesuaikan jumlah, bahan, dan aplikasi logo. Admin bantu
-              susun penawaran untuk timmu.
+              Minimum order {pricing.minOrder} pcs. Harga per pcs mengikuti kelas bahan; kerah dan
+              aplikasi logo menambah biaya. Admin bantu susun penawaran untuk timmu.
             </p>
+            <PriceTable pricing={pricing} />
             <MoreLink
-              href={`https://wa.me/6289654269940?text=${encodeURIComponent(`Halo Insafi Sports, saya tertarik jersey custom mulai ${startingJerseyPriceLabel}/pcs. Bisa dibantu penawaran untuk kebutuhan tim saya?`)}`}
+              href={wa(
+                from !== null
+                  ? `Halo Insafi Sports, saya tertarik jersey custom mulai ${formatRupiah(from)}/pcs. Bisa dibantu penawaran untuk kebutuhan tim saya?`
+                  : "Halo Insafi Sports, saya ingin penawaran jersey custom untuk tim saya.",
+              )}
             >
               Chat admin untuk penawaran
             </MoreLink>

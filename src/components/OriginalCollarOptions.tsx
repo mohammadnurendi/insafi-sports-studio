@@ -1,20 +1,25 @@
-import { originalCollars, type CollarGroup } from "@/lib/original-collars";
 import { Dialog, DialogTrigger, DialogContent, DialogTitle, DialogDescription } from "./ui/dialog";
+import { formatRupiah, type CmsProduct } from "@/lib/site-content";
+import { ApiImage, imageByRole, useSiteContent } from "./site-content-context";
+import type { CollarGroup } from "./SizeGuide";
 
 export function OriginalCollarOptions({
+  collars,
   group,
   selectedId,
   onGroupChange,
   onSelect,
   whatsappUrl,
 }: {
+  collars: CmsProduct[];
   group: CollarGroup;
   selectedId: string | null;
   onGroupChange: (group: CollarGroup) => void;
   onSelect: (id: string) => void;
   whatsappUrl: string;
 }) {
-  const models = originalCollars.filter((model) => model.group === group);
+  const { pricing } = useSiteContent();
+  const models = collars.filter((model) => model.category === group);
   return (
     <section className="light-section original-collar-section" id="pilihan-kerah">
       <div className="container original-collar-layout">
@@ -40,24 +45,24 @@ export function OriginalCollarOptions({
               </p>
               <div className="original-collar-circles">
                 {models.map((model) => (
-                  <Dialog key={model.id}>
+                  <Dialog key={model.slug}>
                     <DialogTrigger asChild>
                       <button
                         className="original-collar-option"
                         type="button"
                         aria-label={`Perbesar kerah ${model.name}`}
-                        aria-pressed={selectedId === model.id}
-                        onClick={() => onSelect(model.id)}
+                        aria-pressed={selectedId === model.slug}
+                        onClick={() => onSelect(model.slug)}
                       >
                         <span>
-                          <img
-                            src={model.image}
-                            alt={`Gambar asli kerah ${model.name}`}
-                            width={384}
-                            height={384}
-                            loading="lazy"
-                            decoding="async"
-                          />
+                          {imageByRole(model.images, "main") && (
+                            <ApiImage
+                              image={imageByRole(model.images, "main")!}
+                              alt={`Gambar asli kerah ${model.name}`}
+                              sizes="96px"
+                              loading="lazy"
+                            />
+                          )}
                         </span>
                         <b>{model.name}</b>
                       </button>
@@ -67,19 +72,15 @@ export function OriginalCollarOptions({
                       <DialogDescription>
                         Lihat bentuk dan detail model kerah pilihanmu.
                       </DialogDescription>
-                      <img
-                        className="dialog-image"
-                        src={model.fullImage}
-                        alt={`Preview besar kerah ${model.name}`}
-                        width={1500}
-                        height={1500}
-                      />
-                      <p>
-                        {model.group === "Normal"
-                          ? "Normal / Reguler · Gratis"
-                          : "Classic · Tambahan Rp10.000"}
-                      </p>
-                      <p className="original-collar-button-note">Tambahan kancing +Rp2.000.</p>
+                      {imageByRole(model.images, "full") && (
+                        <ApiImage
+                          className="dialog-image"
+                          image={imageByRole(model.images, "full")!}
+                          alt={`Preview besar kerah ${model.name}`}
+                          sizes="(max-width: 680px) 100vw, 640px"
+                        />
+                      )}
+                      <p>{model.category === "Normal" ? "Normal / Reguler" : "Classic"}</p>
                       <a
                         className="pill"
                         href={whatsappUrl}
@@ -129,35 +130,15 @@ export function OriginalCollarOptions({
             dibandingkan.
           </p>
           <div className="original-collar-prices">
-            <button
-              type="button"
-              aria-pressed={group === "Normal"}
-              onClick={() => onGroupChange("Normal")}
-            >
-              <span>
-                <b>Normal / Reguler</b>
-                <small>Biaya kerah</small>
-              </span>
-              <strong>Gratis</strong>
-            </button>
-            <button
-              type="button"
-              aria-pressed={group === "Classic"}
-              onClick={() => onGroupChange("Classic")}
-            >
-              <span>
-                <b>Classic</b>
-                <small>Tambahan biaya kerah</small>
-              </span>
-              <strong>+Rp10.000</strong>
-            </button>
-            <div>
-              <span>
-                <b>Kancing</b>
-                <small>Jika memakai tambahan kancing</small>
-              </span>
-              <strong>+Rp2.000</strong>
-            </div>
+            {pricing.collars.map((collar) => (
+              <div key={collar.id}>
+                <span>
+                  <b>{collar.name}</b>
+                  <small>{collar.fee ? "Tambahan biaya kerah" : "Biaya kerah"}</small>
+                </span>
+                <strong>{collar.fee ? `+${formatRupiah(collar.fee)}` : "Gratis"}</strong>
+              </div>
+            ))}
           </div>
           <p className="original-collar-price-note">
             Biaya tambahan di luar harga jersey. Bahas model dan kebutuhan kancing bersama admin

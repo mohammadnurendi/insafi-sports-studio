@@ -1,0 +1,3767 @@
+{
+ "generatedFrom": "src/lib (read-only)",
+ "skipped": {
+  "externalImages": [
+   {
+    "product": "matchday-blue",
+    "url": "https://www.pesmaster.com/efootball-2022/graphics/kits/uni349454336.png",
+    "removed": "Tahap 6: product dropped (third-party image, never shown on the site)"
+   },
+   {
+    "product": "digital-squad",
+    "url": "https://down-id.img.susercontent.com/file/id-11134207-7qul4-lj8vp3zetz3206",
+    "removed": "Tahap 6: product dropped (third-party image, never shown on the site)"
+   },
+   {
+    "product": "court-classic",
+    "url": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/e2ea0f55-3cbb-44ce-af3a-412a6f54246a/LAL+MNK+DF+SWGMN+JSY+ICN+22.png",
+    "removed": "Tahap 6: product dropped (third-party image, never shown on the site)"
+   },
+   {
+    "product": "red-tempo",
+    "url": "https://down-id.img.susercontent.com/file/sg-11134201-7rdxs-m0omuzuwgtj896",
+    "removed": "Tahap 6: product dropped (third-party image, never shown on the site)"
+   }
+  ],
+  "prices": "not seeded: order configuration is the single source"
+ },
+ "items": {
+  "product": [
+   {
+    "slug": "arcade-raisey",
+    "data": {
+     "code": "REF-01",
+     "name": "Arcade Raisey",
+     "kind": "Produk Jadi",
+     "category": "Football",
+     "tagline": "Jersey bola gelap dengan aksen tribal.",
+     "description": "Referensi jersey bola dari postingan Instagram Insafi Sports. Komposisi hitam textured, aksen hijau, dan detail gold cocok untuk tim yang ingin look berani.",
+     "features": [
+      "Sublim full body",
+      "Kerah polo sporty",
+      "Pattern tekstur gelap",
+      "Logo & nama tim custom"
+     ],
+     "colors": [],
+     "palette": [
+      "#1f1f1d",
+      "#0f766e",
+      "#d8c46d"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/insafi-originals/football-instagram-slide-2.preview.webp",
+       "alt": "Arcade Raisey",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 1
+   },
+   {
+    "slug": "vintage-cream",
+    "data": {
+     "code": "REF-02",
+     "name": "Vintage Cream",
+     "kind": "Produk Jadi",
+     "category": "Basket",
+     "tagline": "Look vintage dengan garis klasik.",
+     "description": "Desain cream dengan garis vertikal, aksen gold, dan collar hijau tua. Tampilan clean untuk tim yang ingin identitas elegan.",
+     "features": [
+      "Sublim full body",
+      "Kerah polo custom",
+      "Aksen stripe klasik",
+      "Badge & sponsor custom"
+     ],
+     "colors": [],
+     "palette": [
+      "#efe4cf",
+      "#123c35",
+      "#c89b2c"
+     ],
+     "homeLabel": "Vintage Cream",
+     "featured": true,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/insafi-originals/basket-vintage-cream-1.preview.webp",
+       "alt": "Vintage Cream",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 3
+   },
+   {
+    "slug": "maroon-motion",
+    "data": {
+     "code": "REF-03",
+     "name": "Maroon Motion",
+     "kind": "Produk Jadi",
+     "category": "Futsal",
+     "tagline": "Putih clean dengan aksen maroon.",
+     "description": "Jersey futsal bernuansa putih dan maroon dengan komposisi garis diagonal. Cocok untuk tim yang ingin tampilan ringan tapi tetap berkarakter.",
+     "features": [
+      "Dry-fit cepat kering",
+      "Aksen diagonal dinamis",
+      "Kerah V-neck rapi",
+      "Logo tim dan sponsor custom"
+     ],
+     "colors": [],
+     "palette": [
+      "#f5efe7",
+      "#8e1f26",
+      "#4f6f8f"
+     ],
+     "homeLabel": "Maroon Motion",
+     "featured": true,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/insafi-originals/futsal-maroon-motion-1.preview.webp",
+       "alt": "Maroon Motion",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 5
+   },
+   {
+    "slug": "scarlet-detail",
+    "data": {
+     "code": "REF-04",
+     "name": "Scarlet Detail",
+     "kind": "Produk Jadi",
+     "category": "Futsal",
+     "tagline": "Detail close-up hitam merah.",
+     "description": "Referensi detail jersey futsal dengan aksen merah tegas, kerah hitam, dan finishing label rapi untuk identitas tim.",
+     "features": [
+      "Detail kerah sporty",
+      "Finishing label ukuran",
+      "Pattern halus pada body",
+      "Warna sponsor custom"
+     ],
+     "colors": [],
+     "palette": [
+      "#141414",
+      "#e11d48",
+      "#f3f4f6"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/insafi-originals/futsal-scarlet-detail-1.preview.webp",
+       "alt": "Scarlet Detail",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 6
+   },
+   {
+    "slug": "blue-prospect",
+    "data": {
+     "code": "REF-05",
+     "name": "Blue Prospect",
+     "kind": "Produk Jadi",
+     "category": "Football",
+     "tagline": "Biru tegas untuk identitas tim.",
+     "description": "Desain football biru dengan aksen merah tipis dan putih. Cocok untuk tim yang ingin look simple, terang, dan mudah dikenali.",
+     "features": [
+      "Sublim full body",
+      "Kerah V-neck sporty",
+      "Aksen panel merah",
+      "Nama tim dan logo custom"
+     ],
+     "colors": [],
+     "palette": [
+      "#075da8",
+      "#ffffff",
+      "#b91c1c"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/insafi-originals/football-blue-prospect-1.preview.webp",
+       "alt": "Blue Prospect",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 8
+   },
+   {
+    "slug": "ins-01",
+    "data": {
+     "code": "INS-01",
+     "name": "Pink Rush",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Set baju dan celana dengan tampilan depan–belakang. Warna, nama, nomor, serta logo tim dapat disesuaikan bersama admin.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "Jersey Full Print Tim Esport",
+     "featured": true,
+     "fullKit": true,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/featured-1.webp",
+       "alt": "Pink Rush",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 9
+   },
+   {
+    "slug": "ins-02",
+    "data": {
+     "code": "INS-02",
+     "name": "Red Tempo",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Set baju dan celana dengan tampilan depan–belakang. Warna, nama, nomor, serta logo tim dapat disesuaikan bersama admin.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "Jersey Custom Sublim Tim Futsal",
+     "featured": true,
+     "fullKit": true,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/featured-2.webp",
+       "alt": "Red Tempo",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 10
+   },
+   {
+    "slug": "ins-03",
+    "data": {
+     "code": "INS-03",
+     "name": "Heritage",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Set baju dan celana dengan tampilan depan–belakang. Warna, nama, nomor, serta logo tim dapat disesuaikan bersama admin.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "Jersey Custom Printing Tim Sepak Bola",
+     "featured": true,
+     "fullKit": true,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/featured-3.webp",
+       "alt": "Heritage",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 11
+   },
+   {
+    "slug": "ins-04",
+    "data": {
+     "code": "INS-04",
+     "name": "Blue Motion",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Set baju dan celana dengan tampilan depan–belakang. Warna, nama, nomor, serta logo tim dapat disesuaikan bersama admin.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "Jersey Custom Wanita Tim Voli",
+     "featured": true,
+     "fullKit": true,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/featured-4.webp",
+       "alt": "Blue Motion",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 12
+   },
+   {
+    "slug": "ins-05",
+    "data": {
+     "code": "INS-05",
+     "name": "Cobalt Atlas",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Set Cobalt Atlas: baju depan–belakang dengan celana serasi depan–belakang. Contoh nomor 21 dapat diganti; warna, nama, nomor, dan logo tim bisa disesuaikan bersama admin.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "Cobalt Atlas",
+     "featured": false,
+     "fullKit": true,
+     "pairedSlug": "m-07",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/complete-kits/ins-05.preview.webp",
+       "alt": "Cobalt Atlas",
+       "role": "main"
+      },
+      {
+       "path": "/media/complete-kits/ins-05.webp",
+       "alt": "Cobalt Atlas (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 13
+   },
+   {
+    "slug": "ins-06",
+    "data": {
+     "code": "INS-06",
+     "name": "Ivory Racing",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Set Ivory Racing: baju depan–belakang dengan celana serasi depan–belakang. Contoh nomor 21 dapat diganti; warna, nama, nomor, dan logo tim bisa disesuaikan bersama admin.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "Ivory Racing",
+     "featured": false,
+     "fullKit": true,
+     "pairedSlug": "m-08",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/complete-kits/ins-06.preview.webp",
+       "alt": "Ivory Racing",
+       "role": "main"
+      },
+      {
+       "path": "/media/complete-kits/ins-06.webp",
+       "alt": "Ivory Racing (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 14
+   },
+   {
+    "slug": "ins-07",
+    "data": {
+     "code": "INS-07",
+     "name": "Burgundy Pulse",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Set Burgundy Pulse: baju depan–belakang dengan celana serasi depan–belakang. Contoh nomor 21 dapat diganti; warna, nama, nomor, dan logo tim bisa disesuaikan bersama admin.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "Burgundy Pulse",
+     "featured": false,
+     "fullKit": true,
+     "pairedSlug": "m-09",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/complete-kits/ins-07.preview.webp",
+       "alt": "Burgundy Pulse",
+       "role": "main"
+      },
+      {
+       "path": "/media/complete-kits/ins-07.webp",
+       "alt": "Burgundy Pulse (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 15
+   },
+   {
+    "slug": "ins-08",
+    "data": {
+     "code": "INS-08",
+     "name": "Graphite Volt",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Set Graphite Volt: baju depan–belakang dengan celana serasi depan–belakang. Contoh nomor 21 dapat diganti; warna, nama, nomor, dan logo tim bisa disesuaikan bersama admin.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "Graphite Volt",
+     "featured": false,
+     "fullKit": true,
+     "pairedSlug": "m-10",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/complete-kits/ins-08.preview.webp",
+       "alt": "Graphite Volt",
+       "role": "main"
+      },
+      {
+       "path": "/media/complete-kits/ins-08.webp",
+       "alt": "Graphite Volt (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 16
+   },
+   {
+    "slug": "ins-09",
+    "data": {
+     "code": "INS-09",
+     "name": "Teal Current",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Set Teal Current: baju depan–belakang dengan celana serasi depan–belakang. Contoh nomor 21 dapat diganti; warna, nama, nomor, dan logo tim bisa disesuaikan bersama admin.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "Teal Current",
+     "featured": false,
+     "fullKit": true,
+     "pairedSlug": "m-11",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/complete-kits/ins-09.preview.webp",
+       "alt": "Teal Current",
+       "role": "main"
+      },
+      {
+       "path": "/media/complete-kits/ins-09.webp",
+       "alt": "Teal Current (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 17
+   },
+   {
+    "slug": "ins-10",
+    "data": {
+     "code": "INS-10",
+     "name": "Sand Grid",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Set Sand Grid: baju depan–belakang dengan celana serasi depan–belakang. Contoh nomor 21 dapat diganti; warna, nama, nomor, dan logo tim bisa disesuaikan bersama admin.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "Sand Grid",
+     "featured": false,
+     "fullKit": true,
+     "pairedSlug": "m-12",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/complete-kits/ins-10.preview.webp",
+       "alt": "Sand Grid",
+       "role": "main"
+      },
+      {
+       "path": "/media/complete-kits/ins-10.webp",
+       "alt": "Sand Grid (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 18
+   },
+   {
+    "slug": "ins-11",
+    "data": {
+     "code": "INS-11",
+     "name": "Scarlet Chevron",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Set Scarlet Chevron: baju depan–belakang dengan celana serasi depan–belakang. Contoh nomor 21 dapat diganti; warna, nama, nomor, dan logo tim bisa disesuaikan bersama admin.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "Scarlet Chevron",
+     "featured": false,
+     "fullKit": true,
+     "pairedSlug": "m-13",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/complete-kits/ins-11.preview.webp",
+       "alt": "Scarlet Chevron",
+       "role": "main"
+      },
+      {
+       "path": "/media/complete-kits/ins-11.webp",
+       "alt": "Scarlet Chevron (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 19
+   },
+   {
+    "slug": "ins-12",
+    "data": {
+     "code": "INS-12",
+     "name": "Indigo Pixel",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Set Indigo Pixel: baju depan–belakang dengan celana serasi depan–belakang. Contoh nomor 21 dapat diganti; warna, nama, nomor, dan logo tim bisa disesuaikan bersama admin.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "Indigo Pixel",
+     "featured": false,
+     "fullKit": true,
+     "pairedSlug": "m-14",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/complete-kits/ins-12.preview.webp",
+       "alt": "Indigo Pixel",
+       "role": "main"
+      },
+      {
+       "path": "/media/complete-kits/ins-12.webp",
+       "alt": "Indigo Pixel (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 20
+   },
+   {
+    "slug": "ins-13",
+    "data": {
+     "code": "INS-13",
+     "name": "Forest Pinstripe",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Set Forest Pinstripe: baju depan–belakang dengan celana serasi depan–belakang. Contoh nomor 21 dapat diganti; warna, nama, nomor, dan logo tim bisa disesuaikan bersama admin.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "Forest Pinstripe",
+     "featured": false,
+     "fullKit": true,
+     "pairedSlug": "m-15",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/complete-kits/ins-13.preview.webp",
+       "alt": "Forest Pinstripe",
+       "role": "main"
+      },
+      {
+       "path": "/media/complete-kits/ins-13.webp",
+       "alt": "Forest Pinstripe (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 21
+   },
+   {
+    "slug": "ins-14",
+    "data": {
+     "code": "INS-14",
+     "name": "Sky Halftone",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Set Sky Halftone: baju depan–belakang dengan celana serasi depan–belakang. Contoh nomor 21 dapat diganti; warna, nama, nomor, dan logo tim bisa disesuaikan bersama admin.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "Sky Halftone",
+     "featured": false,
+     "fullKit": true,
+     "pairedSlug": "m-16",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/complete-kits/ins-14.preview.webp",
+       "alt": "Sky Halftone",
+       "role": "main"
+      },
+      {
+       "path": "/media/complete-kits/ins-14.webp",
+       "alt": "Sky Halftone (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 22
+   },
+   {
+    "slug": "ins-15",
+    "data": {
+     "code": "INS-15",
+     "name": "Plum Geo",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Set Plum Geo: baju depan–belakang dengan celana serasi depan–belakang. Contoh nomor 21 dapat diganti; warna, nama, nomor, dan logo tim bisa disesuaikan bersama admin.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "Plum Geo",
+     "featured": false,
+     "fullKit": true,
+     "pairedSlug": "m-17",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/complete-kits/ins-15.preview.webp",
+       "alt": "Plum Geo",
+       "role": "main"
+      },
+      {
+       "path": "/media/complete-kits/ins-15.webp",
+       "alt": "Plum Geo (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 23
+   },
+   {
+    "slug": "ins-16",
+    "data": {
+     "code": "INS-16",
+     "name": "Copper Sash",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Set Copper Sash: baju depan–belakang dengan celana serasi depan–belakang. Contoh nomor 21 dapat diganti; warna, nama, nomor, dan logo tim bisa disesuaikan bersama admin.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "Copper Sash",
+     "featured": false,
+     "fullKit": true,
+     "pairedSlug": "m-18",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/complete-kits/ins-16.preview.webp",
+       "alt": "Copper Sash",
+       "role": "main"
+      },
+      {
+       "path": "/media/complete-kits/ins-16.webp",
+       "alt": "Copper Sash (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 24
+   },
+   {
+    "slug": "d-17",
+    "data": {
+     "code": "D-17",
+     "name": "Cobalt Atlas",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Garis kontur biru yang mengalir di seluruh badan. Aksen ivory memberi batas yang bersih pada lengan.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#123e85",
+      "#081b39",
+      "#ece5ce"
+     ],
+     "homeLabel": "Cobalt Atlas",
+     "featured": true,
+     "fullKit": false,
+     "pairedSlug": "m-07",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collection-2026/cobalt-atlas.preview.webp",
+       "alt": "Cobalt Atlas",
+       "role": "main"
+      },
+      {
+       "path": "/media/collection-2026/cobalt-atlas.webp",
+       "alt": "Cobalt Atlas (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 25
+   },
+   {
+    "slug": "d-18",
+    "data": {
+     "code": "D-18",
+     "name": "Ivory Racing",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Tiga garis hijau di sisi jersey ivory, dengan kerah dan manset senada. Pilihan tampilan yang lebih tenang.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#eee9d9",
+      "#174632",
+      "#ffffff"
+     ],
+     "homeLabel": "Ivory Racing",
+     "featured": true,
+     "fullKit": false,
+     "pairedSlug": "m-08",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collection-2026/ivory-racing.preview.webp",
+       "alt": "Ivory Racing",
+       "role": "main"
+      },
+      {
+       "path": "/media/collection-2026/ivory-racing.webp",
+       "alt": "Ivory Racing (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 26
+   },
+   {
+    "slug": "d-19",
+    "data": {
+     "code": "D-19",
+     "name": "Burgundy Pulse",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Gelombang tonal pada dasar burgundy, dipadukan aksen dusty rose untuk karakter tim yang berbeda.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#701c35",
+      "#b85c74",
+      "#491326"
+     ],
+     "homeLabel": "Burgundy Pulse",
+     "featured": true,
+     "fullKit": false,
+     "pairedSlug": "m-09",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collection-2026/burgundy-pulse.preview.webp",
+       "alt": "Burgundy Pulse",
+       "role": "main"
+      },
+      {
+       "path": "/media/collection-2026/burgundy-pulse.webp",
+       "alt": "Burgundy Pulse (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 27
+   },
+   {
+    "slug": "d-20",
+    "data": {
+     "code": "D-20",
+     "name": "Graphite Volt",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Panel diagonal lime di atas charcoal. Komposisi tegas dengan ruang dada yang lega untuk identitas tim.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#24292b",
+      "#c3e500",
+      "#101719"
+     ],
+     "homeLabel": "Graphite Volt",
+     "featured": true,
+     "fullKit": false,
+     "pairedSlug": "m-10",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collection-2026/graphite-volt.preview.webp",
+       "alt": "Graphite Volt",
+       "role": "main"
+      },
+      {
+       "path": "/media/collection-2026/graphite-volt.webp",
+       "alt": "Graphite Volt (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 28
+   },
+   {
+    "slug": "d-21",
+    "data": {
+     "code": "D-21",
+     "name": "Teal Current",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Alur gelombang seafoam di atas warna petrol teal. Cocok dikembangkan menjadi komposisi home atau away.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#15545b",
+      "#6fbeb2",
+      "#092c38"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "m-11",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collection-2026/teal-current.preview.webp",
+       "alt": "Teal Current",
+       "role": "main"
+      },
+      {
+       "path": "/media/collection-2026/teal-current.webp",
+       "alt": "Teal Current (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 29
+   },
+   {
+    "slug": "d-22",
+    "data": {
+     "code": "D-22",
+     "name": "Sand Grid",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Grid tipis pada dasar sand cream, dengan bahu espresso. Pendekatan geometris dengan warna hangat.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#e5d9bf",
+      "#4e3c2c",
+      "#a6967d"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "m-12",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collection-2026/sand-grid.preview.webp",
+       "alt": "Sand Grid",
+       "role": "main"
+      },
+      {
+       "path": "/media/collection-2026/sand-grid.webp",
+       "alt": "Sand Grid (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 30
+   },
+   {
+    "slug": "d-23",
+    "data": {
+     "code": "D-23",
+     "name": "Scarlet Chevron",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Dua garis chevron ivory di atas scarlet. Karakter jersey sepak bola yang kuat dan mudah dikenali.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#b52531",
+      "#f4ebd9",
+      "#231f20"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "m-13",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collection-2026/scarlet-chevron.preview.webp",
+       "alt": "Scarlet Chevron",
+       "role": "main"
+      },
+      {
+       "path": "/media/collection-2026/scarlet-chevron.webp",
+       "alt": "Scarlet Chevron (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 31
+   },
+   {
+    "slug": "d-24",
+    "data": {
+     "code": "D-24",
+     "name": "Indigo Pixel",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Susunan pixel ungu di atas indigo, dengan area dada lebih tenang untuk nama dan logo tim.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#212b65",
+      "#7559a3",
+      "#111b3c"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "m-14",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collection-2026/indigo-pixel.preview.webp",
+       "alt": "Indigo Pixel",
+       "role": "main"
+      },
+      {
+       "path": "/media/collection-2026/indigo-pixel.webp",
+       "alt": "Indigo Pixel (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 32
+   },
+   {
+    "slug": "d-25",
+    "data": {
+     "code": "D-25",
+     "name": "Forest Pinstripe",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Pinstripe emas yang ramping pada hijau tua. Aksen ivory menambah kesan klasik.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#153c2d",
+      "#b79b5e",
+      "#ebe8d5"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "m-15",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collection-2026/forest-pinstripe.preview.webp",
+       "alt": "Forest Pinstripe",
+       "role": "main"
+      },
+      {
+       "path": "/media/collection-2026/forest-pinstripe.webp",
+       "alt": "Forest Pinstripe (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 33
+   },
+   {
+    "slug": "d-26",
+    "data": {
+     "code": "D-26",
+     "name": "Sky Halftone",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Halftone navy di atas sky blue dengan panel bahu putih. Gradasi dibentuk dari susunan titik.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#aed5e8",
+      "#163e65",
+      "#ffffff"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "m-16",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collection-2026/sky-halftone.preview.webp",
+       "alt": "Sky Halftone",
+       "role": "main"
+      },
+      {
+       "path": "/media/collection-2026/sky-halftone.webp",
+       "alt": "Sky Halftone (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 34
+   },
+   {
+    "slug": "d-27",
+    "data": {
+     "code": "D-27",
+     "name": "Plum Geo",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Bidang segitiga lilac dan plum dengan transisi yang rapi. Pilihan untuk tim dengan karakter geometris.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#47243f",
+      "#9e80ac",
+      "#291b32"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "m-17",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collection-2026/plum-geo.preview.webp",
+       "alt": "Plum Geo",
+       "role": "main"
+      },
+      {
+       "path": "/media/collection-2026/plum-geo.webp",
+       "alt": "Plum Geo (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 35
+   },
+   {
+    "slug": "d-28",
+    "data": {
+     "code": "D-28",
+     "name": "Copper Sash",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "Selempang diagonal copper di atas midnight black, dibatasi garis ivory tipis.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#141b22",
+      "#ba7a4e",
+      "#e8ddc8"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "m-18",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collection-2026/copper-sash.preview.webp",
+       "alt": "Copper Sash",
+       "role": "main"
+      },
+      {
+       "path": "/media/collection-2026/copper-sash.webp",
+       "alt": "Copper Sash (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 36
+   },
+   {
+    "slug": "d-01",
+    "data": {
+     "code": "D-01",
+     "name": "Emerald Motion",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/design-01.webp",
+       "alt": "Emerald Motion",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 37
+   },
+   {
+    "slug": "d-02",
+    "data": {
+     "code": "D-02",
+     "name": "Blue Line",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/design-02.webp",
+       "alt": "Blue Line",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 38
+   },
+   {
+    "slug": "d-03",
+    "data": {
+     "code": "D-03",
+     "name": "Pink Rush",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/design-03.webp",
+       "alt": "Pink Rush",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 39
+   },
+   {
+    "slug": "d-04",
+    "data": {
+     "code": "D-04",
+     "name": "Purple Night",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/design-04.webp",
+       "alt": "Purple Night",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 40
+   },
+   {
+    "slug": "d-05",
+    "data": {
+     "code": "D-05",
+     "name": "Heritage Cream",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/design-05.webp",
+       "alt": "Heritage Cream",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 41
+   },
+   {
+    "slug": "d-06",
+    "data": {
+     "code": "D-06",
+     "name": "Orange Tempo",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/design-06.webp",
+       "alt": "Orange Tempo",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 42
+   },
+   {
+    "slug": "d-07",
+    "data": {
+     "code": "D-07",
+     "name": "Navy Stripe",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/design-07.webp",
+       "alt": "Navy Stripe",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 43
+   },
+   {
+    "slug": "d-08",
+    "data": {
+     "code": "D-08",
+     "name": "Forest Gold",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/design-08.webp",
+       "alt": "Forest Gold",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 44
+   },
+   {
+    "slug": "d-09",
+    "data": {
+     "code": "D-09",
+     "name": "Yellow Strike",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/design-09.webp",
+       "alt": "Yellow Strike",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 45
+   },
+   {
+    "slug": "d-10",
+    "data": {
+     "code": "D-10",
+     "name": "Sky Away",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/design-10.webp",
+       "alt": "Sky Away",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 46
+   },
+   {
+    "slug": "d-11",
+    "data": {
+     "code": "D-11",
+     "name": "Red Fade",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/design-11.webp",
+       "alt": "Red Fade",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 47
+   },
+   {
+    "slug": "d-12",
+    "data": {
+     "code": "D-12",
+     "name": "Scarlet",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/design-12.webp",
+       "alt": "Scarlet",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 48
+   },
+   {
+    "slug": "d-13",
+    "data": {
+     "code": "D-13",
+     "name": "Olive Check",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/design-13.webp",
+       "alt": "Olive Check",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 49
+   },
+   {
+    "slug": "d-14",
+    "data": {
+     "code": "D-14",
+     "name": "Yellow Edge",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/design-14.webp",
+       "alt": "Yellow Edge",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 50
+   },
+   {
+    "slug": "d-15",
+    "data": {
+     "code": "D-15",
+     "name": "Teal Line",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/design-15.webp",
+       "alt": "Teal Line",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 51
+   },
+   {
+    "slug": "d-16",
+    "data": {
+     "code": "D-16",
+     "name": "Cream Away",
+     "kind": "Pilihan Desain",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/products/design-16.webp",
+       "alt": "Cream Away",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 52
+   },
+   {
+    "slug": "m-07",
+    "data": {
+     "code": "M-07",
+     "name": "Cobalt Atlas Pattern",
+     "kind": "Pilihan Motif",
+     "category": "",
+     "tagline": "",
+     "description": "Motif Cobalt Atlas untuk dikembangkan pada jersey tim. Warna, skala motif, serta penempatan logo dan nomor bisa dibahas dengan admin.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#123e85",
+      "#081b39",
+      "#ece5ce"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "d-17",
+     "materialId": "",
+     "vectorFile": "/media/collection-2026/motifs/cobalt-atlas.svg",
+     "images": []
+    },
+    "sort": 53
+   },
+   {
+    "slug": "m-08",
+    "data": {
+     "code": "M-08",
+     "name": "Ivory Racing Pattern",
+     "kind": "Pilihan Motif",
+     "category": "",
+     "tagline": "",
+     "description": "Motif Ivory Racing untuk dikembangkan pada jersey tim. Warna, skala motif, serta penempatan logo dan nomor bisa dibahas dengan admin.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#eee9d9",
+      "#174632",
+      "#ffffff"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "d-18",
+     "materialId": "",
+     "vectorFile": "/media/collection-2026/motifs/ivory-racing.svg",
+     "images": []
+    },
+    "sort": 54
+   },
+   {
+    "slug": "m-09",
+    "data": {
+     "code": "M-09",
+     "name": "Burgundy Pulse Pattern",
+     "kind": "Pilihan Motif",
+     "category": "",
+     "tagline": "",
+     "description": "Motif Burgundy Pulse untuk dikembangkan pada jersey tim. Warna, skala motif, serta penempatan logo dan nomor bisa dibahas dengan admin.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#701c35",
+      "#b85c74",
+      "#491326"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "d-19",
+     "materialId": "",
+     "vectorFile": "/media/collection-2026/motifs/burgundy-pulse.svg",
+     "images": []
+    },
+    "sort": 55
+   },
+   {
+    "slug": "m-10",
+    "data": {
+     "code": "M-10",
+     "name": "Graphite Volt Pattern",
+     "kind": "Pilihan Motif",
+     "category": "",
+     "tagline": "",
+     "description": "Motif Graphite Volt untuk dikembangkan pada jersey tim. Warna, skala motif, serta penempatan logo dan nomor bisa dibahas dengan admin.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#24292b",
+      "#c3e500",
+      "#101719"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "d-20",
+     "materialId": "",
+     "vectorFile": "/media/collection-2026/motifs/graphite-volt.svg",
+     "images": []
+    },
+    "sort": 56
+   },
+   {
+    "slug": "m-11",
+    "data": {
+     "code": "M-11",
+     "name": "Teal Current Pattern",
+     "kind": "Pilihan Motif",
+     "category": "",
+     "tagline": "",
+     "description": "Motif Teal Current untuk dikembangkan pada jersey tim. Warna, skala motif, serta penempatan logo dan nomor bisa dibahas dengan admin.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#15545b",
+      "#6fbeb2",
+      "#092c38"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "d-21",
+     "materialId": "",
+     "vectorFile": "/media/collection-2026/motifs/teal-current.svg",
+     "images": []
+    },
+    "sort": 57
+   },
+   {
+    "slug": "m-12",
+    "data": {
+     "code": "M-12",
+     "name": "Sand Grid Pattern",
+     "kind": "Pilihan Motif",
+     "category": "",
+     "tagline": "",
+     "description": "Motif Sand Grid untuk dikembangkan pada jersey tim. Warna, skala motif, serta penempatan logo dan nomor bisa dibahas dengan admin.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#e5d9bf",
+      "#4e3c2c",
+      "#a6967d"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "d-22",
+     "materialId": "",
+     "vectorFile": "/media/collection-2026/motifs/sand-grid.svg",
+     "images": []
+    },
+    "sort": 58
+   },
+   {
+    "slug": "m-13",
+    "data": {
+     "code": "M-13",
+     "name": "Scarlet Chevron Pattern",
+     "kind": "Pilihan Motif",
+     "category": "",
+     "tagline": "",
+     "description": "Motif Scarlet Chevron untuk dikembangkan pada jersey tim. Warna, skala motif, serta penempatan logo dan nomor bisa dibahas dengan admin.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#b52531",
+      "#f4ebd9",
+      "#231f20"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "d-23",
+     "materialId": "",
+     "vectorFile": "/media/collection-2026/motifs/scarlet-chevron.svg",
+     "images": []
+    },
+    "sort": 59
+   },
+   {
+    "slug": "m-14",
+    "data": {
+     "code": "M-14",
+     "name": "Indigo Pixel Pattern",
+     "kind": "Pilihan Motif",
+     "category": "",
+     "tagline": "",
+     "description": "Motif Indigo Pixel untuk dikembangkan pada jersey tim. Warna, skala motif, serta penempatan logo dan nomor bisa dibahas dengan admin.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#212b65",
+      "#7559a3",
+      "#111b3c"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "d-24",
+     "materialId": "",
+     "vectorFile": "/media/collection-2026/motifs/indigo-pixel.svg",
+     "images": []
+    },
+    "sort": 60
+   },
+   {
+    "slug": "m-15",
+    "data": {
+     "code": "M-15",
+     "name": "Forest Pinstripe Pattern",
+     "kind": "Pilihan Motif",
+     "category": "",
+     "tagline": "",
+     "description": "Motif Forest Pinstripe untuk dikembangkan pada jersey tim. Warna, skala motif, serta penempatan logo dan nomor bisa dibahas dengan admin.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#153c2d",
+      "#b79b5e",
+      "#ebe8d5"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "d-25",
+     "materialId": "",
+     "vectorFile": "/media/collection-2026/motifs/forest-pinstripe.svg",
+     "images": []
+    },
+    "sort": 61
+   },
+   {
+    "slug": "m-16",
+    "data": {
+     "code": "M-16",
+     "name": "Sky Halftone Pattern",
+     "kind": "Pilihan Motif",
+     "category": "",
+     "tagline": "",
+     "description": "Motif Sky Halftone untuk dikembangkan pada jersey tim. Warna, skala motif, serta penempatan logo dan nomor bisa dibahas dengan admin.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#aed5e8",
+      "#163e65",
+      "#ffffff"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "d-26",
+     "materialId": "",
+     "vectorFile": "/media/collection-2026/motifs/sky-halftone.svg",
+     "images": []
+    },
+    "sort": 62
+   },
+   {
+    "slug": "m-17",
+    "data": {
+     "code": "M-17",
+     "name": "Plum Geo Pattern",
+     "kind": "Pilihan Motif",
+     "category": "",
+     "tagline": "",
+     "description": "Motif Plum Geo untuk dikembangkan pada jersey tim. Warna, skala motif, serta penempatan logo dan nomor bisa dibahas dengan admin.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#47243f",
+      "#9e80ac",
+      "#291b32"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "d-27",
+     "materialId": "",
+     "vectorFile": "/media/collection-2026/motifs/plum-geo.svg",
+     "images": []
+    },
+    "sort": 63
+   },
+   {
+    "slug": "m-18",
+    "data": {
+     "code": "M-18",
+     "name": "Copper Sash Pattern",
+     "kind": "Pilihan Motif",
+     "category": "",
+     "tagline": "",
+     "description": "Motif Copper Sash untuk dikembangkan pada jersey tim. Warna, skala motif, serta penempatan logo dan nomor bisa dibahas dengan admin.",
+     "features": [],
+     "colors": [],
+     "palette": [
+      "#141b22",
+      "#ba7a4e",
+      "#e8ddc8"
+     ],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "d-28",
+     "materialId": "",
+     "vectorFile": "/media/collection-2026/motifs/copper-sash.svg",
+     "images": []
+    },
+    "sort": 64
+   },
+   {
+    "slug": "m-01",
+    "data": {
+     "code": "M-01",
+     "name": "Emerald Angles",
+     "kind": "Pilihan Motif",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/motifs/motif-01.webp",
+       "alt": "Emerald Angles",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 65
+   },
+   {
+    "slug": "m-02",
+    "data": {
+     "code": "M-02",
+     "name": "Blue Contour",
+     "kind": "Pilihan Motif",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/motifs/motif-02.webp",
+       "alt": "Blue Contour",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 66
+   },
+   {
+    "slug": "m-03",
+    "data": {
+     "code": "M-03",
+     "name": "Pink Flow",
+     "kind": "Pilihan Motif",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/motifs/motif-03.webp",
+       "alt": "Pink Flow",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 67
+   },
+   {
+    "slug": "m-04",
+    "data": {
+     "code": "M-04",
+     "name": "Violet Stripes",
+     "kind": "Pilihan Motif",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/motifs/motif-04.webp",
+       "alt": "Violet Stripes",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 68
+   },
+   {
+    "slug": "m-05",
+    "data": {
+     "code": "M-05",
+     "name": "Ivory Waves",
+     "kind": "Pilihan Motif",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/motifs/motif-05.webp",
+       "alt": "Ivory Waves",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 69
+   },
+   {
+    "slug": "m-06",
+    "data": {
+     "code": "M-06",
+     "name": "Burgundy Bolt",
+     "kind": "Pilihan Motif",
+     "category": "",
+     "tagline": "",
+     "description": "",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/remake/motifs/motif-06.webp",
+       "alt": "Burgundy Bolt",
+       "role": "main"
+      }
+     ]
+    },
+    "sort": 70
+   },
+   {
+    "slug": "kerah-normal-01",
+    "data": {
+     "code": "",
+     "name": "Normal 1",
+     "kind": "Referensi Kerah",
+     "category": "Normal",
+     "tagline": "",
+     "description": "Kerah Normal 1, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/normal-01-thumb.webp",
+       "alt": "Kerah Normal 1",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/normal-01.png",
+       "alt": "Kerah Normal 1 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 71
+   },
+   {
+    "slug": "kerah-normal-02",
+    "data": {
+     "code": "",
+     "name": "Normal 2",
+     "kind": "Referensi Kerah",
+     "category": "Normal",
+     "tagline": "",
+     "description": "Kerah Normal 2, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/normal-02-thumb.webp",
+       "alt": "Kerah Normal 2",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/normal-02.png",
+       "alt": "Kerah Normal 2 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 72
+   },
+   {
+    "slug": "kerah-normal-03",
+    "data": {
+     "code": "",
+     "name": "Normal 3",
+     "kind": "Referensi Kerah",
+     "category": "Normal",
+     "tagline": "",
+     "description": "Kerah Normal 3, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/normal-03-thumb.webp",
+       "alt": "Kerah Normal 3",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/normal-03.png",
+       "alt": "Kerah Normal 3 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 73
+   },
+   {
+    "slug": "kerah-normal-04",
+    "data": {
+     "code": "",
+     "name": "Normal 4",
+     "kind": "Referensi Kerah",
+     "category": "Normal",
+     "tagline": "",
+     "description": "Kerah Normal 4, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/normal-04-thumb.webp",
+       "alt": "Kerah Normal 4",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/normal-04.png",
+       "alt": "Kerah Normal 4 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 74
+   },
+   {
+    "slug": "kerah-normal-05",
+    "data": {
+     "code": "",
+     "name": "Normal 5",
+     "kind": "Referensi Kerah",
+     "category": "Normal",
+     "tagline": "",
+     "description": "Kerah Normal 5, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/normal-05-thumb.webp",
+       "alt": "Kerah Normal 5",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/normal-05.png",
+       "alt": "Kerah Normal 5 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 75
+   },
+   {
+    "slug": "kerah-normal-06",
+    "data": {
+     "code": "",
+     "name": "Normal 6",
+     "kind": "Referensi Kerah",
+     "category": "Normal",
+     "tagline": "",
+     "description": "Kerah Normal 6, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/normal-06-thumb.webp",
+       "alt": "Kerah Normal 6",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/normal-06.png",
+       "alt": "Kerah Normal 6 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 76
+   },
+   {
+    "slug": "kerah-normal-07",
+    "data": {
+     "code": "",
+     "name": "Normal 7",
+     "kind": "Referensi Kerah",
+     "category": "Normal",
+     "tagline": "",
+     "description": "Kerah Normal 7, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/normal-07-thumb.webp",
+       "alt": "Kerah Normal 7",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/normal-07.png",
+       "alt": "Kerah Normal 7 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 77
+   },
+   {
+    "slug": "kerah-normal-08",
+    "data": {
+     "code": "",
+     "name": "Normal 8",
+     "kind": "Referensi Kerah",
+     "category": "Normal",
+     "tagline": "",
+     "description": "Kerah Normal 8, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/normal-08-thumb.webp",
+       "alt": "Kerah Normal 8",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/normal-08.png",
+       "alt": "Kerah Normal 8 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 78
+   },
+   {
+    "slug": "kerah-normal-09",
+    "data": {
+     "code": "",
+     "name": "Normal 9",
+     "kind": "Referensi Kerah",
+     "category": "Normal",
+     "tagline": "",
+     "description": "Kerah Normal 9, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/normal-09-thumb.webp",
+       "alt": "Kerah Normal 9",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/normal-09.png",
+       "alt": "Kerah Normal 9 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 79
+   },
+   {
+    "slug": "kerah-normal-10",
+    "data": {
+     "code": "",
+     "name": "Normal 10",
+     "kind": "Referensi Kerah",
+     "category": "Normal",
+     "tagline": "",
+     "description": "Kerah Normal 10, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/normal-10-thumb.webp",
+       "alt": "Kerah Normal 10",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/normal-10.png",
+       "alt": "Kerah Normal 10 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 80
+   },
+   {
+    "slug": "kerah-normal-11",
+    "data": {
+     "code": "",
+     "name": "Normal 11",
+     "kind": "Referensi Kerah",
+     "category": "Normal",
+     "tagline": "",
+     "description": "Kerah Normal 11, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/normal-11-thumb.webp",
+       "alt": "Kerah Normal 11",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/normal-11.png",
+       "alt": "Kerah Normal 11 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 81
+   },
+   {
+    "slug": "kerah-normal-12",
+    "data": {
+     "code": "",
+     "name": "Normal 12",
+     "kind": "Referensi Kerah",
+     "category": "Normal",
+     "tagline": "",
+     "description": "Kerah Normal 12, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/normal-12-thumb.webp",
+       "alt": "Kerah Normal 12",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/normal-12.png",
+       "alt": "Kerah Normal 12 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 82
+   },
+   {
+    "slug": "kerah-normal-13",
+    "data": {
+     "code": "",
+     "name": "Normal 13",
+     "kind": "Referensi Kerah",
+     "category": "Normal",
+     "tagline": "",
+     "description": "Kerah Normal 13, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/normal-13-thumb.webp",
+       "alt": "Kerah Normal 13",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/normal-13.png",
+       "alt": "Kerah Normal 13 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 83
+   },
+   {
+    "slug": "kerah-normal-14",
+    "data": {
+     "code": "",
+     "name": "Normal 14",
+     "kind": "Referensi Kerah",
+     "category": "Normal",
+     "tagline": "",
+     "description": "Kerah Normal 14, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/normal-14-thumb.webp",
+       "alt": "Kerah Normal 14",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/normal-14.png",
+       "alt": "Kerah Normal 14 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 84
+   },
+   {
+    "slug": "kerah-normal-15",
+    "data": {
+     "code": "",
+     "name": "Normal 15",
+     "kind": "Referensi Kerah",
+     "category": "Normal",
+     "tagline": "",
+     "description": "Kerah Normal 15, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/normal-15-thumb.webp",
+       "alt": "Kerah Normal 15",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/normal-15.png",
+       "alt": "Kerah Normal 15 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 85
+   },
+   {
+    "slug": "kerah-normal-16",
+    "data": {
+     "code": "",
+     "name": "Normal 16",
+     "kind": "Referensi Kerah",
+     "category": "Normal",
+     "tagline": "",
+     "description": "Kerah Normal 16, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/normal-16-thumb.webp",
+       "alt": "Kerah Normal 16",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/normal-16.png",
+       "alt": "Kerah Normal 16 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 86
+   },
+   {
+    "slug": "kerah-classic-01",
+    "data": {
+     "code": "",
+     "name": "Classic 1",
+     "kind": "Referensi Kerah",
+     "category": "Classic",
+     "tagline": "",
+     "description": "Kerah Classic 1, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/classic-01-thumb.webp",
+       "alt": "Kerah Classic 1",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/classic-01.png",
+       "alt": "Kerah Classic 1 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 87
+   },
+   {
+    "slug": "kerah-classic-02",
+    "data": {
+     "code": "",
+     "name": "Classic 2",
+     "kind": "Referensi Kerah",
+     "category": "Classic",
+     "tagline": "",
+     "description": "Kerah Classic 2, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/classic-02-thumb.webp",
+       "alt": "Kerah Classic 2",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/classic-02.png",
+       "alt": "Kerah Classic 2 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 88
+   },
+   {
+    "slug": "kerah-classic-03",
+    "data": {
+     "code": "",
+     "name": "Classic 3",
+     "kind": "Referensi Kerah",
+     "category": "Classic",
+     "tagline": "",
+     "description": "Kerah Classic 3, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/classic-03-thumb.webp",
+       "alt": "Kerah Classic 3",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/classic-03.png",
+       "alt": "Kerah Classic 3 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 89
+   },
+   {
+    "slug": "kerah-classic-04",
+    "data": {
+     "code": "",
+     "name": "Classic 4",
+     "kind": "Referensi Kerah",
+     "category": "Classic",
+     "tagline": "",
+     "description": "Kerah Classic 4, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/classic-04-thumb.webp",
+       "alt": "Kerah Classic 4",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/classic-04.png",
+       "alt": "Kerah Classic 4 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 90
+   },
+   {
+    "slug": "kerah-classic-05",
+    "data": {
+     "code": "",
+     "name": "Classic 5",
+     "kind": "Referensi Kerah",
+     "category": "Classic",
+     "tagline": "",
+     "description": "Kerah Classic 5, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/classic-05-thumb.webp",
+       "alt": "Kerah Classic 5",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/classic-05.png",
+       "alt": "Kerah Classic 5 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 91
+   },
+   {
+    "slug": "kerah-classic-06",
+    "data": {
+     "code": "",
+     "name": "Classic 6",
+     "kind": "Referensi Kerah",
+     "category": "Classic",
+     "tagline": "",
+     "description": "Kerah Classic 6, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/classic-06-thumb.webp",
+       "alt": "Kerah Classic 6",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/classic-06.png",
+       "alt": "Kerah Classic 6 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 92
+   },
+   {
+    "slug": "kerah-classic-07",
+    "data": {
+     "code": "",
+     "name": "Classic 7",
+     "kind": "Referensi Kerah",
+     "category": "Classic",
+     "tagline": "",
+     "description": "Kerah Classic 7, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/classic-07-thumb.webp",
+       "alt": "Kerah Classic 7",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/classic-07.png",
+       "alt": "Kerah Classic 7 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 93
+   },
+   {
+    "slug": "kerah-classic-08",
+    "data": {
+     "code": "",
+     "name": "Classic 8",
+     "kind": "Referensi Kerah",
+     "category": "Classic",
+     "tagline": "",
+     "description": "Kerah Classic 8, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/classic-08-thumb.webp",
+       "alt": "Kerah Classic 8",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/classic-08.png",
+       "alt": "Kerah Classic 8 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 94
+   },
+   {
+    "slug": "kerah-classic-09",
+    "data": {
+     "code": "",
+     "name": "Classic 9",
+     "kind": "Referensi Kerah",
+     "category": "Classic",
+     "tagline": "",
+     "description": "Kerah Classic 9, mengikuti bentuk dan penomoran pada acuan pilihan kerah.",
+     "features": [],
+     "colors": [],
+     "palette": [],
+     "homeLabel": "",
+     "featured": false,
+     "fullKit": false,
+     "pairedSlug": "",
+     "materialId": "",
+     "vectorFile": "",
+     "images": [
+      {
+       "path": "/media/collars/original/classic-09-thumb.webp",
+       "alt": "Kerah Classic 9",
+       "role": "main"
+      },
+      {
+       "path": "/media/collars/original/classic-09.png",
+       "alt": "Kerah Classic 9 (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    },
+    "sort": 95
+   }
+  ],
+  "material": [
+   {
+    "slug": "reguler",
+    "data": {
+     "materialId": "reguler",
+     "description": "Pilihan ekonomis dengan kualitas standar produksi tim.",
+     "highlights": [],
+     "images": []
+    },
+    "sort": 0
+   },
+   {
+    "slug": "premium",
+    "data": {
+     "materialId": "premium",
+     "description": "Tekstur emboss yang memberi karakter ekstra.",
+     "highlights": [],
+     "images": []
+    },
+    "sort": 1
+   },
+   {
+    "slug": "pro",
+    "data": {
+     "materialId": "pro",
+     "description": "",
+     "highlights": [],
+     "images": []
+    },
+    "sort": 2
+   }
+  ],
+  "size_chart": [
+   {
+    "slug": "dewasa",
+    "sort": 0,
+    "data": {
+     "group": "Dewasa",
+     "unit": "cm",
+     "note": "Ukuran kaos diukur dalam posisi rata (flat).",
+     "rows": [
+      {
+       "size": "S",
+       "width": 50,
+       "length": 69
+      },
+      {
+       "size": "M",
+       "width": 52,
+       "length": 71
+      },
+      {
+       "size": "L",
+       "width": 54,
+       "length": 73
+      },
+      {
+       "size": "XL",
+       "width": 56,
+       "length": 74
+      },
+      {
+       "size": "2XL",
+       "width": 58,
+       "length": 76
+      },
+      {
+       "size": "3XL",
+       "width": 60,
+       "length": 78
+      }
+     ]
+    }
+   },
+   {
+    "slug": "anak",
+    "sort": 1,
+    "data": {
+     "group": "Anak",
+     "unit": "cm",
+     "note": "Ukuran kaos diukur dalam posisi rata (flat).",
+     "rows": [
+      {
+       "size": "XS",
+       "width": 37,
+       "length": 50
+      },
+      {
+       "size": "S",
+       "width": 39,
+       "length": 52
+      },
+      {
+       "size": "M",
+       "width": 41,
+       "length": 55
+      },
+      {
+       "size": "L",
+       "width": 43,
+       "length": 58
+      },
+      {
+       "size": "XL",
+       "width": 45,
+       "length": 61
+      },
+      {
+       "size": "2XL",
+       "width": 47,
+       "length": 64
+      }
+     ]
+    }
+   }
+  ],
+  "portfolio": [
+   {
+    "slug": "detail-hem-square-patch",
+    "sort": 0,
+    "data": {
+     "title": "Detail patch kotak Insafi Sports dan jahitan hem",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-22",
+     "images": [
+      {
+       "path": "/media/jersey-details/hem-square-patch.preview.webp",
+       "alt": "Detail patch kotak Insafi Sports dan jahitan hem",
+       "role": "main"
+      },
+      {
+       "path": "/media/jersey-details/hem-square-patch.webp",
+       "alt": "Detail patch kotak Insafi Sports dan jahitan hem (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "detail-neck-woven-label",
+    "sort": 1,
+    "data": {
+     "title": "Detail label woven pada bagian dalam leher",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-22",
+     "images": [
+      {
+       "path": "/media/jersey-details/neck-woven-label.preview.webp",
+       "alt": "Detail label woven pada bagian dalam leher",
+       "role": "main"
+      },
+      {
+       "path": "/media/jersey-details/neck-woven-label.webp",
+       "alt": "Detail label woven pada bagian dalam leher (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "detail-inside-overlock",
+    "sort": 2,
+    "data": {
+     "title": "Detail jahitan obras bagian dalam jersey",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-22",
+     "images": [
+      {
+       "path": "/media/jersey-details/inside-overlock.preview.webp",
+       "alt": "Detail jahitan obras bagian dalam jersey",
+       "role": "main"
+      },
+      {
+       "path": "/media/jersey-details/inside-overlock.webp",
+       "alt": "Detail jahitan obras bagian dalam jersey (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "detail-raglan-join",
+    "sort": 3,
+    "data": {
+     "title": "Detail sambungan panel dan jahitan bahu",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-22",
+     "images": [
+      {
+       "path": "/media/jersey-details/raglan-join.preview.webp",
+       "alt": "Detail sambungan panel dan jahitan bahu",
+       "role": "main"
+      },
+      {
+       "path": "/media/jersey-details/raglan-join.webp",
+       "alt": "Detail sambungan panel dan jahitan bahu (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "detail-rib-cuff",
+    "sort": 4,
+    "data": {
+     "title": "Detail rib lengan dan pertemuan kain",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-22",
+     "images": [
+      {
+       "path": "/media/jersey-details/rib-cuff.preview.webp",
+       "alt": "Detail rib lengan dan pertemuan kain",
+       "role": "main"
+      },
+      {
+       "path": "/media/jersey-details/rib-cuff.webp",
+       "alt": "Detail rib lengan dan pertemuan kain (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "detail-collar-v-binding",
+    "sort": 5,
+    "data": {
+     "title": "Detail sambungan rib pada ujung kerah",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-22",
+     "images": [
+      {
+       "path": "/media/jersey-details/collar-v-binding.preview.webp",
+       "alt": "Detail sambungan rib pada ujung kerah",
+       "role": "main"
+      },
+      {
+       "path": "/media/jersey-details/collar-v-binding.webp",
+       "alt": "Detail sambungan rib pada ujung kerah (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "detail-hem-bartack",
+    "sort": 6,
+    "data": {
+     "title": "Detail penguat jahitan pada belahan samping hem",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-22",
+     "images": [
+      {
+       "path": "/media/jersey-details/hem-bartack.preview.webp",
+       "alt": "Detail penguat jahitan pada belahan samping hem",
+       "role": "main"
+      },
+      {
+       "path": "/media/jersey-details/hem-bartack.webp",
+       "alt": "Detail penguat jahitan pada belahan samping hem (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "detail-raised-silicone",
+    "sort": 7,
+    "data": {
+     "title": "Contoh logo 3D ivory pada jersey hitam",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-21",
+     "images": [
+      {
+       "path": "/media/jersey-details/raised-silicone.preview.webp",
+       "alt": "Contoh logo 3D ivory pada jersey hitam",
+       "role": "main"
+      },
+      {
+       "path": "/media/jersey-details/raised-silicone.webp",
+       "alt": "Contoh logo 3D ivory pada jersey hitam (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "detail-dtf-ivory",
+    "sort": 8,
+    "data": {
+     "title": "Contoh logo DTF hijau pada jersey ivory",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-21",
+     "images": [
+      {
+       "path": "/media/jersey-details/dtf-ivory.preview.webp",
+       "alt": "Contoh logo DTF hijau pada jersey ivory",
+       "role": "main"
+      },
+      {
+       "path": "/media/jersey-details/dtf-ivory.webp",
+       "alt": "Contoh logo DTF hijau pada jersey ivory (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "detail-sublimation-contour",
+    "sort": 9,
+    "data": {
+     "title": "Detail motif kontur sublimasi pada kain biru",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-21",
+     "images": [
+      {
+       "path": "/media/jersey-details/sublimation-contour.preview.webp",
+       "alt": "Detail motif kontur sublimasi pada kain biru",
+       "role": "main"
+      },
+      {
+       "path": "/media/jersey-details/sublimation-contour.webp",
+       "alt": "Detail motif kontur sublimasi pada kain biru (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "detail-embroidered-gold",
+    "sort": 10,
+    "data": {
+     "title": "Contoh bordir emas pada jersey hijau tua",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-21",
+     "images": [
+      {
+       "path": "/media/jersey-details/embroidered-gold.preview.webp",
+       "alt": "Contoh bordir emas pada jersey hijau tua",
+       "role": "main"
+      },
+      {
+       "path": "/media/jersey-details/embroidered-gold.webp",
+       "alt": "Contoh bordir emas pada jersey hijau tua (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "detail-woven-label",
+    "sort": 11,
+    "data": {
+     "title": "Detail label woven pada jahitan jersey burgundy",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-21",
+     "images": [
+      {
+       "path": "/media/jersey-details/woven-label.preview.webp",
+       "alt": "Detail label woven pada jahitan jersey burgundy",
+       "role": "main"
+      },
+      {
+       "path": "/media/jersey-details/woven-label.webp",
+       "alt": "Detail label woven pada jahitan jersey burgundy (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "detail-flatlock-panel",
+    "sort": 12,
+    "data": {
+     "title": "Detail sambungan jahit dan panel ventilasi jersey",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-21",
+     "images": [
+      {
+       "path": "/media/jersey-details/flatlock-panel.preview.webp",
+       "alt": "Detail sambungan jahit dan panel ventilasi jersey",
+       "role": "main"
+      },
+      {
+       "path": "/media/jersey-details/flatlock-panel.webp",
+       "alt": "Detail sambungan jahit dan panel ventilasi jersey (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "detail-embroidered-crest",
+    "sort": 13,
+    "data": {
+     "title": "Referensi bordir simbol pada jersey hijau tua",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-21",
+     "images": [
+      {
+       "path": "/media/jersey-details/embroidered-crest.preview.webp",
+       "alt": "Referensi bordir simbol pada jersey hijau tua",
+       "role": "main"
+      },
+      {
+       "path": "/media/jersey-details/embroidered-crest.webp",
+       "alt": "Referensi bordir simbol pada jersey hijau tua (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "detail-matte-transfer",
+    "sort": 14,
+    "data": {
+     "title": "Referensi aplikasi logo pada jersey navy",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-21",
+     "images": [
+      {
+       "path": "/media/jersey-details/matte-transfer.preview.webp",
+       "alt": "Referensi aplikasi logo pada jersey navy",
+       "role": "main"
+      },
+      {
+       "path": "/media/jersey-details/matte-transfer.webp",
+       "alt": "Referensi aplikasi logo pada jersey navy (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "detail-woven-patch",
+    "sort": 15,
+    "data": {
+     "title": "Referensi patch dan jahitan pada jersey burgundy",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-21",
+     "images": [
+      {
+       "path": "/media/jersey-details/woven-patch.preview.webp",
+       "alt": "Referensi patch dan jahitan pada jersey burgundy",
+       "role": "main"
+      },
+      {
+       "path": "/media/jersey-details/woven-patch.webp",
+       "alt": "Referensi patch dan jahitan pada jersey burgundy (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "detail-double-needle-hem",
+    "sort": 16,
+    "data": {
+     "title": "Referensi finishing jahitan dan rib jersey cream",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-21",
+     "images": [
+      {
+       "path": "/media/jersey-details/double-needle-hem.preview.webp",
+       "alt": "Referensi finishing jahitan dan rib jersey cream",
+       "role": "main"
+      },
+      {
+       "path": "/media/jersey-details/double-needle-hem.webp",
+       "alt": "Referensi finishing jahitan dan rib jersey cream (gambar penuh)",
+       "role": "full"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "hero-detail-catalogue",
+    "sort": 17,
+    "data": {
+     "title": "Detail kerah dan aksen jersey navy",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-21",
+     "images": [
+      {
+       "path": "/media/page-heroes/catalogue-collar.webp",
+       "alt": "Detail kerah dan aksen jersey navy",
+       "role": "main"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "hero-detail-material",
+    "sort": 18,
+    "data": {
+     "title": "Detail tenunan jacquard dan motif kain",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-21",
+     "images": [
+      {
+       "path": "/media/page-heroes/material-jacquard.webp",
+       "alt": "Detail tenunan jacquard dan motif kain",
+       "role": "main"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "hero-detail-size",
+    "sort": 19,
+    "data": {
+     "title": "Detail kelim dan jalur jahitan jersey",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-21",
+     "images": [
+      {
+       "path": "/media/page-heroes/size-hem.webp",
+       "alt": "Detail kelim dan jalur jahitan jersey",
+       "role": "main"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "hero-detail-portfolio",
+    "sort": 20,
+    "data": {
+     "title": "Bordir hitam pada jersey cream dan navy",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-21",
+     "images": [
+      {
+       "path": "/media/remake/fabric-hero.webp",
+       "alt": "Bordir hitam pada jersey cream dan navy",
+       "role": "main"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "hero-detail-about",
+    "sort": 21,
+    "data": {
+     "title": "Detail bordir pada kain burgundy",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-21",
+     "images": [
+      {
+       "path": "/media/page-heroes/about-embroidery.webp",
+       "alt": "Detail bordir pada kain burgundy",
+       "role": "main"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "hero-detail-contact",
+    "sort": 22,
+    "data": {
+     "title": "Detail rib dan jahitan jersey hijau",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-21",
+     "images": [
+      {
+       "path": "/media/page-heroes/contact-green-rib.webp",
+       "alt": "Detail rib dan jahitan jersey hijau",
+       "role": "main"
+      }
+     ]
+    }
+   },
+   {
+    "slug": "hero-detail-pricing",
+    "sort": 23,
+    "data": {
+     "title": "Detail motif printing dan kain jersey biru",
+     "sport": "",
+     "tag": "Detail Jersey",
+     "description": "",
+     "date": "2026-11-21",
+     "images": [
+      {
+       "path": "/media/page-heroes/price-blue-print.webp",
+       "alt": "Detail motif printing dan kain jersey biru",
+       "role": "main"
+      }
+     ]
+    }
+   }
+  ],
+  "contact": [
+   {
+    "slug": "utama",
+    "data": {
+     "whatsapp": "6289654269940",
+     "instagram": "insafisports",
+     "email": "insafi.id@gmail.com",
+     "address": "Jl. Manisi No. 240A, Cipadung, Cibiru - Bandung\nKota Bandung\nJawa Barat",
+     "hours": ""
+    }
+   }
+  ],
+  "page": [
+   {
+    "slug": "beranda",
+    "sort": 0,
+    "data": {
+     "name": "Beranda",
+     "title": "",
+     "intro": "",
+     "hero": null,
+     "sections": [],
+     "gallery": []
+    }
+   },
+   {
+    "slug": "katalog",
+    "sort": 1,
+    "data": {
+     "name": "Katalog",
+     "title": "",
+     "intro": "",
+     "hero": {
+      "path": "/media/page-heroes/catalogue-collar.webp",
+      "alt": "Foto utama halaman Katalog",
+      "role": "main"
+     },
+     "sections": [],
+     "gallery": []
+    }
+   },
+   {
+    "slug": "material",
+    "sort": 2,
+    "data": {
+     "name": "Bahan",
+     "title": "",
+     "intro": "",
+     "hero": {
+      "path": "/media/page-heroes/about-embroidery.webp",
+      "alt": "Foto utama halaman Bahan",
+      "role": "main"
+     },
+     "sections": [],
+     "gallery": [
+      {
+       "path": "/media/material-textures/fine-knit.webp",
+       "alt": "Tekstur kain: Rajutan halus",
+       "role": "main",
+       "caption": "Rajutan halus. Rajutan halus dengan lipatan lembut."
+      },
+      {
+       "path": "/media/material-textures/micro-mesh.webp",
+       "alt": "Tekstur kain: Pori mikro",
+       "role": "main",
+       "caption": "Pori mikro. Detail pori kecil pada permukaan kain."
+      },
+      {
+       "path": "/media/material-textures/needle-stripe.webp",
+       "alt": "Tekstur kain: Garis memanjang",
+       "role": "main",
+       "caption": "Garis memanjang. Garis rajutan memanjang yang teratur."
+      },
+      {
+       "path": "/media/material-textures/dotted-knit.webp",
+       "alt": "Tekstur kain: Pori diagonal",
+       "role": "main",
+       "caption": "Pori diagonal. Pola pori halus dengan arah diagonal."
+      },
+      {
+       "path": "/media/material-textures/square-knit.webp",
+       "alt": "Tekstur kain: Rajutan kotak",
+       "role": "main",
+       "caption": "Rajutan kotak. Detail rajutan kecil dan lapisan kain."
+      }
+     ]
+    }
+   },
+   {
+    "slug": "size",
+    "sort": 3,
+    "data": {
+     "name": "Panduan ukuran",
+     "title": "",
+     "intro": "",
+     "hero": {
+      "path": "/media/remake/fabric-hero.webp",
+      "alt": "Foto utama halaman Panduan ukuran",
+      "role": "main"
+     },
+     "sections": [],
+     "gallery": []
+    }
+   },
+   {
+    "slug": "order",
+    "sort": 4,
+    "data": {
+     "name": "Cara pesan",
+     "title": "",
+     "intro": "",
+     "hero": {
+      "path": "/media/page-heroes/order-folded.webp",
+      "alt": "Foto utama halaman Cara pesan",
+      "role": "main"
+     },
+     "sections": [
+      {
+       "key": "langkah-01",
+       "heading": "Hubungi Admin",
+       "body": "Chat WhatsApp atau DM Instagram. Ceritakan kebutuhan tim kamu."
+      },
+      {
+       "key": "langkah-02",
+       "heading": "Tentukan Spesifikasi",
+       "body": "Pilih model, bahan, kerah, jumlah, dan target pemakaian."
+      },
+      {
+       "key": "langkah-03",
+       "heading": "Konfirmasi Penawaran",
+       "body": "Admin merangkum harga, spesifikasi, dan estimasi pesanan."
+      },
+      {
+       "key": "langkah-04",
+       "heading": "Proses Desain",
+       "body": "Mockup disiapkan dan detail disepakati sebelum produksi."
+      },
+      {
+       "key": "langkah-05",
+       "heading": "Konfirmasi Pembayaran",
+       "body": "Ikuti ketentuan pembayaran yang disampaikan admin."
+      },
+      {
+       "key": "langkah-06",
+       "heading": "Produksi",
+       "body": "Jersey masuk proses cetak, jahit, dan pengecekan hasil."
+      },
+      {
+       "key": "langkah-07",
+       "heading": "Pelunasan",
+       "body": "Konfirmasi ketentuan dan waktu pelunasan dengan admin."
+      },
+      {
+       "key": "langkah-08",
+       "heading": "Pengiriman",
+       "body": "Pesanan dikemas, lalu dikirim melalui ekspedisi."
+      }
+     ],
+     "gallery": []
+    }
+   },
+   {
+    "slug": "portfolio",
+    "sort": 5,
+    "data": {
+     "name": "Portofolio",
+     "title": "",
+     "intro": "",
+     "hero": {
+      "path": "/media/page-heroes/size-hem.webp",
+      "alt": "Foto utama halaman Portofolio",
+      "role": "main"
+     },
+     "sections": [],
+     "gallery": []
+    }
+   },
+   {
+    "slug": "contact",
+    "sort": 6,
+    "data": {
+     "name": "Kontak",
+     "title": "",
+     "intro": "",
+     "hero": {
+      "path": "/media/page-heroes/contact-green-rib.webp",
+      "alt": "Foto utama halaman Kontak",
+      "role": "main"
+     },
+     "sections": [],
+     "gallery": []
+    }
+   },
+   {
+    "slug": "pricing",
+    "sort": 7,
+    "data": {
+     "name": "Harga",
+     "title": "",
+     "intro": "",
+     "hero": {
+      "path": "/media/page-heroes/price-blue-print.webp",
+      "alt": "Foto utama halaman Harga",
+      "role": "main"
+     },
+     "sections": [],
+     "gallery": []
+    }
+   }
+  ]
+ }
+}

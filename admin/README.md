@@ -18,6 +18,7 @@ page therefore cannot act as an admin. The public site only calls `/api/public/*
 | Dashboard, Pesanan, Produksi, Keuangan, Pelanggan | yes | yes |
 | Akun saya (own password, 2FA) | yes | yes |
 | Pengaturan (prices, invoice, team) | no | yes |
+| Konten website (CMS: products, materials, size charts, portfolio, contact, pages; price history; draft preview) | no | yes |
 | Pengguna (create CS, reset password/2FA, deactivate) | no | yes |
 | Riwayat aktivitas (audit log) | no | yes |
 
@@ -35,6 +36,11 @@ cd admin   ; npm run dev        # UI on :3100/admininsafiid, proxies /api to :32
 `next dev` rewrites `/api/*` to `API_ORIGIN` (default `http://127.0.0.1:3200`). `npm run build` ignores rewrites; in
 production nginx does the same job (Tahap 7).
 
+`NEXT_PUBLIC_SITE_ORIGIN` (build time, not a secret): the public website opened by "Lihat di website" in Konten website
+(draft preview with a token valid for at most 10 minutes). Default in development `http://localhost:8080` (the website's
+Vite port; set it if Vite picked another one). Production builds must set it (e.g. `https://insafisports.com`),
+otherwise the button stays disabled.
+
 ## Notes
 
 - Files shared with the backend (`app/lib/domain.js`, `catalog.js`, `payment-rules.js`, `order-edit.js`, `invoice-number.js`,
@@ -47,4 +53,10 @@ production nginx does the same job (Tahap 7).
   and `OrderEditor`) need the data loading rewritten and are on the Tahap 7 deferred list. Warnings: unused variables,
   `<img>` and hook dependencies. None of them affect the build.
 - `next.config.ts` sets `agentRules: false`: otherwise `next dev` writes `AGENTS.md` / `CLAUDE.md` when an AI agent runs it.
+- Konten website (`app/components/Content.jsx`): one generic form driven by a field spec per content type (keep it in step
+  with `backend/src/content/schemas.ts`). Draft preview renders CMS text as React text, never as HTML. Prices are shown
+  read-only there and edited in Pengaturan. Pengaturan warns when the business-profile WhatsApp differs from the CMS contact.
+- `next dev` also proxies `/media/*` to the backend so the editor can show library images (nginx does this in production).
+- Known accessibility gap: `Field` wraps the control in its `<label>`, so a textarea's accessible name includes its current
+  text ("Deskripsi Desain cream …"). Use `htmlFor`/`id` when this is reworked.
 - The order editor tabs are an ARIA tablist (arrow keys, Home/End); browser tests select them by role `tab`.

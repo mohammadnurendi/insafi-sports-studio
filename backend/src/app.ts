@@ -8,6 +8,8 @@ import { registerAuditRoutes } from './audit.ts';
 import { cookieNameFor, createSessionStore, registerAuthRoutes } from './auth.ts';
 import type { Config } from './config.ts';
 import type { Pool } from './db.ts';
+import { registerContentRoutes } from './content/routes.ts';
+import { createContentService } from './content/service.ts';
 import { registerMediaRoutes } from './media/routes.ts';
 import { registerOrderRoutes } from './orders/routes.ts';
 
@@ -79,7 +81,9 @@ export const buildApp = async (config: Config, pool: Pool): Promise<FastifyInsta
   registerAuditRoutes(app, pool);
   registerAccountRoutes(app, pool, config);
   registerOrderRoutes(app, pool, config);
-  registerMediaRoutes(app, pool, config);
+  const content = createContentService(pool, config.CONTENT_MAX_PUBLIC_BYTES);
+  registerMediaRoutes(app, pool, config, content.itemsUsingMedia);
+  registerContentRoutes(app, pool, content, config);
 
   return app;
 };

@@ -19,7 +19,9 @@
     "reset-super-admin-2fa": "node --env-file=.env src/cli/reset-super-admin-2fa.ts",
     "unlock-user:prod": "node --env-file=.env dist/cli/unlock-user.js",
     "reset-super-admin-2fa:prod": "node --env-file=.env dist/cli/reset-super-admin-2fa.js",
-    "create-super-admin:prod": "node --env-file=.env dist/cli/create-super-admin.js"
+    "create-super-admin:prod": "node --env-file=.env dist/cli/create-super-admin.js",
+    "seed-content": "node --env-file=.env src/cli/seed-content.ts",
+    "seed-content:prod": "node --env-file=.env dist/cli/seed-content.js"
   },
   "dependencies": {
     "@fastify/cookie": "^11.1.5",

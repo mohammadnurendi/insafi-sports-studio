@@ -1,5 +1,6 @@
 import { useId, useRef, type KeyboardEvent } from "react";
 import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
+import { ApiImage, imageByRole, useContactLinks, useSiteContent } from "./site-content-context";
 
 const techniques = [
   {
@@ -40,6 +41,8 @@ const techniques = [
 ];
 
 export function LogoGuide() {
+  const { portfolio } = useSiteContent();
+  const { wa } = useContactLinks();
   const rail = useRef<HTMLDivElement>(null);
   const id = useId();
   function move(direction: number) {
@@ -112,20 +115,24 @@ export function LogoGuide() {
           tabIndex={0}
           onKeyDown={keyboard}
         >
-          {techniques.map((technique) => (
+          {techniques.map((technique) => {
+            // Photos are the portfolio detail photos from the CMS.
+            const photo = imageByRole(portfolio.find((p) => p.slug === `detail-${technique.photo}`)?.images ?? [], "main");
+            return (
             <article className="ins-logo-technique" key={technique.id}>
               <a
                 className="ins-logo-photo"
                 href={`/portofolio?foto=detail-${technique.photo}`}
                 aria-label={`Perbesar contoh ${technique.name.toLowerCase()}`}
               >
-                <img
-                  src={`/media/jersey-details/${technique.photo}.preview.webp`}
-                  alt={`Referensi ${technique.name.toLowerCase()} pada kain jersey`}
-                  width="1080"
-                  height="1350"
-                  loading="lazy"
-                />
+                {photo && (
+                  <ApiImage
+                    image={photo}
+                    alt={`Referensi ${technique.name.toLowerCase()} pada kain jersey`}
+                    sizes="(max-width: 680px) 80vw, 25vw"
+                    loading="lazy"
+                  />
+                )}
                 <span className="ins-photo-open" aria-hidden="true">
                   <ArrowUpRight size={20} />
                 </span>
@@ -137,14 +144,15 @@ export function LogoGuide() {
               <p>{technique.text}</p>
               <a
                 className="ins-text-link"
-                href={`https://wa.me/6289654269940?text=${encodeURIComponent(`Halo Insafi Sports, saya ingin konsultasi aplikasi logo ${technique.name} untuk jersey. Apakah cocok dengan bahan pilihan saya?`)}`}
+                href={wa(`Halo Insafi Sports, saya ingin konsultasi aplikasi logo ${technique.name} untuk jersey. Apakah cocok dengan bahan pilihan saya?`)}
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 Tanya {technique.name} <ArrowUpRight size={15} aria-hidden="true" />
               </a>
             </article>
-          ))}
+            );
+          })}
         </div>
         <p className="ins-logo-note">
           Pilihan aplikasi disesuaikan dengan logo, bahan, dan penawaran timmu.

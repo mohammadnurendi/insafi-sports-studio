@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
-// The 8 steps grouped into the phases named in the page marquee. `count` takes steps in order.
+// The steps grouped into the phases named in the page marquee. `count` takes steps in order; the last phase takes the rest.
 // Photos: real Insafi products and the user's fabric shots (no generated images, no people).
 const phases = [
   {
@@ -112,7 +112,7 @@ export function OrderTimeline({ steps }: { steps: [string, string][] }) {
                 </div>
               </header>
               <ol className="order-steps" data-motion="stagger">
-                {steps.slice(start, start + phase.count).map(([name, description], offset) => (
+                {steps.slice(start, index === phases.length - 1 ? undefined : start + phase.count).map(([name, description], offset) => (
                   <li key={name}>
                     <span className="order-step-number">{pad(start + offset + 1)}</span>
                     <div>

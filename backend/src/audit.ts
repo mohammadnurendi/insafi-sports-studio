@@ -12,7 +12,8 @@ export type AuditEntry = {
 };
 
 // Append-only: the runtime DB account has only SELECT + INSERT on audit_log.
-export const writeAudit = async (pool: Pool, entry: AuditEntry): Promise<void> => {
+// Any runner with query(): the pool, or a transaction connection so the entry commits together with the change.
+export const writeAudit = async (pool: Pick<Pool, 'query'>, entry: AuditEntry): Promise<void> => {
   await pool.query(
     `INSERT INTO audit_log (created_at, actor_user_id, action, entity, entity_id, ip, details)
      VALUES (UTC_TIMESTAMP(3), ?, ?, ?, ?, ?, ?)`,

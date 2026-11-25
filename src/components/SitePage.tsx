@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { flushSync } from "react-dom";
 import { useRouterState } from "@tanstack/react-router";
-import { catalogue } from "@/lib/catalogue";
 import {
   Dialog as AccessibleDialog,
   DialogContent,
@@ -13,19 +12,22 @@ import { SizeGuide } from "./SizeGuide";
 import { FeaturedCarousel } from "./FeaturedCarousel";
 import { HomeOverview } from "./HomeOverview";
 import { LogoGuide } from "./LogoGuide";
-import { productGallery, galleryPhotoAliases } from "@/lib/product-photos";
-import { catalogueFeaturedProducts } from "@/lib/featured-selection";
-import { pageHeroImages } from "@/lib/hero-images";
-import { startingJerseyPriceLabel } from "@/lib/quotation";
+import type { LoadedPage } from "@/lib/content.functions";
+import { formatRupiah, paragraphs, startingPrice, type ApiImage as ApiImageData, type CmsProduct, type Page, type Pricing } from "@/lib/site-content";
+import {
+  ApiImage,
+  SiteContentProvider,
+  heroBackground,
+  imageByRole,
+  useContactLinks,
+  useOrigin,
+  useSiteContent,
+} from "./site-content-context";
 import { Marquee } from "./Marquee";
 import { OrderTimeline } from "./OrderTimeline";
 import logo from "@/assets/logo.png";
 import logoWhite from "@/assets/logo-white.png";
 
-const phone = "6289654269940";
-const instagram = "https://www.instagram.com/insafisports/";
-const wa = (message: string) => `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
-const consult = wa("Halo Insafi Sports, saya ingin konsultasi jersey custom.");
 // Shared-element morph: `from` is named in the old snapshot, `to()` in the new one. Plain update elsewhere.
 function morphPhoto(
   from: HTMLElement | null | undefined,
@@ -62,7 +64,6 @@ const gridPhoto = (id: string | null) => {
   return box && box.bottom > 0 && box.top < innerHeight ? photo : null;
 };
 const dialogPhoto = () => document.querySelector<HTMLElement>(".site-dialog .dialog-image");
-type Page = "home" | "katalog" | "material" | "size" | "order" | "portfolio" | "contact";
 // `cta` is the footer link text when this page is the next stop (footer follows menu order).
 const nav: { page: Page; href: string; label: string; cta: string }[] = [
   { page: "home", href: "/", label: "Home", cta: "Kembali ke Home" },
@@ -73,20 +74,15 @@ const nav: { page: Page; href: string; label: string; cta: string }[] = [
   { page: "portfolio", href: "/portofolio", label: "Detail Jersey", cta: "Lihat detail jersey" },
   { page: "contact", href: "/contact", label: "Contact", cta: "Hubungi kami" },
 ];
-const orderSteps: [string, string][] = [
-  ["Hubungi Admin", "Chat WhatsApp atau DM Instagram. Ceritakan kebutuhan tim kamu."],
-  ["Tentukan Spesifikasi", "Pilih model, bahan, kerah, jumlah, dan target pemakaian."],
-  ["Konfirmasi Penawaran", "Admin merangkum harga, spesifikasi, dan estimasi pesanan."],
-  ["Proses Desain", "Mockup disiapkan dan detail disepakati sebelum produksi."],
-  ["Konfirmasi Pembayaran", "Ikuti ketentuan pembayaran yang disampaikan admin."],
-  ["Produksi", "Jersey masuk proses cetak, jahit, dan pengecekan hasil."],
-  ["Pelunasan", "Konfirmasi ketentuan dan waktu pelunasan dengan admin."],
-  ["Pengiriman", "Pesanan dikemas, lalu dikirim melalui ekspedisi."],
-];
-const faqs = [
+/** Class names on sale for jerseys, e.g. "Reguler, Premium, dan Pro" (from the price list). */
+const jerseyClasses = (pricing: Pricing) => {
+  const names = pricing.materials.filter((m) => m.jersey !== null).map((m) => m.name);
+  return names.length > 1 ? `${names.slice(0, -1).join(", ")}, dan ${names.at(-1)}` : (names[0] ?? "");
+};
+const faqs = (pricing: Pricing) => [
   [
     "Berapa minimum pemesanannya?",
-    "Minimum yang tercantum saat ini 12 pcs. Konfirmasi kembali dengan admin untuk kebutuhanmu.",
+    `Minimum yang tercantum saat ini ${pricing.minOrder} pcs. Konfirmasi kembali dengan admin untuk kebutuhanmu.`,
   ],
   [
     "Bagaimana ketentuan pembayarannya?",
@@ -102,7 +98,7 @@ const faqs = [
   ],
   [
     "Bahan apa saja yang tersedia?",
-    "Lihat pilihan Reguler, Premium, Top Tier, serta Microcool / Ultracool di halaman Material.",
+    `Lihat pilihan kelas ${jerseyClasses(pricing)} beserta jenis kainnya di halaman Material.`,
   ],
   [
     "Bagaimana kalau ragu soal ukuran?",
@@ -123,7 +119,7 @@ function ButtonLink({
     <a
       className={outline ? "pill outline" : "pill"}
       href={href}
-      target={href.startsWith("https://wa.me") || href === instagram ? "_blank" : undefined}
+      target={href.startsWith("https://") ? "_blank" : undefined}
       rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
     >
       {children} <span aria-hidden="true">→</span>
@@ -131,6 +127,7 @@ function ButtonLink({
   );
 }
 function Header({ page }: { page: Page }) {
+  const { consult } = useContactLinks();
   const [open, setOpen] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
   const navigation = useRef<HTMLElement>(null);
@@ -197,6 +194,7 @@ function Header({ page }: { page: Page }) {
 }
 function Footer({ page }: { page: Page }) {
   const next = nav[(nav.findIndex((item) => item.page === page) + 1) % nav.length];
+  const { consult, instagram, contact } = useContactLinks();
   return (
     <footer className="footer">
       <div className="container">
@@ -247,9 +245,11 @@ function Footer({ page }: { page: Page }) {
             <a href={consult} target="_blank" rel="noopener noreferrer">
               WhatsApp
             </a>
-            <a href={instagram} target="_blank" rel="noopener noreferrer">
-              Instagram @insafisports
-            </a>
+            {instagram && (
+              <a href={instagram} target="_blank" rel="noopener noreferrer">
+                Instagram @{contact?.instagram}
+              </a>
+            )}
           </div>
         </div>
         <small>© 2026 Insafi Sports</small>
@@ -264,6 +264,7 @@ function Cta({
   title: string;
   note?: string;
 }) {
+  const { consult } = useContactLinks();
   return (
     <section className="cta">
       <div className="container">
@@ -274,28 +275,19 @@ function Cta({
     </section>
   );
 }
-function Hero({
-  eyebrow,
-  title,
-  note,
-  image,
-}: {
-  eyebrow: string;
-  title: string;
-  note: string;
-  image: string;
-}) {
+/** Page hero: title and intro from the CMS page when filled, else the built-in text; photo from the CMS. */
+function Hero({ eyebrow, title, note }: { eyebrow: string; title: string; note: string }) {
+  const { cmsPage } = useSiteContent();
+  const intro = paragraphs(cmsPage?.intro ?? "");
   return (
     <section
       className="page-hero"
-      style={{
-        backgroundImage: `linear-gradient(90deg, rgba(0,0,0,.81), rgba(0,0,0,.1)), url('${image}')`,
-      }}
+      style={heroBackground("linear-gradient(90deg, rgba(0,0,0,.81), rgba(0,0,0,.1))", cmsPage?.hero)}
     >
       <div className="container">
         <span className="eyebrow">{eyebrow}</span>
-        <h1>{title}</h1>
-        <p>{note}</p>
+        <h1>{cmsPage?.title.trim() || title}</h1>
+        {intro.length ? intro.map((line) => <p key={line}>{line}</p>) : <p>{note}</p>}
       </div>
     </section>
   );
@@ -320,6 +312,9 @@ function SectionHeader({
   );
 }
 function Home() {
+  const { pricing, steps } = useSiteContent();
+  const { consult } = useContactLinks();
+  const from = startingPrice(pricing);
   return (
     <>
       <section className="home-hero">
@@ -342,10 +337,11 @@ function Home() {
                 Lihat Katalog
               </ButtonLink>
             </div>
-            <a className="hero-price-note" href="#harga">
-              Jersey custom mulai <b>{startingJerseyPriceLabel}/pcs</b>{" "}
-              <span aria-hidden="true">↘</span>
-            </a>
+            {from !== null && (
+              <a className="hero-price-note" href="#harga">
+                Jersey custom mulai <b>{formatRupiah(from)}/pcs</b> <span aria-hidden="true">↘</span>
+              </a>
+            )}
           </div>
           <a className="home-scroll-cue" href="#koleksi">
             <span>Jelajahi Insafi</span>
@@ -362,11 +358,15 @@ function Home() {
         </div>
       </section>
       <Marquee words={["FUTSAL", "FOOTBALL", "BASKET", "E-SPORT"]} />
-      <HomeOverview steps={orderSteps} />
+      <HomeOverview steps={steps} />
     </>
   );
 }
 function Katalog() {
+  const { products: catalogue } = useSiteContent();
+  const { wa } = useContactLinks();
+  const origin = useOrigin();
+  const catalogueFeaturedProducts = catalogue.filter((p) => p.kind === "Pilihan Desain" && !p.fullKit);
   const [tab, setTab] = useState("Pilihan Desain");
   const [designType, setDesignType] = useState("all");
   const [limit, setLimit] = useState(16);
@@ -379,13 +379,13 @@ function Katalog() {
     if (params.get("jenis") === "motif") setTab("Pilihan Motif");
     if (params.get("jenis") === "produk") setTab("Produk Jadi");
     if (params.get("jenis") === "set") setDesignType("kit");
-    const selectedProduct = catalogue.find((product) => product.id === selectedId);
+    const selectedProduct = catalogue.find((product) => product.slug === selectedId);
     if (selectedProduct) {
       setTab(selectedProduct.kind);
       setDesignType(selectedProduct.fullKit ? "kit" : "all");
-      setDetail(selectedProduct.id);
+      setDetail(selectedProduct.slug);
     }
-  }, []);
+  }, [catalogue]);
   useEffect(() => {
     try {
       const saved = JSON.parse(localStorage.getItem("insafi:favorites:v1") || "[]");
@@ -393,14 +393,14 @@ function Katalog() {
         setFavorites([
           ...new Set(
             saved.filter(
-              (id): id is string => typeof id === "string" && catalogue.some((p) => p.id === id),
+              (id): id is string => typeof id === "string" && catalogue.some((p) => p.slug === id),
             ),
           ),
         ]);
     } catch {
       setFavorites([]);
     }
-  }, []);
+  }, [catalogue]);
   const toggle = (id: string) =>
     setFavorites((current) => {
       const next = current.includes(id) ? current.filter((x) => x !== id) : [...current, id];
@@ -417,11 +417,11 @@ function Katalog() {
   const visible = matchingProducts.slice(0, limit);
   const categoryTotal = matchingProducts.length;
   const openDetail = (id: string) => morphPhoto(gridPhoto(id), () => setDetail(id), dialogPhoto);
-  const selectedDesign = catalogue.find((p) => p.id === detail);
-  const pairedDesign = catalogue.find((p) => p.id === selectedDesign?.pairedId);
-  const saved = catalogue.filter((p) => favorites.includes(p.id));
+  const selectedDesign = catalogue.find((p) => p.slug === detail);
+  const pairedDesign = catalogue.find((p) => p.slug === selectedDesign?.pairedSlug);
+  const saved = catalogue.filter((p) => favorites.includes(p.slug));
   const message = saved.length
-    ? `Halo Insafi Sports, saya tertarik dengan ${saved.length} pilihan desain:\n\n${saved.map((p, i) => `${i + 1}. ${p.code} — ${p.name}\n${typeof window === "undefined" ? "https://www.insafisports.com" : window.location.origin}/katalog?desain=${p.id}`).join("\n\n")}\n\nMohon info bahan dan estimasi harganya.`
+    ? `Halo Insafi Sports, saya tertarik dengan ${saved.length} pilihan desain:\n\n${saved.map((p, i) => `${i + 1}. ${p.code} — ${p.name}\n${origin}/katalog?desain=${p.slug}`).join("\n\n")}\n\nMohon info bahan dan estimasi harganya.`
     : "Halo Insafi Sports, saya ingin konsultasi pilihan desain jersey.";
   return (
     <>
@@ -429,7 +429,6 @@ function Katalog() {
         eyebrow="OUR CATALOGUE"
         title="KATALOG JERSEY"
         note="Desain jersey sepak bola, futsal, basket, dan e-sport untuk jadi titik awal jersey tim kamu."
-        image={pageHeroImages.katalog}
       />
       <section className="light-section">
         <div className="container">
@@ -501,28 +500,22 @@ function Katalog() {
           </p>
           <div className="catalogue-grid">
             {visible.map((p) => (
-              <article key={p.id} id={p.id}>
+              <article key={p.slug} id={p.slug}>
                 <div className="catalogue-image">
                   <button
                     className="catalogue-preview"
-                    onClick={() => openDetail(p.id)}
+                    onClick={() => openDetail(p.slug)}
                     aria-label={`Perbesar ${p.name}`}
                   >
-                    <img
-                      src={p.image}
-                      alt={`Referensi ${p.name}`}
-                      width="800"
-                      height="800"
-                      loading="lazy"
-                    />
+                    <ProductImage product={p} alt={`Referensi ${p.name}`} sizes="(max-width: 680px) 50vw, 25vw" />
                   </button>
                   <button
-                    aria-label={`${favorites.includes(p.id) ? "Hapus" : "Simpan"} ${p.name}`}
-                    aria-pressed={favorites.includes(p.id)}
-                    className={favorites.includes(p.id) ? "heart saved" : "heart"}
-                    onClick={() => toggle(p.id)}
+                    aria-label={`${favorites.includes(p.slug) ? "Hapus" : "Simpan"} ${p.name}`}
+                    aria-pressed={favorites.includes(p.slug)}
+                    className={favorites.includes(p.slug) ? "heart saved" : "heart"}
+                    onClick={() => toggle(p.slug)}
                   >
-                    {favorites.includes(p.id) ? "♥" : "♡"}
+                    {favorites.includes(p.slug) ? "♥" : "♡"}
                   </button>
                 </div>
                 <div className="catalogue-caption">
@@ -530,7 +523,7 @@ function Katalog() {
                     <b>{p.code}</b>
                     <h3>{p.name}</h3>
                   </div>
-                  <button onClick={() => openDetail(p.id)} aria-label={`Lihat detail ${p.name}`}>
+                  <button onClick={() => openDetail(p.slug)} aria-label={`Lihat detail ${p.name}`}>
                     Lihat detail
                   </button>
                 </div>
@@ -589,14 +582,14 @@ function Katalog() {
         <Dialog title="Pilihan desain kamu" onClose={() => setSelectionOpen(false)}>
           <div className="saved-designs">
             {saved.map((product) => (
-              <div className="saved-design" key={product.id}>
-                <img src={product.image} width="64" height="64" alt="" />
+              <div className="saved-design" key={product.slug}>
+                <ProductImage product={product} alt="" sizes="64px" />
                 <div>
                   <strong>{product.code}</strong>
                   <span>{product.name}</span>
                 </div>
                 <button
-                  onClick={() => toggle(product.id)}
+                  onClick={() => toggle(product.slug)}
                   aria-label={`Hapus pilihan ${product.name}`}
                 >
                   Hapus
@@ -619,11 +612,14 @@ function Katalog() {
             )
           }
         >
-          <img
-            className="dialog-image"
-            src={selectedDesign.fullImage || selectedDesign.image}
-            alt={`${selectedDesign.kind}: ${selectedDesign.name}`}
-          />
+          {imageByRole(selectedDesign.images, "full") && (
+            <ApiImage
+              className="dialog-image"
+              image={imageByRole(selectedDesign.images, "full")!}
+              alt={`${selectedDesign.kind}: ${selectedDesign.name}`}
+              sizes="(max-width: 680px) 100vw, 640px"
+            />
+          )}
           <p className="catalogue-detail-code">
             {selectedDesign.code} · {selectedDesign.kind}
           </p>
@@ -633,7 +629,7 @@ function Katalog() {
                 ? "Pilihan motif untuk dikembangkan pada jersey tim. Warna, skala, dan penempatan bisa dikonsultasikan dengan admin."
                 : "Referensi tampak depan. Tampak belakang dan detail akhir dapat dikonsultasikan dengan admin.")}
           </p>
-          {selectedDesign.palette && (
+          {selectedDesign.palette.length > 0 && (
             <div className="catalogue-palette" aria-label="Palet warna desain">
               {selectedDesign.palette.map((color) => (
                 <span key={color} style={{ backgroundColor: color }} title={color} />
@@ -643,7 +639,7 @@ function Katalog() {
           )}
           <div className="catalogue-detail-actions">
             {pairedDesign && (
-              <button className="pill" onClick={() => setDetail(pairedDesign.id)}>
+              <button className="pill" onClick={() => setDetail(pairedDesign.slug)}>
                 {selectedDesign.kind === "Pilihan Motif" ? "Lihat contoh jersey" : "Lihat motifnya"}{" "}
                 ↗
               </button>
@@ -659,15 +655,15 @@ function Katalog() {
             )}
             <button
               className="pill"
-              onClick={() => toggle(selectedDesign.id)}
-              aria-pressed={favorites.includes(selectedDesign.id)}
+              onClick={() => toggle(selectedDesign.slug)}
+              aria-pressed={favorites.includes(selectedDesign.slug)}
             >
-              {favorites.includes(selectedDesign.id) ? "♥ Tersimpan" : "♡ Simpan pilihan"}
+              {favorites.includes(selectedDesign.slug) ? "♥ Tersimpan" : "♡ Simpan pilihan"}
             </button>
           </div>
           <ButtonLink
             href={wa(
-              `Halo Insafi Sports, saya ingin memakai ${selectedDesign.kind.toLowerCase()} ${selectedDesign.code} — ${selectedDesign.name}. Bisa dibantu menyesuaikan warna, logo, nama, dan nomor tim?\n${typeof window === "undefined" ? "https://insafisports.vercel.app" : window.location.origin}/katalog?desain=${selectedDesign.id}`,
+              `Halo Insafi Sports, saya ingin memakai ${selectedDesign.kind.toLowerCase()} ${selectedDesign.code} — ${selectedDesign.name}. Bisa dibantu menyesuaikan warna, logo, nama, dan nomor tim?\n${origin}/katalog?desain=${selectedDesign.slug}`,
             )}
           >
             Pakai pilihan ini · Chat admin
@@ -713,19 +709,20 @@ function Dialog({
   );
 }
 function Order() {
+  const { pricing, steps } = useSiteContent();
+  const { consult } = useContactLinks();
   return (
     <>
       <Hero
         eyebrow="CARA PESAN"
         title="HOW TO ORDER"
         note="Dari chat pertama sampai jersey tiba di tangan kamu. Begini alur pemesanan di Insafi Sports."
-        image={pageHeroImages.order}
       />
       <Marquee words={["KONSULTASI", "DESAIN", "DEAL", "PRODUKSI", "KIRIM"]} />
       <section className="light-section order-flow">
         <div className="container order-grid">
           <div>
-            <span className="eyebrow">8 LANGKAH, 4 FASE</span>
+            <span className="eyebrow">{steps.length} LANGKAH, 4 FASE</span>
             <h2>DARI CHAT PERTAMA SAMPAI PAKET DI TANGAN.</h2>
           </div>
           <div>
@@ -736,7 +733,7 @@ function Order() {
             <dl>
               <div>
                 <dt>Minimum order</dt>
-                <dd>12 pcs</dd>
+                <dd>{pricing.minOrder} pcs</dd>
               </div>
               <div>
                 <dt>Pembayaran</dt>
@@ -751,7 +748,7 @@ function Order() {
           </div>
         </div>
         <div className="container">
-          <OrderTimeline steps={orderSteps} />
+          <OrderTimeline steps={steps} />
         </div>
       </section>
       <section className="light-section faq">
@@ -764,7 +761,7 @@ function Order() {
             </ButtonLink>
           </div>
           <div className="faq-list">
-            {faqs.map(([q, a], index) => (
+            {faqs(pricing).map(([q, a], index) => (
               <details key={q} open={index === 0}>
                 <summary>{q}</summary>
                 <p>{a}</p>
@@ -785,12 +782,12 @@ function Portfolio() {
   const [limit, setLimit] = useState(18);
   const [active, setActive] = useState<number | null>(null);
   const [requestedPhoto, setRequestedPhoto] = useState<number | null>(null);
-  const items = productGallery;
+  const { portfolio } = useSiteContent();
+  const { instagram, contact } = useContactLinks();
+  const items = portfolio;
   useEffect(() => {
     const photoId = new URLSearchParams(window.location.search).get("foto");
-    const index = productGallery.findIndex(
-      (photo) => photo.id === (galleryPhotoAliases[photoId || ""] || photoId),
-    );
+    const index = items.findIndex((photo) => photo.slug === (galleryPhotoAliases[photoId || ""] || photoId));
     if (index >= 0) {
       setLimit(Math.max(18, index + 1));
       setRequestedPhoto(index);
@@ -799,7 +796,7 @@ function Portfolio() {
   useEffect(() => {
     if (requestedPhoto === null) return;
     const target = document.querySelector<HTMLButtonElement>(
-      `[data-photo-id="${productGallery[requestedPhoto].id}"]`,
+      `[data-photo-id="${items[requestedPhoto].slug}"]`,
     );
     if (target) {
       target.focus();
@@ -808,7 +805,7 @@ function Portfolio() {
     }
   }, [requestedPhoto, limit]);
   const filtered =
-    filter === "Terbaru" ? [...items].sort((a, b) => b.addedAt.localeCompare(a.addedAt)) : items;
+    filter === "Terbaru" ? [...items].sort((a, b) => b.date.localeCompare(a.date)) : items;
   const visible = filtered.slice(0, limit);
 
   return (
@@ -817,7 +814,6 @@ function Portfolio() {
         eyebrow="DETAIL & FINISHING"
         title={"DETAIL\nJERSEY"}
         note="Lihat lebih dekat: jahitan, kerah, rib, label, dan aplikasi logo jersey."
-        image={pageHeroImages.portfolio}
       />
       <Marquee words={["BORDIR", "DTF", "SUBLIM", "PATCH", "LOGO 3D"]} />
       <section className="light-section">
@@ -847,22 +843,28 @@ function Portfolio() {
                 {visible
                   .map((item, index) => ({ item, index }))
                   .filter(({ index }) => index % 3 === column)
-                  .map(({ item, index }) => (
-                    <button
-                      className="portfolio-item"
-                      style={{ aspectRatio: item.ratio }}
-                      key={item.id}
-                      data-photo-id={item.id}
-                      aria-label={`Lihat ${item.name}`}
-                      onClick={() => setActive(index)}
-                    >
-                      <img
-                        src={item.image}
-                        alt={item.name}
-                        loading={index < 3 ? "eager" : "lazy"}
-                      />
-                    </button>
-                  ))}
+                  .map(({ item, index }) => {
+                    const photo = imageByRole(item.images, "main");
+                    return (
+                      <button
+                        className="portfolio-item"
+                        style={photo ? { aspectRatio: photo.width / photo.height } : undefined}
+                        key={item.slug}
+                        data-photo-id={item.slug}
+                        aria-label={`Lihat ${item.title}`}
+                        onClick={() => setActive(index)}
+                      >
+                        {photo && (
+                          <ApiImage
+                            image={photo}
+                            alt={item.title}
+                            sizes="(max-width: 680px) 50vw, 33vw"
+                            loading={index < 3 ? "eager" : "lazy"}
+                          />
+                        )}
+                      </button>
+                    );
+                  })}
               </div>
             ))}
           </div>
@@ -875,10 +877,11 @@ function Portfolio() {
             Referensi detail dan finishing jersey. Konsultasikan desain dan spesifikasi pilihanmu
             dengan admin.
           </p>
-          <a className="instagram-link" href={instagram} target="_blank" rel="noopener noreferrer">
-            Lihat karya terbaru di Instagram →<br />
-            @insafisports
-          </a>
+          {instagram && (
+            <a className="instagram-link" href={instagram} target="_blank" rel="noopener noreferrer">
+              Lihat karya terbaru di Instagram →<br />@{contact?.instagram}
+            </a>
+          )}
         </div>
       </section>
       <LogoGuide />
@@ -895,7 +898,9 @@ function Portfolio() {
             >
               ←
             </button>
-            <img src={filtered[active].fullImage} alt={filtered[active].name} />
+            {imageByRole(filtered[active].images, "full") && (
+              <ApiImage image={imageByRole(filtered[active].images, "full")!} alt={filtered[active].title} sizes="100vw" />
+            )}
             <button
               aria-label="Foto berikutnya"
               onClick={() => setActive((active + 1) % filtered.length)}
@@ -910,10 +915,13 @@ function Portfolio() {
   );
 }
 function Contact() {
+  const { pricing } = useSiteContent();
+  const { wa, consult, instagram, contact } = useContactLinks();
+  const address = paragraphs(contact?.address ?? "");
   const [topic, setTopic] = useState("Konsultasi desain");
   const [name, setName] = useState("");
   const [team, setTeam] = useState("");
-  const [qty, setQty] = useState(12);
+  const [qty, setQty] = useState(pricing.minOrder);
   const message = `Halo Insafi Sports, saya ingin ${topic.toLowerCase()} jersey.${name.trim() ? `\nNama: ${name.trim()}` : ""}${team.trim() ? `\nTim / instansi: ${team.trim()}` : ""}\nPerkiraan jumlah: ${qty} pcs. Bisa dibantu?`;
   return (
     <>
@@ -921,7 +929,6 @@ function Contact() {
         eyebrow="HUBUNGI KAMI"
         title="CONTACT US"
         note="Tanya harga, pilih bahan, atau diskusikan desain. Admin Insafi siap bantu."
-        image={pageHeroImages.contact}
       />
       <section className="light-section">
         <div className="container contact-grid">
@@ -980,8 +987,8 @@ function Contact() {
               <input
                 id="qty"
                 type="range"
-                min="12"
-                max="300"
+                min={pricing.minOrder}
+                max={Math.max(300, pricing.minOrder)}
                 step="1"
                 value={qty}
                 onChange={(e) => setQty(Number(e.target.value))}
@@ -1000,14 +1007,16 @@ function Contact() {
             <div className="contact-cards">
               <a href={consult} target="_blank" rel="noopener noreferrer">
                 <small>WHATSAPP</small>
-                <b>+62 896 5426 9940</b>
+                <b>{contact ? formatPhone(contact.whatsapp) : "Hubungi admin"}</b>
                 <span>Konsultasi langsung dengan admin →</span>
               </a>
-              <a href={instagram} target="_blank" rel="noopener noreferrer">
-                <small>INSTAGRAM</small>
-                <b>@insafisports</b>
-                <span>Lihat karya dan kabar terbaru →</span>
-              </a>
+              {instagram && (
+                <a href={instagram} target="_blank" rel="noopener noreferrer">
+                  <small>INSTAGRAM</small>
+                  <b>@{contact?.instagram}</b>
+                  <span>Lihat karya dan kabar terbaru →</span>
+                </a>
+              )}
               {[
                 ["KATALOG", "Cari desainmu", "/katalog"],
                 ["MATERIAL", "Kenali bahannya", "/material"],
@@ -1027,9 +1036,17 @@ function Contact() {
               </div>
               <div>
                 <small>LOKASI</small>
-                <b>Bandung, Jawa Barat</b>
+                {address.length ? (
+                  <address className="contact-address">
+                    {address.map((line) => (
+                      <b key={line}>{line}</b>
+                    ))}
+                  </address>
+                ) : (
+                  <b>Bandung, Jawa Barat</b>
+                )}
                 <a href={consult} target="_blank" rel="noopener noreferrer">
-                  Tanya alamat ke admin →
+                  {address.length ? "Tanya rute ke admin →" : "Tanya alamat ke admin →"}
                 </a>
                 <p>Konfirmasi lokasi sebelum berkunjung.</p>
               </div>
@@ -1044,8 +1061,16 @@ function Contact() {
     </>
   );
 }
-export function SitePage({ page }: { page: Page }) {
+export function SitePage({ content }: { content: LoadedPage }) {
+  return (
+    <SiteContentProvider value={content}>
+      <SitePageBody page={content.page} />
+    </SiteContentProvider>
+  );
+}
+function SitePageBody({ page }: { page: Page }) {
   const locationKey = useRouterState({ select: (state) => state.location.href });
+  const { consult } = useContactLinks();
   return (
     <>
       <Header page={page} />
@@ -1090,4 +1115,20 @@ export function SitePage({ page }: { page: Page }) {
       </a>
     </>
   );
+}
+
+// Old ?foto= links keep working after the gallery moved to CMS slugs.
+const galleryPhotoAliases: Record<string, string> = {
+  "cream-detail": "detail-collar-v-binding",
+  "blue-detail": "detail-raglan-join",
+  "label-detail": "detail-neck-woven-label",
+  "maroon-detail": "detail-rib-cuff",
+  "black-detail": "detail-sublimation-contour",
+  "scarlet-detail": "detail-hem-square-patch",
+};
+/** WhatsApp number (country code 62) shown as "+62 xxx xxxx xxxx". */
+const formatPhone = (whatsapp: string) => `+62 ${whatsapp.slice(2).replace(/^(\d{3})(\d{4})(\d+)$/, "$1 $2 $3")}`;
+function ProductImage({ product, alt, sizes }: { product: CmsProduct; alt: string; sizes: string }) {
+  const image: ApiImageData | null = imageByRole(product.images, "main");
+  return image ? <ApiImage image={image} alt={alt} sizes={sizes} loading="lazy" /> : null;
 }

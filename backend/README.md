@@ -77,6 +77,7 @@ authenticator app right away and store the recovery codes in a password manager.
 | `npm run typecheck` | `tsc --noEmit` over `src` and `test` |
 | `npm run build` / `npm start` | compile to `dist/` and run it (production) |
 | `npm run migrate` / `migrate:prod` | apply pending `migrations/NNN_name.sql` (dev: `src`, prod: `dist`) |
+| `npm run seed-content` / `seed-content:prod` | fill the CMS from `seed/content.json` (see "Website content") |
 
 ## Endpoints so far
 
@@ -119,6 +120,52 @@ from the SQLite dashboard into `src/orders/` and enforced server-side. Every mon
 proofs) are stored under `DATA_DIR/private/<uuid>`, type-checked by their bytes, and only served to logged-in users.
 
 Every route must declare `config: { access: 'public' | Role[] }`; a route without it makes the server fail to start.
+
+## Website content (CMS, Tahap 5)
+
+`src/content/`. Types: `product`, `material`, `size_chart`, `portfolio`, `contact` (one entry, slug `utama`), `page`.
+Every save is a new row in `content_revisions` (append-only: the runtime account has only SELECT/INSERT); the newest
+revision is the draft, `published_revision` is what the site shows. Restoring an old version creates a new draft.
+
+| Route | Access |
+|---|---|
+| `GET /api/admin/content?type=`, `GET content/:id` (with history), `GET content/preview` (public shape, drafts) | `super_admin` |
+| `POST /api/admin/content`, `PUT content/:id/draft` (`baseRevision`, 409 if stale), `POST content/:id/publish` (`revision` = newest), `/unpublish`, `/restore` (`revision`, `baseRevision`), `PATCH content/:id` (`sortOrder`, `archived`), `POST content/publish-drafts` | `super_admin` |
+| `GET /api/admin/settings/revisions`, `POST settings/revisions/:id/restore` (`updatedAt` of the config you looked at) | `super_admin` |
+| `GET /api/admin/media?ids=a,b` (up to 60 ids) | `super_admin` |
+| `POST /api/admin/content/preview-token` → `{token, expiresAt}` (audited, the token itself is not logged) | `super_admin` |
+| `GET /api/public/content/preview` with header `X-Preview-Token` | public, but returns drafts only for a valid token (else 401); always `no-store`, `noindex`, `Referrer-Policy: no-referrer`; 60/min/IP. Called by the website's server only. |
+| `GET /api/public/content` | public: published content + prices, no cookie, `Cache-Control: public, max-age=60, stale-while-revalidate=300`, `ETag`/304, 120 requests/min/IP, bounded by `CONTENT_MAX_PUBLIC_BYTES` (default 1.5 MB; a publish that would exceed it is refused with 413) |
+
+Rules:
+- **Prices live only in the order configuration** (`settings.config`, edited in Pengaturan). The schemas are `.strict()`, so a
+  `price`/`jersey`/… field in content is refused. The public payload's `pricing` and `materials[].jersey/pants` are a
+  projection of that configuration. Every save of Pengaturan writes a `settings_revisions` row and an audit entry with
+  `changes: [{field, from, to}]`; restoring an old revision does the same with `action: settings_restored`.
+- **Plain text only.** Text fields refuse anything that starts like an HTML tag (`<` directly followed by a letter, `/`, `!`
+  or `?`), `javascript:`/`vbscript:`/`data:text/html`, `on…=` handlers and control characters. The website must still
+  render the text escaped.
+- Images reference the media library (`mediaId`); the public payload resolves them to URLs, size and alt text. An image
+  used by a draft or published item cannot be deleted (409). `vectorFile` may only point at a static SVG of the website.
+- Materials in the CMS only add description/photos to a material id that exists in the price configuration.
+
+Draft preview on the website (Tahap 6): the token is `base64url(claims).HMAC-SHA256` signed with `PREVIEW_TOKEN_SECRET`
+(required, at least 32 random bytes, base64; the `.env.example` placeholder is refused). Claims hold only the expiry
+(at most 10 minutes), the environment (`NODE_ENV:DB_NAME`, so a dev token fails in production) and a nonce: no user data.
+It only unlocks draft website content. The website puts it in `?preview=` and forwards it as a header; nginx must log
+`$uri`, not `$request_uri`, so the token stays out of access logs (Tahap 7).
+
+Seeding (fills an empty site; safe to run again, existing type+slug entries are skipped):
+
+```powershell
+npm run seed-content                                   # dev: website = repo root
+npm run seed-content:prod -- --website-dir /srv/insafi-web   # production
+```
+
+It reads `seed/content.json` (made by `node backend/seed/extract-from-website.mjs` from the website's `src/lib`, read-only)
+and the image files under `<website>/public/media` (read-only), runs every image through the normal media pipeline
+(about 3 minutes for the ~180 images), and publishes each entry. If the business-profile WhatsApp still has the old
+shipped default, it is set to the public contact number (audited as a settings revision).
 
 ## Security notes
 

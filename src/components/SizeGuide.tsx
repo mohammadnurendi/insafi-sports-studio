@@ -1,12 +1,18 @@
 import { useState } from "react";
 import { JerseyMeasurement } from "./JerseyMeasurement";
 import { OriginalCollarOptions } from "./OriginalCollarOptions";
-import { originalCollars, collarPriceLabel, type CollarGroup } from "@/lib/original-collars";
-import { sizeCharts, getSizeSuggestion, type SizeGroup } from "@/lib/size-chart";
-import { pageHeroImages } from "@/lib/hero-images";
+import { getSizeSuggestion } from "@/lib/size-chart";
+import { heroBackground, useContactLinks, useSiteContent } from "./site-content-context";
+
+export type CollarGroup = "Normal" | "Classic";
+const collarGroupLabel = (group: CollarGroup) => (group === "Normal" ? "Normal / Reguler" : "Classic");
 
 export function SizeGuide() {
-  const [group, setGroup] = useState<SizeGroup>("Dewasa");
+  const { sizeCharts, products: originalCollars, heroes } = useSiteContent();
+  const { wa } = useContactLinks();
+  const [group, setGroup] = useState(sizeCharts[0]?.group ?? "");
+  const chart = sizeCharts.find((c) => c.group === group) ?? sizeCharts[0];
+  const rows = chart?.rows ?? [];
   const [width, setWidth] = useState("");
   const [collarGroup, setCollarGroup] = useState<CollarGroup>("Normal");
   const [selectedCollar, setSelectedCollar] = useState<string | null>(null);
@@ -15,25 +21,22 @@ export function SizeGuide() {
   const validWidth =
     !hasWidth || (/^\d+(?:\.\d+)?$/.test(normalizedWidth) && Number(normalizedWidth) > 0);
   const suggestion =
-    hasWidth && validWidth ? getSizeSuggestion(Number(normalizedWidth), group) : null;
+    hasWidth && validWidth ? getSizeSuggestion(Number(normalizedWidth), rows) : null;
   const resultMessage = !validWidth
     ? "Masukkan angka lebar yang valid, misalnya 51 atau 51,5."
-    : hasWidth && !suggestion
-      ? `Lebar ${normalizedWidth} cm berada di luar tabel ${group.toLowerCase()} (${sizeCharts[group][0].width}–${sizeCharts[group][sizeCharts[group].length - 1].width} cm). Konsultasikan ukuran ini dengan admin.`
+    : hasWidth && !suggestion && rows.length
+      ? `Lebar ${normalizedWidth} cm berada di luar tabel ${group.toLowerCase()} (${rows[0].width}–${rows[rows.length - 1].width} cm). Konsultasikan ukuran ini dengan admin.`
       : "Isi lebar jersey acuanmu untuk melihat saran ukuran.";
-  const selectedReference = originalCollars.find((collar) => collar.id === selectedCollar);
-  const selectedCollarName =
-    selectedReference?.name || (collarGroup === "Normal" ? "Normal / Reguler" : "Classic");
-  const message = `Halo Insafi Sports, saya ingin konsultasi ukuran ${group.toLowerCase()}${hasWidth && validWidth ? ` dengan lebar jersey acuan ${normalizedWidth} cm` : ""}${suggestion ? `, saran terdekat ${suggestion.row.size} (lebar ${suggestion.row.width} cm)` : ""} dan kerah ${selectedCollarName} (${collarPriceLabel(collarGroup)}). Bisa dibantu pilihan model dan detailnya?`;
-  const whatsappUrl = `https://wa.me/6289654269940?text=${encodeURIComponent(message)}`;
+  const selectedReference = originalCollars.find((collar) => collar.slug === selectedCollar);
+  const selectedCollarName = selectedReference?.name || collarGroupLabel(collarGroup);
+  const message = `Halo Insafi Sports, saya ingin konsultasi ukuran ${group.toLowerCase()}${hasWidth && validWidth ? ` dengan lebar jersey acuan ${normalizedWidth} cm` : ""}${suggestion ? `, saran terdekat ${suggestion.row.size} (lebar ${suggestion.row.width} cm)` : ""} dan kerah ${selectedCollarName}. Bisa dibantu pilihan model dan detailnya?`;
+  const whatsappUrl = wa(message);
 
   return (
     <>
       <section
         className="page-hero size-hero"
-        style={{
-          backgroundImage: `linear-gradient(90deg, rgba(0,0,0,.58), rgba(0,0,0,.06)), url('${pageHeroImages.size}')`,
-        }}
+        style={heroBackground("linear-gradient(90deg, rgba(0,0,0,.58), rgba(0,0,0,.06))", heroes.size)}
       >
         <div className="container">
           <span className="eyebrow">SIZE GUIDE</span>
@@ -59,7 +62,7 @@ export function SizeGuide() {
           <div className="size-grid">
             <div className="size-panel">
               <div className="tabs" role="group" aria-label="Kelompok ukuran">
-                {(["Dewasa", "Anak"] as const).map((item) => (
+                {sizeCharts.map(({ group: item }) => (
                   <button
                     key={item}
                     type="button"
@@ -82,7 +85,7 @@ export function SizeGuide() {
                     </tr>
                   </thead>
                   <tbody>
-                    {sizeCharts[group].map((row) => (
+                    {rows.map((row) => (
                       <tr
                         key={row.size}
                         aria-current={suggestion?.row.size === row.size ? "true" : undefined}
@@ -96,7 +99,8 @@ export function SizeGuide() {
                 </table>
               </div>
               <p className="size-data-note" id="size-data-note">
-                Toleransi jahit ±1–2 cm. Untuk ukuran di luar tabel, konsultasikan dengan admin.
+                {chart?.note ? `${chart.note} ` : ""}Toleransi jahit ±1–2 cm. Untuk ukuran di luar tabel,
+                konsultasikan dengan admin.
               </p>
               <label htmlFor="width">Lebar jersey favoritmu (ketiak ke ketiak)</label>
               <div className="width-input">
@@ -159,6 +163,7 @@ export function SizeGuide() {
         </div>
       </section>
       <OriginalCollarOptions
+        collars={originalCollars}
         group={collarGroup}
         selectedId={selectedCollar}
         onGroupChange={(next) => {

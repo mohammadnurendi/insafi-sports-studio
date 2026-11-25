@@ -2,6 +2,8 @@ import { z } from 'zod';
 
 const sqlName = z.string().regex(/^[A-Za-z0-9_]+$/, 'letters, digits, underscore only');
 const secret = z.string().min(16, 'at least 16 characters');
+/** The placeholder in .env.example; refused so a copied example never signs real tokens. */
+export const PREVIEW_SECRET_EXAMPLE = 'ganti-dengan-32-byte-acak-dalam-base64';
 
 const schema = z
   .object({
@@ -25,6 +27,13 @@ const schema = z
     DATA_DIR: z.string().min(1).default('./data'),
     // Largest accepted upload for public images (width x height). Guards against decompression bombs.
     MEDIA_MAX_PIXELS: z.coerce.number().int().positive().default(80_000_000),
+    // Signs draft-preview tokens for the website (Tahap 6). At least 32 random bytes, base64; never the example value.
+    PREVIEW_TOKEN_SECRET: z
+      .string()
+      .refine((v) => v !== PREVIEW_SECRET_EXAMPLE, 'still the example value: generate 32 random bytes')
+      .refine((v) => /^[A-Za-z0-9+/_-]+={0,2}$/.test(v) && Buffer.from(v, 'base64').length >= 32, 'must be at least 32 random bytes, base64'),
+    // Upper bound of GET /api/public/content; a publish that would exceed it is refused (413).
+    CONTENT_MAX_PUBLIC_BYTES: z.coerce.number().int().positive().default(1_500_000),
   })
   .refine((c) => c.NODE_ENV !== 'production' || c.COOKIE_SECURE, {
     path: ['COOKIE_SECURE'],

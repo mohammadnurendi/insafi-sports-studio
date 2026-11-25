@@ -1,6 +1,8 @@
 import type { FastifyInstance, FastifyReply, FastifyRequest } from 'fastify';
 import type { Role } from '../access.ts';
 import { writeAudit } from '../audit.ts';
+import { configTextProblem } from '../content/pricing.ts';
+import { recordSettingsSave } from '../content/settings-history.ts';
 import type { Config } from '../config.ts';
 import type { Pool } from '../db.ts';
 import { OrderDb } from './db.ts';
@@ -77,11 +79,17 @@ export const registerOrderRoutes = (app: FastifyInstance, pool: Pool, config: Co
   route('GET', '/payments', BOTH, async (request) => svc.listPayments(db, urlOf(request)));
 
   // ----- settings (pricing, catalogue, team): super admin only -----
-  route('PUT', '/settings', SUPER, async (request) => {
-    const result = await svc.saveSettings(db, request.body);
-    await audit(request, 'settings_updated', 'settings', 'config');
-    return result;
-  }, 4 * MB);
+  route('PUT', '/settings', SUPER, async (request) =>
+    // Prices are the single source for orders and the website: the save, its history copy and the audit entry (old -> new
+    // for every change) commit together; text the site shows must be plain text.
+    db.transaction(async (tx) => {
+      const before = await svc.getConfig(tx);
+      const result = await svc.saveSettings(tx, request.body);
+      const problem = configTextProblem(result.config);
+      if (problem) throw Object.assign(new Error(problem), { status: 400 });
+      await recordSettingsSave(tx, { actorUserId: request.user!.id, ip: request.ip, before, after: result.config, note: 'Disimpan', action: 'settings_updated' });
+      return result;
+    }), 4 * MB);
 
   // ----- orders -----
   route('POST', '/orders', BOTH, async (request, reply) => {
