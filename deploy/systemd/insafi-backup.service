@@ -1,0 +1,27 @@
+[Unit]
+Description=Insafi encrypted backup
+After=network-online.target mariadb.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+# Root is needed to read root-only backend.env; application units always run as insafi.
+User=root
+ExecStart=/usr/local/lib/insafi/backup/backup.sh
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadOnlyPaths=/var/lib/insafi/data /etc/insafi
+ReadWritePaths=/var/lib/insafi-backup /run/lock
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectKernelLogs=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+RestrictRealtime=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+MemoryMax=1G
+TimeoutStartSec=4h

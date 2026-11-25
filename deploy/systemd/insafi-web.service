@@ -1,0 +1,33 @@
+[Unit]
+Description=Insafi public website
+After=network.target insafi-backend.service
+
+[Service]
+Type=simple
+User=insafi
+Group=insafi
+WorkingDirectory=/srv/insafi/current
+EnvironmentFile=/etc/insafi/web.env
+ExecStart=/usr/local/bin/node .output/server/index.mjs
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/var/cache/insafi-web
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectKernelLogs=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+RestrictRealtime=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+CapabilityBoundingSet=
+MemoryMax=1G
+TasksMax=128
+
+[Install]
+WantedBy=multi-user.target

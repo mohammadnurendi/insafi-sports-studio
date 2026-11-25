@@ -1,0 +1,34 @@
+[Unit]
+Description=Insafi backend API
+After=network.target mariadb.service
+Requires=mariadb.service
+
+[Service]
+Type=simple
+User=insafi
+Group=insafi
+WorkingDirectory=/srv/insafi/current/backend
+EnvironmentFile=/etc/insafi/backend.env
+ExecStart=/usr/local/bin/node dist/server.js
+Restart=on-failure
+RestartSec=5
+UMask=0027
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/insafi/data
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectKernelLogs=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+RestrictRealtime=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+CapabilityBoundingSet=
+MemoryMax=2G
+TasksMax=256
+
+[Install]
+WantedBy=multi-user.target

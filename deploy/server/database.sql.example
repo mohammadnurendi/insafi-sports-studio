@@ -1,0 +1,9 @@
+-- Edit only on VPS. Never paste real passwords into chat, Git, or shell history.
+CREATE DATABASE IF NOT EXISTS insafi CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE USER IF NOT EXISTS 'insafi_migrator'@'127.0.0.1' IDENTIFIED BY 'REPLACE_MIGRATOR_PASSWORD';
+CREATE USER IF NOT EXISTS 'insafi_app'@'127.0.0.1' IDENTIFIED BY 'REPLACE_APP_PASSWORD';
+CREATE USER IF NOT EXISTS 'insafi_backup'@'127.0.0.1' IDENTIFIED BY 'REPLACE_BACKUP_PASSWORD';
+GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, ALTER, INDEX, REFERENCES, DROP ON insafi.* TO 'insafi_migrator'@'127.0.0.1' WITH GRANT OPTION;
+-- App grants are TABLE level and come from migrations, never GRANT ALL ON insafi.*.
+GRANT SELECT, SHOW VIEW, TRIGGER ON insafi.* TO 'insafi_backup'@'127.0.0.1';
+-- root stays authenticated through unix_socket. Do not enable remote root.

@@ -1,0 +1,8 @@
+[Unit]
+Description=Daily Insafi backup
+[Timer]
+OnCalendar=*-*-* 02:30:00 UTC
+RandomizedDelaySec=20m
+Persistent=true
+[Install]
+WantedBy=timers.target

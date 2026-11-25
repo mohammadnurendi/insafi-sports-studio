@@ -1,0 +1,6 @@
+# /etc/insafi/backup.cnf — root:root 0600; a dedicated read-only backup account.
+[client]
+host=127.0.0.1
+port=3306
+user=insafi_backup
+password=REPLACE_ON_SERVER

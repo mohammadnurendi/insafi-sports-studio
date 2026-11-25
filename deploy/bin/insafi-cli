@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+set -euo pipefail
+[[ $EUID == 0 ]] || { echo 'Jalankan dengan sudo.' >&2; exit 1; }
+release=/srv/insafi/current
+if [[ ${1:-} == --release ]]; then release=${2:?}; shift 2; fi
+release=$(realpath -e -- "$release")
+[[ $release =~ ^/srv/insafi/releases/[0-9]{8}T[0-9]{6}Z-[a-f0-9]{12}$ && -f $release/.insafi-release && $(stat -c %u "$release") == 0 ]] || exit 1
+case ${1:-} in
+  create-super-admin|unlock-user|reset-super-admin-2fa|seed-content) program="cli/$1.js" ;;
+  migrate) program=migrate.js ;;
+  *) echo 'CLI diizinkan: create-super-admin, unlock-user, reset-super-admin-2fa, seed-content, migrate' >&2; exit 1 ;;
+esac
+shift
+cd "$release/backend"
+# Node parses the env file as data. It must never be sourced as executable shell input.
+# drop UID/GID *after* reading the root-only env, before importing application code.
+exec /usr/local/bin/node --env-file=/etc/insafi/backend.env --input-type=module -e '
+import {execFileSync, spawnSync} from "node:child_process";
+const uid=Number(execFileSync("id",["-u","insafi"],{encoding:"utf8"}).trim());
+const gid=Number(execFileSync("id",["-g","insafi"],{encoding:"utf8"}).trim());
+process.setgroups([]); process.setgid(gid); process.setuid(uid);
+const result=spawnSync(process.execPath,process.argv.slice(1),{stdio:"inherit",env:process.env});
+if(result.error) { console.error("Tidak bisa menjalankan CLI."); process.exit(1); }
+process.exit(result.status ?? 1);
+' "$release/backend/dist/$program" "$@"
